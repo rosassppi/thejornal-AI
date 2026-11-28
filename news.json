@@ -1,7 +1,84 @@
 {
-  "generated_at": "2026-11-28T15:03:31.840261+00:00",
+  "generated_at": "2026-11-28T23:22:27.482061+00:00",
   "total": 90,
   "items": [
+    {
+      "id": "bd43f4f7d9e64bab",
+      "title": "Entrou com o carro na enchente? Veja o que é preciso verificar",
+      "summary": "Entrou com o carro na enchente? Veja o que é preciso verificar Entrar com o carro em uma enchente não é uma ideia muito inteligente, seja ele elétrico ou não . Se você for pego de…",
+      "link": "https://canaltech.com.br/carros/entrou-com-o-carro-na-enchente-veja-o-que-e-preciso-verificar/",
+      "image": "https://tl.ctcdn.com.br/X73QRT5rkmY5eefMwEODLwsrn94=/400x225/smart/filters:format(webp):quality(85)/e058ebd1-1c45-4c0e-bb5c-72e16d1fca17.jpg",
+      "source": "Canaltech",
+      "region": "brasil",
+      "category": "Brasil",
+      "published_at": "2026-11-28T22:02:00+00:00"
+    },
+    {
+      "id": "61ee60a9181a882f",
+      "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
+      "summary": "Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work.",
+      "link": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+      "image": null,
+      "source": "TechCrunch",
+      "region": "mundo",
+      "category": "Produtos",
+      "published_at": "2026-11-28T20:45:00+00:00"
+    },
+    {
+      "id": "bac1777f48c1ef94",
+      "title": "Samsung is testing a feature that changes the angle of photos you’ve already taken",
+      "summary": "Android Authority found code in the beta for One UI 9.5 referring to a feature called Recompose that might let you change the angle of a photo after you've taken it. The code is…",
+      "link": "https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/03/samsung-galaxy-s26-plus-7.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "source": "The Verge",
+      "region": "mundo",
+      "category": "Mundo",
+      "published_at": "2026-11-28T18:54:58+00:00"
+    },
+    {
+      "id": "2cbfebfd6b488916",
+      "title": "New study casts doubt on how AI companies test the safety systems meant to keep their agents in check",
+      "summary": "The UK AI Security Institute is questioning whether simulated sabotage tests for AI monitors actually prove anything. In a new study, a former OpenAI monitor built on GPT-5.4…",
+      "link": "https://the-decoder.com/new-study-casts-doubt-on-how-ai-companies-test-the-safety-systems-meant-to-keep-their-agents-in-check/",
+      "image": "https://the-decoder.com/wp-content/uploads/2026/11/safety_issues.png",
+      "source": "The Decoder",
+      "region": "mundo",
+      "category": "Mundo",
+      "published_at": "2026-11-28T18:46:09+00:00"
+    },
+    {
+      "id": "c4b167f7f806b55c",
+      "title": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
+      "summary": "After Apple sued OpenAI this summer, OpenAI has fired back with a countersuit of its own.",
+      "link": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
+      "image": null,
+      "source": "TechCrunch",
+      "region": "mundo",
+      "category": "Produtos",
+      "published_at": "2026-11-28T17:46:47+00:00"
+    },
+    {
+      "id": "93e83df223610fdf",
+      "title": "Como funciona o Claude Docs e Slides? 6 prompts para aprender a usar",
+      "summary": "Como funciona o Claude Docs e Slides? 6 prompts para aprender a usar O Claude, da Anthropic, agora tem integração nativa com o Google Docs, Planilhas (Sheets) e Apresentações…",
+      "link": "https://canaltech.com.br/inteligencia-artificial/como-funciona-claude-docs-slides-prompts-para-aprender/",
+      "image": "https://tl.ctcdn.com.br/lszSd45hwOPHUZb08tUm8sKb31A=/400x225/smart/filters:format(webp):quality(85)/60c53e74-9ff4-4239-b082-6c5431dd3005.png",
+      "source": "Canaltech",
+      "region": "brasil",
+      "category": "Brasil",
+      "published_at": "2026-11-28T17:30:00+00:00"
+    },
+    {
+      "id": "d067436c32d0eb2a",
+      "title": "Como a inteligência artificial está acelerando ports não oficiais de jogos",
+      "summary": "Como a inteligência artificial está acelerando ports não oficiais de jogos Muitos jogadores veem uma verdadeira corrida pelos ports não oficiais de jogos, cujo objetivo é recriar…",
+      "link": "https://canaltech.com.br/games/como-a-inteligencia-artificial-esta-acelerando-ports-nao-oficiais-de-jogos/",
+      "image": "https://tl.ctcdn.com.br/t2cwjs4Cy1xa6o2eEq2_xb07MOI=/400x225/smart/filters:format(webp):quality(85)/1b281f3e-3d57-4adf-b302-640c650ff4cc.jpg",
+      "source": "Canaltech",
+      "region": "brasil",
+      "category": "Brasil",
+      "published_at": "2026-11-28T17:00:00+00:00"
+    },
     {
       "id": "0c9bfc98aeed54f3",
       "title": "Terence Tao sees AI ushering in \"Big Math,\" but calls major tech firms' proofs \"toxic waste\"",
@@ -914,83 +991,6 @@
       "region": "mundo",
       "category": "Produtos",
       "published_at": "2026-11-25T14:10:18+00:00"
-    },
-    {
-      "id": "4f8d724efa6652fd",
-      "title": "AI agents now control part of Deepmind's compute for Gemini experiments, but recursive self-improvement remains distant",
-      "summary": "Google Deepmind uses AI agents to run experiments on their own for upcoming Gemini models. Research chief Koray Kavukcuoglu says the lab is still far from recursive…",
-      "link": "https://the-decoder.com/ai-agents-now-control-part-of-deepminds-compute-for-gemini-experiments-but-recursive-self-improvement-remains-distant/",
-      "image": "https://the-decoder.com/wp-content/uploads/2026/11/gemini-4-neon__blog-header__sm.width-1600.format-webp.webp",
-      "source": "The Decoder",
-      "region": "mundo",
-      "category": "Mundo",
-      "published_at": "2026-11-25T13:23:36+00:00"
-    },
-    {
-      "id": "b7ac1c39af73778c",
-      "title": "Anthropic study shows the hardest part of adopting AI at work has little to do with learning the tools",
-      "summary": "Anthropic studied nearly 300 AI deployments across 58 US companies with sobering results. Nearly one in five still delivers no business value, held back by heavy review workloads…",
-      "link": "https://the-decoder.com/anthropic-study-shows-the-hardest-part-of-adopting-ai-at-work-has-little-to-do-with-learning-the-tools/",
-      "image": "https://the-decoder.com/wp-content/uploads/2026/11/ai_office_paper.png",
-      "source": "The Decoder",
-      "region": "mundo",
-      "category": "Mundo",
-      "published_at": "2026-11-25T13:14:27+00:00"
-    },
-    {
-      "id": "3700bcc3c7bc844b",
-      "title": "Back-to-back cyber incidents at US financial investigators and spy agencies follow a string of federal hacks and outages",
-      "summary": "The US Financial Crimes Enforcement Network took systems offline as a precaution after unauthorized access. Hours earlier, reports emerged of a separate breach at the CIA, NGA…",
-      "link": "https://the-decoder.com/back-to-back-cyber-incidents-at-us-financial-investigators-and-spy-agencies-follow-a-string-of-federal-hacks-and-outages/",
-      "image": "https://the-decoder.com/wp-content/uploads/2026/10/cyberkraken_4.png",
-      "source": "The Decoder",
-      "region": "mundo",
-      "category": "Mundo",
-      "published_at": "2026-11-25T13:07:44+00:00"
-    },
-    {
-      "id": "86b739dcd643b3ce",
-      "title": "Como criar alertas de preço no ChatGPT para monitorar ofertas na Black Friday",
-      "summary": "Como criar alertas de preço no ChatGPT para monitorar ofertas na Black Friday O ChatGPT pode pesquisar preços de produtos periodicamente e avisar quando encontrar uma oferta…",
-      "link": "https://canaltech.com.br/inteligencia-artificial/como-criar-alertas-de-preco-no-chatgpt-para-monitorar-ofertas-na-black-friday/",
-      "image": "https://tl.ctcdn.com.br/ev3amlKobNsGRtopUJ6Os-XCkbo=/400x225/smart/filters:format(webp):quality(85)/360e3777-e72a-459c-ae89-3405cf029f8c.png",
-      "source": "Canaltech",
-      "region": "brasil",
-      "category": "Brasil",
-      "published_at": "2026-11-25T13:01:00+00:00"
-    },
-    {
-      "id": "d7f8df890f989b59",
-      "title": "Has vibe coding made open source the new normal for synths?",
-      "summary": "The emergence of powerful vibe-coding agents and tools like Reverse Engineer Anything has caused chaos in the music gear world, leaving companies scrambling to figure out how to…",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1040081/vibe-coding-open-source-music-firmware",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/vibe_coding_synths_.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "source": "The Verge",
-      "region": "mundo",
-      "category": "Mundo",
-      "published_at": "2026-11-25T13:00:00+00:00"
-    },
-    {
-      "id": "5f2a9faee9c0f0d0",
-      "title": "The questions Jensen Huang and Nvidia will still have to answer about Megaspeed",
-      "summary": "Huang still faces questions from Congress and his own board about his romantic relationship with an alleged chip smuggler.",
-      "link": "https://techcrunch.com/2026/11/25/the-questions-jensen-huang-and-nvidia-will-still-have-to-answer-about-megaspeed/",
-      "image": null,
-      "source": "TechCrunch",
-      "region": "mundo",
-      "category": "Produtos",
-      "published_at": "2026-11-25T13:00:00+00:00"
-    },
-    {
-      "id": "5f071a5fc3a63b13",
-      "title": "AI may soon change what it means to be a theoretical physicist",
-      "summary": "Frontier AI is already solving problems that once took top physicists a full day.",
-      "link": "https://arstechnica.com/ai/2026/11/ai-can-do-the-calculations-physicists-are-figuring-out-what-comes-next/",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/physics-and-ai-500x500.jpg",
-      "source": "Ars Technica",
-      "region": "mundo",
-      "category": "Mundo",
-      "published_at": "2026-11-25T12:00:28+00:00"
     }
   ]
 }
