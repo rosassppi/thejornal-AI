@@ -1,7 +1,18 @@
 {
-  "generated_at": "2026-11-28T23:22:27.482061+00:00",
+  "generated_at": "2026-11-29T05:41:51.669976+00:00",
   "total": 90,
   "items": [
+    {
+      "id": "4facb31c4c73d806",
+      "title": "LlamaIndex Releases OCRia-nano-1: 8.1M-Parameter OCR Model for CPUs",
+      "summary": "LlamaIndex released OCRia-nano-1, an 8.1M-parameter open-weights OCR model that runs inside LiteParse on CPU. It reads text, rebuilds tables and recovers layout, scoring 59.2 on…",
+      "link": "https://www.marktechpost.com/2026/11/28/lamaindex-ocria-nano-1-cpu-document-parser/",
+      "image": "https://s.w.org/images/core/emoji/17.0.2/72x72/25b6.png",
+      "source": "MarkTechPost",
+      "region": "mundo",
+      "category": "Pesquisa",
+      "published_at": "2026-11-29T05:22:39+00:00"
+    },
     {
       "id": "bd43f4f7d9e64bab",
       "title": "Entrou com o carro na enchente? Veja o que é preciso verificar",
@@ -980,17 +991,6 @@
       "region": "brasil",
       "category": "Brasil",
       "published_at": "2026-11-25T14:12:00+00:00"
-    },
-    {
-      "id": "9d204a99ce77317c",
-      "title": "Amazon and Meta reportedly in talks to lift blockade on AI agent Muse",
-      "summary": "Amazon and Meta are discussing a potential deal that would end a two-month-long blockade of Muse.",
-      "link": "https://techcrunch.com/2026/11/25/amazon-and-meta-reportedly-in-talks-to-lift-blockade-on-ai-agent-muse/",
-      "image": null,
-      "source": "TechCrunch",
-      "region": "mundo",
-      "category": "Produtos",
-      "published_at": "2026-11-25T14:10:18+00:00"
     }
   ]
 }
