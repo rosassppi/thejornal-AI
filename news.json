@@ -1,7 +1,84 @@
 {
-  "generated_at": "2026-11-29T05:41:51.669976+00:00",
+  "generated_at": "2026-11-29T15:04:52.071309+00:00",
   "total": 90,
   "items": [
+    {
+      "id": "77dc8b5b90817f11",
+      "title": "Philosopher Thomas Nagel calls the idea of AI consciousness \"just ridiculous\"",
+      "summary": "US philosopher Thomas Nagel, known for his essay \"What Is It Like to Be a Bat?\", calls any attribution of consciousness to AI systems \"just ridiculous.\" The 89-year-old considers…",
+      "link": "https://the-decoder.com/philosopher-thomas-nagel-calls-the-idea-of-ai-consciousness-just-ridiculous/",
+      "image": "https://the-decoder.com/wp-content/uploads/2026/11/nagel_ai_consciousness.png",
+      "source": "The Decoder",
+      "region": "mundo",
+      "category": "Mundo",
+      "published_at": "2026-11-29T14:00:22+00:00"
+    },
+    {
+      "id": "4f5bb76ab736ae1f",
+      "title": "Anthropic rejects claims that Claude sabotages coding work tied to AI development",
+      "summary": "Several users accused Anthropic's Claude of intentionally sabotaging AI coding tasks. An independent study across 295 test sessions found no evidence of that, and Claude did more…",
+      "link": "https://the-decoder.com/anthropic-rejects-claims-that-claude-sabotages-coding-work-tied-to-ai-development/",
+      "image": "https://the-decoder.com/wp-content/uploads/2026/11/claude_novartis.png",
+      "source": "The Decoder",
+      "region": "mundo",
+      "category": "Mundo",
+      "published_at": "2026-11-29T12:37:38+00:00"
+    },
+    {
+      "id": "2cf79d319a627e88",
+      "title": "Some shoppers let AI agents spend more than $10,000 on Black Friday, Stripe data shows",
+      "summary": "Black Friday was the busiest day yet for AI shopping agents, according to Stripe data. Transaction volume rose 36 percent from the previous record, while spending nearly doubled…",
+      "link": "https://the-decoder.com/some-shoppers-let-ai-agents-spend-more-than-10000-on-black-friday-stripe-data-shows/",
+      "image": "https://the-decoder.com/wp-content/uploads/2026/11/stripe_logo_wall.png",
+      "source": "The Decoder",
+      "region": "mundo",
+      "category": "Mundo",
+      "published_at": "2026-11-29T11:12:57+00:00"
+    },
+    {
+      "id": "19280c1248b9a048",
+      "title": "Na era da IA, a liderança humana se torna vantagem competitiva",
+      "summary": "Na era da IA, a liderança humana se torna vantagem competitiva Em um setor movido pela inovação, empatia, comunicação e visão estratégica deixaram de ser atributos complementares…",
+      "link": "https://canaltech.com.br/inteligencia-artificial/na-era-da-ia-a-lideranca-humana-se-torna-vantagem-competitiva/",
+      "image": "https://tl.ctcdn.com.br/UsVRG2aF5BOPIAnDnQsvealbKoc=/400x225/smart/filters:format(webp):quality(85)/4756f8ae-246a-4398-8335-c0fdf6aa45c3.png",
+      "source": "Canaltech",
+      "region": "brasil",
+      "category": "Brasil",
+      "published_at": "2026-11-29T11:00:06+00:00"
+    },
+    {
+      "id": "5bf0901f209771d7",
+      "title": "AI's 22-minute archive find has historians wondering whether their math moment has arrived",
+      "summary": "GPT-6.2 Astra took 22 minutes to solve a historical puzzle that had stumped a Canadian historian for years. The AI model identified the artist behind an anonymous 1808 sketchbook…",
+      "link": "https://the-decoder.com/ais-22-minute-archive-find-has-historians-wondering-whether-their-math-moment-has-arrived/",
+      "image": "https://the-decoder.com/wp-content/uploads/2026/11/ki-historische-dokumente.png",
+      "source": "The Decoder",
+      "region": "mundo",
+      "category": "Mundo",
+      "published_at": "2026-11-29T10:14:12+00:00"
+    },
+    {
+      "id": "f6e744a7871f8eef",
+      "title": "Desmistificando o tal “fim da humanidade” a ser causado pela IA",
+      "summary": "Muito marketing, pouca verdade O post Desmistificando o tal “fim da humanidade” a ser causado pela IA apareceu primeiro em Olhar Digital .",
+      "link": "https://olhardigital.com.br/2026/11/29/colunistas/desmistificando-o-tal-fim-da-humanidade-a-ser-causado-pela-ia/",
+      "image": null,
+      "source": "Olhar Digital",
+      "region": "brasil",
+      "category": "Brasil",
+      "published_at": "2026-11-29T10:02:00+00:00"
+    },
+    {
+      "id": "5569293c3a030252",
+      "title": "Amateur astronomers use OpenAI Codex to spot possible new exoplanets in old NASA data",
+      "summary": "Two amateur astronomers use OpenAI's AI tools to search old NASA space telescope data for new planets. An expert independently confirms two of their finds, but it's still unclear…",
+      "link": "https://the-decoder.com/amateur-astronomers-use-openai-codex-to-spot-possible-new-exoplanets-in-old-nasa-data/",
+      "image": "https://the-decoder.com/wp-content/uploads/2026/10/openai_logo_earth.png",
+      "source": "The Decoder",
+      "region": "mundo",
+      "category": "Mundo",
+      "published_at": "2026-11-29T09:35:23+00:00"
+    },
     {
       "id": "4facb31c4c73d806",
       "title": "LlamaIndex Releases OCRia-nano-1: 8.1M-Parameter OCR Model for CPUs",
@@ -914,83 +991,6 @@
       "region": "mundo",
       "category": "Produtos",
       "published_at": "2026-11-25T17:35:58+00:00"
-    },
-    {
-      "id": "361ff3dcd8aee7d0",
-      "title": "Ars Live recap: Don’t expect military attacks on data centers to stop",
-      "summary": "Militaries have many reasons to target data centers and the cloud in wartime.",
-      "link": "https://arstechnica.com/gadgets/2026/11/ars-live-recap-dont-expect-military-attacks-on-data-centers-to-stop/",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/10/yandex-data-center_sasovo-ryazan-russia-500x500.jpg",
-      "source": "Ars Technica",
-      "region": "mundo",
-      "category": "Mundo",
-      "published_at": "2026-11-25T16:47:14+00:00"
-    },
-    {
-      "id": "1f9f223da3761bdd",
-      "title": "Amazon and Meta are in talks to end the block on Meta's AI shopping agent Muse in Amazon's online store.",
-      "summary": "Amazon and Meta are in talks to bring back Muse, Meta's AI shopping agent that Amazon kicked off its platform in September. The two sides are stuck on ad revenue and who gets to…",
-      "link": "https://the-decoder.com/amazon-and-meta-are-in-talks-to-end-the-block-on-metas-ai-shopping-agent-muse-in-amazons-online-store/",
-      "image": "https://the-decoder.com/wp-content/uploads/2026/10/met_muse_gadget_logo.jpg",
-      "source": "The Decoder",
-      "region": "mundo",
-      "category": "Mundo",
-      "published_at": "2026-11-25T16:44:37+00:00"
-    },
-    {
-      "id": "927dd6b10beb1b95",
-      "title": "Nothing offers a full look at its AI earbuds and charging case",
-      "summary": "Nothing is showing off a much more detailed look at its upcoming AI earbuds ahead of their December 8th release. The Ear Note buds can record your calls, while their charging case…",
-      "link": "https://www.theverge.com/gadgets/1042162/nothing-ear-note-ai-earbuds-reveal",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/ear-note-nothing.jpeg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "source": "The Verge",
-      "region": "mundo",
-      "category": "Mundo",
-      "published_at": "2026-11-25T16:00:59+00:00"
-    },
-    {
-      "id": "84537bdc259c746f",
-      "title": "Gemini ganha função para comparar preços e garantias antes da Black Friday",
-      "summary": "Gemini ganha função para comparar preços e garantias antes da Black Friday O Google começou a liberar novos recursos de inteligência artificial (IA) para auxiliar os consumidores…",
-      "link": "https://canaltech.com.br/apps/gemini-ganha-funcao-para-comparar-precos-e-garantias-antes-da-black-friday/",
-      "image": "https://tl.ctcdn.com.br/3snybjX-GRby01BhrINlAo4BgAI=/400x225/smart/filters:format(webp):quality(85)/6443c25f-47bf-4a8a-968f-87ac6aa5a8bf.png",
-      "source": "Canaltech",
-      "region": "brasil",
-      "category": "Brasil",
-      "published_at": "2026-11-25T15:58:00+00:00"
-    },
-    {
-      "id": "e7de9834d21edd3f",
-      "title": "Falhas no ChatGPT e no Codex atingem serviços da OpenAI nesta quarta",
-      "summary": "Instabilidade atinge ChatGPT Work, Codex Cloud e VS Code; equipe técnica aplicou medidas de contenção e relata melhora gradual no sistema. O post Falhas no ChatGPT e no Codex…",
-      "link": "https://olhardigital.com.br/2026/11/25/inteligencia-artificial/falhas-no-chatgpt-e-no-codex-atingem-servicos-da-openai-nesta-quarta/",
-      "image": "https://olhardigital.com.br/wp-content/uploads/2026/11/openai-codex-1024x577.jpg",
-      "source": "Olhar Digital",
-      "region": "brasil",
-      "category": "Brasil",
-      "published_at": "2026-11-25T14:19:56+00:00"
-    },
-    {
-      "id": "8309588c20e1138e",
-      "title": "Amazon is reportedly in talks to end Muse AI shopping block",
-      "summary": "Amazon has held talks about letting Meta's Muse AI agent shop on its online marketplace, according to a report from Fortune. The discussions, which could end Amazon's block on…",
-      "link": "https://www.theverge.com/tech/1042071/meta-amazon-muse-ai-shopping-discussions",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/09/STKB394_MUSE_AI_CVIRGINIA_D.png?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "source": "The Verge",
-      "region": "mundo",
-      "category": "Mundo",
-      "published_at": "2026-11-25T14:12:33+00:00"
-    },
-    {
-      "id": "64a524a3d56a9c91",
-      "title": "Adobe revela 10 ferramentas experimentais de IA no MAX 2026; veja o que vem por aí",
-      "summary": "Adobe revela 10 ferramentas experimentais de IA no MAX 2026; veja o que vem por aí A Adobe mostrou a prévia de algumas ferramentas de IA em desenvolvimento pela empresa durante o…",
-      "link": "https://canaltech.com.br/inteligencia-artificial/adobe-revela-10-ferramentas-experimentais-de-ia-no-max-2026-veja-o-que-vem-por-ai/",
-      "image": "https://tl.ctcdn.com.br/w2z-yCLfE659RYWVe0e3hvmHd1g=/400x225/smart/filters:format(webp):quality(85)/15671308-8a62-4126-b4b5-cec9ae119d8b.webp",
-      "source": "Canaltech",
-      "region": "brasil",
-      "category": "Brasil",
-      "published_at": "2026-11-25T14:12:00+00:00"
     }
   ]
 }
