@@ -1,7 +1,106 @@
 {
-  "generated_at": "2026-12-04T20:19:31.239694+00:00",
+  "generated_at": "2026-12-05T06:05:25.878251+00:00",
   "total": 90,
   "items": [
+    {
+      "id": "39c310c23ba3fb01",
+      "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
+      "summary": "Explaining why its quarterly report is late, the company pointed to a problem with the \"tone at the top.\"",
+      "link": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
+      "image": null,
+      "source": "TechCrunch",
+      "region": "mundo",
+      "category": "Produtos",
+      "published_at": "2026-12-05T01:29:08+00:00"
+    },
+    {
+      "id": "b3c421d333771b71",
+      "title": "Nvidia admite falhas de gestão e revela problemas em canal interno de denúncias",
+      "summary": "Em documento, a empresa afirmou que sua alta administração não estabeleceu uma postura adequada de responsabilidade e fiscalização dentro da companhia O post Nvidia admite falhas…",
+      "link": "https://olhardigital.com.br/2026/12/04/pro/nvidia-admite-falhas-de-gestao-e-revela-problemas-em-canal-interno-de-denuncias/",
+      "image": null,
+      "source": "Olhar Digital",
+      "region": "brasil",
+      "category": "Brasil",
+      "published_at": "2026-12-05T00:43:27+00:00"
+    },
+    {
+      "id": "8070e13f8298167d",
+      "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
+      "summary": "Revenue was reportedly stagnant for the quarter, but the company also had a billing issue with its two new frontier models, it said, and ad revenue may be improving.",
+      "link": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
+      "image": null,
+      "source": "TechCrunch",
+      "region": "mundo",
+      "category": "Produtos",
+      "published_at": "2026-12-05T00:14:47+00:00"
+    },
+    {
+      "id": "326e303f8fff97d9",
+      "title": "IA teria ajudado hackers chineses a invadir sistemas da CIA e do FBI",
+      "summary": "Operações teriam utilizado o Artex, um sistema de IA capaz de automatizar diferentes etapas de ataques cibernéticos O post IA teria ajudado hackers chineses a invadir sistemas da…",
+      "link": "https://olhardigital.com.br/2026/12/04/inteligencia-artificial/ia-teria-ajudado-hackers-chineses-a-invadir-sistemas-da-cia-e-do-fbi/",
+      "image": "https://olhardigital.com.br/wp-content/uploads/2026/11/Destaque-Hacker-e-exercito-de-agentes-de-IA-1024x576.jpg",
+      "source": "Olhar Digital",
+      "region": "brasil",
+      "category": "Brasil",
+      "published_at": "2026-12-04T23:55:48+00:00"
+    },
+    {
+      "id": "e0289d55c5807d67",
+      "title": "Congresso dos EUA convoca Jensen Huang para nova audiência sobre espionagem",
+      "summary": "CEO da fabricante de chips aceitou falar ao Comitê de Inteligência da Câmara dos EUA em 10 de dezembro; sessão abordará espionagem estrangeira e possíveis ameaças à segurança…",
+      "link": "https://olhardigital.com.br/2026/12/04/pro/congresso-dos-eua-convoca-jensen-huang-para-nova-audiencia-sobre-espionagem/",
+      "image": "https://olhardigital.com.br/wp-content/uploads/2026/12/jansen-1-e1710848241400-1024x576.jpg",
+      "source": "Olhar Digital",
+      "region": "brasil",
+      "category": "Brasil",
+      "published_at": "2026-12-04T23:04:49+00:00"
+    },
+    {
+      "id": "1ba4f65fb3ad016d",
+      "title": "Nvidia admite falhas em controles financeiros e atrasa relatório trimestral",
+      "summary": "Fabricante de chips pediu prazo adicional à SEC após ampliar investigação sobre Jensen Huang, outros executivos e possíveis violações de regras de exportação; empresa também…",
+      "link": "https://olhardigital.com.br/2026/12/04/pro/nvidia-admite-falhas-em-controles-financeiros-e-atrasa-relatorio-trimestral/",
+      "image": "https://olhardigital.com.br/wp-content/uploads/2026/12/jansen-1-e1710848241400-1024x576.jpg",
+      "source": "Olhar Digital",
+      "region": "brasil",
+      "category": "Brasil",
+      "published_at": "2026-12-04T22:18:50+00:00"
+    },
+    {
+      "id": "5305d406a2721824",
+      "title": "O governo do Brasil está preparado para enfrentar ataques cibernéticos com IA?",
+      "summary": "A IA amplia as ameaças digitais, enquanto auditorias identificam falhas na proteção de órgãos públicos. Entenda os desafios do Brasil O post O governo do Brasil está preparado…",
+      "link": "https://olhardigital.com.br/2026/12/04/seguranca/o-governo-do-brasil-esta-preparado-para-enfrentar-ataques-ciberneticos-com-ia/",
+      "image": "https://olhardigital.com.br/wp-content/uploads/2026/12/Bandeira-do-Brasil-no-microchip-1-1024x768.jpg",
+      "source": "Olhar Digital",
+      "region": "brasil",
+      "category": "Brasil",
+      "published_at": "2026-12-04T21:24:40+00:00"
+    },
+    {
+      "id": "01d91e532b58ddf3",
+      "title": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
+      "summary": "OpenAI's pilot for hosting independent evaluators in its lab is already running into complaints.",
+      "link": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
+      "image": null,
+      "source": "TechCrunch",
+      "region": "mundo",
+      "category": "Produtos",
+      "published_at": "2026-12-04T21:02:42+00:00"
+    },
+    {
+      "id": "7de95de3e09f202a",
+      "title": "Robo-soldier startup imploding after co-founder firing, missed payrolls",
+      "summary": "Co-founder’s lawsuit accuses Foundation’s CEO of being a “serial fraudster.”",
+      "link": "https://arstechnica.com/ai/2026/12/robo-soldier-startup-imploding-after-co-founder-firing-missed-payrolls/",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Foundation-Future-Industries-founder-and-robot-with-flags-500x500.jpg",
+      "source": "Ars Technica",
+      "region": "mundo",
+      "category": "Mundo",
+      "published_at": "2026-12-04T20:37:49+00:00"
+    },
     {
       "id": "676a760497792e12",
       "title": "Arquitetura aberta RISC-V ganha espaço no Brasil com servidor de IA no Recife",
@@ -320,6 +419,17 @@
       "region": "mundo",
       "category": "Produtos",
       "published_at": "2026-12-04T00:35:52+00:00"
+    },
+    {
+      "id": "d5586bff1aad9fb6",
+      "title": "Sierra completes 3 months of work in 2 days with Codex",
+      "summary": "Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, ship code, and more.",
+      "link": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
+      "image": null,
+      "source": "OpenAI",
+      "region": "mundo",
+      "category": "Modelos",
+      "published_at": "2026-12-04T00:00:00+00:00"
     },
     {
       "id": "5eca8860eaebf67e",
@@ -881,116 +991,6 @@
       "region": "brasil",
       "category": "Brasil",
       "published_at": "2026-12-02T21:06:11+00:00"
-    },
-    {
-      "id": "a8a970aaa915d1b9",
-      "title": "Gemini libera no Brasil agente de IA gratuito que executa tarefas por você",
-      "summary": "Gemini libera no Brasil agente de IA gratuito que executa tarefas por você O Google anunciou, nesta quarta-feira (2), a liberação gratuita do Tasks (Tarefas) do Gemini no Brasil …",
-      "link": "https://canaltech.com.br/inteligencia-artificial/gemini-libera-no-brasil-agente-de-ia-gratuito-que-executa-tarefas-por-voce/",
-      "image": "https://tl.ctcdn.com.br/s66GPC4BNL9cRSDyNxmJiFe-7xY=/400x225/smart/filters:format(webp):quality(85)/bdc06da0-0714-4caa-bbad-1e18aad4f7e7.jpeg",
-      "source": "Canaltech",
-      "region": "brasil",
-      "category": "Brasil",
-      "published_at": "2026-12-02T21:01:00+00:00"
-    },
-    {
-      "id": "92c8a776335a37be",
-      "title": "Bernie Sanders declares AI a ‘national emergency’ and calls upon Congress to ‘prevent a catastrophe for humanity’",
-      "summary": "The senator's warning comes at a time when AI is front of mind on Capitol Hill as Nvidia CEO Jensen Huang testifies before various legislators.",
-      "link": "https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/",
-      "image": null,
-      "source": "TechCrunch",
-      "region": "mundo",
-      "category": "Produtos",
-      "published_at": "2026-12-02T20:46:53+00:00"
-    },
-    {
-      "id": "6ed3e3b4f4d5ee12",
-      "title": "Famed hacker George Hotz admits AI is now smarter than he is, six months after calling coding agents a costly mistake",
-      "summary": "In a blog post, famed US hacker George Hotz admits that current AI models such as Astra 6.2, Gemini Neon, and Fable 5.2 write better code than he does. \"AI is smarter than me and…",
-      "link": "https://the-decoder.com/famed-hacker-george-hotz-admits-ai-is-now-smarter-than-he-is-six-months-after-calling-coding-agents-a-costly-mistake/",
-      "image": "https://the-decoder.com/wp-content/uploads/2026/12/hacker_wave.png",
-      "source": "The Decoder",
-      "region": "mundo",
-      "category": "Mundo",
-      "published_at": "2026-12-02T20:37:49+00:00"
-    },
-    {
-      "id": "fea5ba0afc0f3f7e",
-      "title": "The Generative AI Recommender Report 2026: A Landscape on Semantic IDs, Reinforcement Learning RL and Single-Model Serving",
-      "summary": "The Generative Recommender Report 2026 maps 24 systems from 12 companies. Kuaishou, Tencent and Pinterest fold cascade stages into 1 model in production, and Yandex SONA lifted…",
-      "link": "https://www.marktechpost.com/2026/12/02/generative-ai-recommender-report-2026/",
-      "image": "https://s.w.org/images/core/emoji/17.0.2/72x72/25b6.png",
-      "source": "MarkTechPost",
-      "region": "mundo",
-      "category": "Pesquisa",
-      "published_at": "2026-12-02T20:27:53+00:00"
-    },
-    {
-      "id": "b29cd02dde08de01",
-      "title": "The demand for frontier intelligence",
-      "summary": "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities.",
-      "link": "https://openai.com/index/the-demand-for-frontier-intelligence",
-      "image": null,
-      "source": "OpenAI",
-      "region": "mundo",
-      "category": "Modelos",
-      "published_at": "2026-12-02T20:00:00+00:00"
-    },
-    {
-      "id": "cb268dfcb2ffdabc",
-      "title": "How Leave a Nest’s CIO caught an outdated slide with his dot",
-      "summary": "The day before a seminar, George Yoshida’s dot spotted an outdated slide. The CIO of Leave a Nest shares how his dot also helps him handle IT requests in Slack.",
-      "link": "https://openai.com/business/customer-stories/leave-a-nest",
-      "image": null,
-      "source": "OpenAI",
-      "region": "mundo",
-      "category": "Modelos",
-      "published_at": "2026-12-02T20:00:00+00:00"
-    },
-    {
-      "id": "8eb2480b7e2e0a34",
-      "title": "Google launches real-time audio models Gemini 4 Live and Gemini 4 Live Translate",
-      "summary": "Google is launching two new real-time audio models, Gemini 4 Live and Gemini 4 Live Translate. The company says Gemini 4 Live starts responding in 0.39 seconds, more than three…",
-      "link": "https://the-decoder.com/google-launches-real-time-audio-models-gemini-4-live-and-gemini-4-live-translate/",
-      "image": "https://the-decoder.com/wp-content/uploads/2026/09/gemini_voice_audio.png",
-      "source": "The Decoder",
-      "region": "mundo",
-      "category": "Mundo",
-      "published_at": "2026-12-02T19:43:05+00:00"
-    },
-    {
-      "id": "d2fdc11d0eb5e025",
-      "title": "Perplexity caught an autonomous AI hacker trying to steal tokens",
-      "summary": "The cyberattack targeting Perplexity was carried out using an open source harness called Cairn, similar to the widely used Artex hacking tool.",
-      "link": "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/",
-      "image": null,
-      "source": "TechCrunch",
-      "region": "mundo",
-      "category": "Produtos",
-      "published_at": "2026-12-02T19:29:16+00:00"
-    },
-    {
-      "id": "ace6b6732f4a34e3",
-      "title": "Google reveals Gemini 4 Live and Gemini 4 Live Translate with a major speed boost",
-      "summary": "Google's voice models are finally getting the Gemini 4 treatment.",
-      "link": "https://arstechnica.com/ai/2026/12/google-reveals-gemini-4-live-and-gemini-4-live-translate-with-a-major-speed-boost/",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/04/gemini-general-2-500x500.jpg",
-      "source": "Ars Technica",
-      "region": "mundo",
-      "category": "Mundo",
-      "published_at": "2026-12-02T19:21:36+00:00"
-    },
-    {
-      "id": "e1a7f44f0d4246e9",
-      "title": "Dots do ChatGPT chegam para mais usuários no Brasil",
-      "summary": "Dots do ChatGPT chegam para mais usuários no Brasil A OpenAI anunciou, nesta quarta-feira (2), a chegada dos Dots aos assinantes do ChatGPT Plus no Brasil . Os agentes de…",
-      "link": "https://canaltech.com.br/inteligencia-artificial/dots-do-chatgpt-chegam-para-mais-usuarios-no-brasil/",
-      "image": "https://tl.ctcdn.com.br/IMwdVAyGyYd66WF6TTZ4h_atNZw=/400x225/smart/filters:format(webp):quality(85)/5f64221e-2b4b-480e-ae79-3b88fd220810.png",
-      "source": "Canaltech",
-      "region": "brasil",
-      "category": "Brasil",
-      "published_at": "2026-12-02T19:15:04+00:00"
     }
   ]
 }
