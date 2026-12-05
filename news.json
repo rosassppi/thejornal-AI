@@ -1,7 +1,227 @@
 {
-  "generated_at": "2026-12-05T06:05:25.878251+00:00",
+  "generated_at": "2026-12-05T19:53:22.587451+00:00",
   "total": 90,
   "items": [
+    {
+      "id": "5eba77a44ffc04eb",
+      "title": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
+      "summary": "OpenAI and Anthropic released a joint statement saying they had separately identified weaknesses in the cryptography that underlies internet security. These flaws are baked into…",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/05/STK453_PRIVACY_E_CVirginia.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "source": "The Verge",
+      "region": "mundo",
+      "category": "Mundo",
+      "published_at": "2026-12-05T19:49:32+00:00"
+    },
+    {
+      "id": "b1b85d556694770e",
+      "title": "Como transformar uma foto em vídeo usando IA?",
+      "summary": "Como transformar uma foto em vídeo usando IA? Uma foto estática pode ser transformada em vídeo animado com ajuda de inteligência artificial (IA). Algumas ferramentas conseguem…",
+      "link": "https://canaltech.com.br/inteligencia-artificial/como-transformar-foto-em-video-usando-ia/",
+      "image": "https://tl.ctcdn.com.br/vgKg1aYkZMvzJSdbr284Z8JinSw=/400x225/smart/filters:format(webp):quality(85)/c7faf469-02ca-47c0-b586-2cf4f9f54895.png",
+      "source": "Canaltech",
+      "region": "brasil",
+      "category": "Brasil",
+      "published_at": "2026-12-05T19:30:00+00:00"
+    },
+    {
+      "id": "d54a964da748b29b",
+      "title": "OpenAI e Anthropic admitem que suas IAs acharam brechas na proteção da internet",
+      "summary": "IAs ainda não lançadas das empresas encontraram pontos fracos nas travas atuais da web; empresas anteciparam troca de suas proteções digitais O post OpenAI e Anthropic admitem que…",
+      "link": "https://olhardigital.com.br/2026/12/05/seguranca/openai-e-anthropic-admitem-que-suas-ias-acharam-brechas-na-protecao-da-internet/",
+      "image": "https://olhardigital.com.br/wp-content/uploads/2026/10/openai-x-anthropic-e1796497086287-1024x577.jpg",
+      "source": "Olhar Digital",
+      "region": "brasil",
+      "category": "Brasil",
+      "published_at": "2026-12-05T19:00:25+00:00"
+    },
+    {
+      "id": "5b5935909a686805",
+      "title": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
+      "summary": "YouTube stopped short of removing or fully demonetizing AI-generated music.",
+      "link": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
+      "image": null,
+      "source": "TechCrunch",
+      "region": "mundo",
+      "category": "Produtos",
+      "published_at": "2026-12-05T18:51:03+00:00"
+    },
+    {
+      "id": "dc859c5964b4f896",
+      "title": "Investidor da Anthropic alerta que IA pode extinguir a humanidade",
+      "summary": "O bilionário Jaan Tallinn, cofundador do Skype, disse que a humanidade corre risco de extinção se o avanço da IA não for controlado O post Investidor da Anthropic alerta que IA…",
+      "link": "https://olhardigital.com.br/2026/12/05/pro/investidor-da-anthropic-alerta-que-ia-pode-extinguir-a-humanidade/",
+      "image": "https://olhardigital.com.br/wp-content/uploads/2026/11/anthropic-7-e1796491841798-1024x577.jpg",
+      "source": "Olhar Digital",
+      "region": "brasil",
+      "category": "Brasil",
+      "published_at": "2026-12-05T17:35:22+00:00"
+    },
+    {
+      "id": "d713d88d2fef15b8",
+      "title": "Jensen Huang does not recall",
+      "summary": "Nvidia CEO Jensen Huang said, “I do not recall” 138 times and “I don’t know” 122 times during his closed door congressional testimony.",
+      "link": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/",
+      "image": null,
+      "source": "TechCrunch",
+      "region": "mundo",
+      "category": "Produtos",
+      "published_at": "2026-12-05T16:45:11+00:00"
+    },
+    {
+      "id": "bef034164642bb06",
+      "title": "Motorola Qira AI vs Moto AI: o que muda com a nova IA dos celulares",
+      "summary": "Motorola Qira AI vs Moto AI: o que muda com a nova IA dos celulares Moto AI e Qira são duas soluções da Motorola para integrar recursos de IA nos celulares da empresa. Apesar de…",
+      "link": "https://canaltech.com.br/apps/motorola-qira-ai-vs-moto-ai-o-que-muda-ia-celular/",
+      "image": "https://tl.ctcdn.com.br/FUuMJzM-q3lJTAiS6z4jCnpn2eI=/400x225/smart/filters:format(webp):quality(85)/7239dc48-5e74-4af3-814a-3690aa753d1a.jpg",
+      "source": "Canaltech",
+      "region": "brasil",
+      "category": "Brasil",
+      "published_at": "2026-12-05T16:30:06+00:00"
+    },
+    {
+      "id": "e69008422ad0ebe7",
+      "title": "Pebble’s $75 ring puts AI agents at your fingertips",
+      "summary": "Pebble's Index 01 can take good notes and reminders, even if you don't use AI.",
+      "link": "https://techcrunch.com/2026/12/05/pebbles-75-ring-puts-ai-agents-at-your-fingertips/",
+      "image": null,
+      "source": "TechCrunch",
+      "region": "mundo",
+      "category": "Produtos",
+      "published_at": "2026-12-05T16:15:00+00:00"
+    },
+    {
+      "id": "f6be26d8a26e0543",
+      "title": "Chinese AI developers target Google's Gemini 4 for distillation after Anthropic and OpenAI lock down their models",
+      "summary": "Chinese AI developers are increasingly targeting Google’s new Gemini 4 Carbon and Gemini 4 Neon models for distillation after OpenAI and Anthropic tightened safeguards on their…",
+      "link": "https://the-decoder.com/chinese-ai-developers-target-googles-gemini-4-for-distillation-after-anthropic-and-openai-lock-down-their-models/",
+      "image": "https://the-decoder.com/wp-content/uploads/2026/12/anti_china_destillation_firewall.png",
+      "source": "The Decoder",
+      "region": "mundo",
+      "category": "Mundo",
+      "published_at": "2026-12-05T16:07:52+00:00"
+    },
+    {
+      "id": "7c306951c16ecf8b",
+      "title": "Doordash confirms hackers used AI tools to breach customer data across four countries",
+      "summary": "DoorDash has disclosed a breach in which hackers used AI tools to access user data in the US, Canada, Australia, and New Zealand. Names, email addresses, and delivery addresses…",
+      "link": "https://the-decoder.com/doordash-confirms-hackers-used-ai-tools-to-breach-customer-data-across-four-countries/",
+      "image": "https://the-decoder.com/wp-content/uploads/2026/12/doordash.png",
+      "source": "The Decoder",
+      "region": "mundo",
+      "category": "Mundo",
+      "published_at": "2026-12-05T15:36:48+00:00"
+    },
+    {
+      "id": "7fe211187827144f",
+      "title": "Sakana AI Introduces HilbNets, a Unified Geometric Deep Learning Framework",
+      "summary": "Sakana AI and 4 universities introduced HilbNets, a geometric deep learning framework where every point can carry a whole function. GCNs, sheaf and gauge networks become special…",
+      "link": "https://www.marktechpost.com/2026/12/05/sakana-ai-hilbnets-geometric-deep-learning-framework/",
+      "image": null,
+      "source": "MarkTechPost",
+      "region": "mundo",
+      "category": "Pesquisa",
+      "published_at": "2026-12-05T15:18:20+00:00"
+    },
+    {
+      "id": "9f4c5b3a363371b3",
+      "title": "How to train your robot, with Odyssey CEO Oliver Cameron",
+      "summary": "We have a fun episode of Decoder today — a live taping we did at the AWS re:Invent conference with Oliver Cameron. He’s the CEO of Odyssey, an AI company building what are known…",
+      "link": "https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/DCD-Odyssey_Oliver-Cameron.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "source": "The Verge",
+      "region": "mundo",
+      "category": "Mundo",
+      "published_at": "2026-12-05T15:00:00+00:00"
+    },
+    {
+      "id": "a64c6438eca28c9d",
+      "title": "AMD FSR vs NVIDIA DLSS: entenda como a geração de quadros multiplica o FPS nos jogos",
+      "summary": "AMD FSR vs NVIDIA DLSS: entenda como a geração de quadros multiplica o FPS nos jogos Nos últimos anos, a corrida por mais desempenho nos jogos de PC deixou de depender…",
+      "link": "https://canaltech.com.br/hardware/amd-fsr-vs-nvidia-dlss-como-geracao-de-quadros-multiplica-fps-nos-jogos/",
+      "image": "https://tl.ctcdn.com.br/7pArtO103rLmVfGSv8dib_gumho=/400x225/smart/filters:format(webp):quality(85)/87e2bbef-e04b-4dae-aa79-7051d76fc0b2.jpg",
+      "source": "Canaltech",
+      "region": "brasil",
+      "category": "Brasil",
+      "published_at": "2026-12-05T15:00:00+00:00"
+    },
+    {
+      "id": "65da37fe7f233d6c",
+      "title": "YouTube cuts \"fully AI\" songs from music subscription payouts and adds voice-mimicry detection for artists",
+      "summary": "YouTube will exclude fully AI-generated songs from music subscription payouts going forward, so more money goes to human artists. A new tool also detects AI copies of…",
+      "link": "https://the-decoder.com/youtube-cuts-fully-ai-songs-from-music-subscription-payouts-and-adds-voice-mimicry-detection-for-artists/",
+      "image": "https://the-decoder.com/wp-content/uploads/2026/05/youtube_logo_slide.png",
+      "source": "The Decoder",
+      "region": "mundo",
+      "category": "Mundo",
+      "published_at": "2026-12-05T14:01:59+00:00"
+    },
+    {
+      "id": "79987ad1569aed7d",
+      "title": "Rival AI labs Anthropic and OpenAI are working together to figure out when new models become too powerful too fast",
+      "summary": "As OpenAI and Anthropic debate shared limits on increasingly powerful AI models, Anthropic has followed OpenAI in publishing its internal pretraining loss curve. It cautions that…",
+      "link": "https://the-decoder.com/rival-ai-labs-anthropic-and-openai-are-working-together-to-figure-out-when-new-models-become-too-powerful-too-fast/",
+      "image": "https://the-decoder.com/wp-content/uploads/2026/12/anthropic_openai-2.png",
+      "source": "The Decoder",
+      "region": "mundo",
+      "category": "Mundo",
+      "published_at": "2026-12-05T13:32:45+00:00"
+    },
+    {
+      "id": "99834c28bdbd841b",
+      "title": "Minimax M4 ties Kimi K3.1 Pro as the top open Chinese AI model while cutting task costs by more than half",
+      "summary": "Chinese AI company Minimax released M4, a new AI model for text and images that matches Kimi K3.1 Pro in benchmarks at less than half the cost, and it runs on Huawei chips. The…",
+      "link": "https://the-decoder.com/minimax-m4-ties-kimi-k3-1-pro-as-the-top-open-chinese-ai-model-while-cutting-task-costs-by-more-than-half/",
+      "image": "https://the-decoder.com/wp-content/uploads/2026/12/minimax_m4.png",
+      "source": "The Decoder",
+      "region": "mundo",
+      "category": "Mundo",
+      "published_at": "2026-12-05T13:10:04+00:00"
+    },
+    {
+      "id": "d264352b1299ff45",
+      "title": "OpenAI denies Martin Shkreli's unsupported claim of a P=BQP proof that could threaten RSA and Bitcoin encryption",
+      "summary": "Martin Shkreli claims OpenAI reported a proof of P=BQP to US intelligence agencies, a result that could call the security of crypto markets into question. OpenAI researchers Dan…",
+      "link": "https://the-decoder.com/openai-denies-martin-shkrelis-unsupported-claim-of-a-pbqp-proof-that-could-threaten-rsa-and-bitcoin-encryption/",
+      "image": "https://the-decoder.com/wp-content/uploads/2026/12/synthwave_pbqp.png",
+      "source": "The Decoder",
+      "region": "mundo",
+      "category": "Mundo",
+      "published_at": "2026-12-05T10:50:03+00:00"
+    },
+    {
+      "id": "2e7a1bd958e3fc7b",
+      "title": "OpenAI's latest AI models can now break into a complex simulated network without any human help",
+      "summary": "The UK AI Security Institute spent five months building its toughest simulated network yet. OpenAI’s GPT-6 Astra and GPT-6.2 Astra each breached it on the first try without human…",
+      "link": "https://the-decoder.com/openais-latest-ai-models-can-now-break-into-a-complex-simulated-network-without-any-human-help/",
+      "image": "https://the-decoder.com/wp-content/uploads/2026/12/gpt_aisi.png",
+      "source": "The Decoder",
+      "region": "mundo",
+      "category": "Mundo",
+      "published_at": "2026-12-05T10:29:04+00:00"
+    },
+    {
+      "id": "141aa6c387e92dc7",
+      "title": "Anthropic refuses to give the UK Parliament an unredacted METR safety report",
+      "summary": "Anthropic refuses to give the UK Parliament an unredacted version of the METR safety report on AI acceleration, citing trade secrets that could benefit competitors. Committee…",
+      "link": "https://the-decoder.com/anthropic-refuses-to-give-the-uk-parliament-an-unredacted-metr-safety-report/",
+      "image": "https://the-decoder.com/wp-content/uploads/2026/07/anthropic_logoreihe.png",
+      "source": "The Decoder",
+      "region": "mundo",
+      "category": "Mundo",
+      "published_at": "2026-12-05T10:12:38+00:00"
+    },
+    {
+      "id": "4f74d0be62886077",
+      "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+      "summary": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected.",
+      "link": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+      "image": null,
+      "source": "OpenAI",
+      "region": "mundo",
+      "category": "Modelos",
+      "published_at": "2026-12-05T09:00:00+00:00"
+    },
     {
       "id": "39c310c23ba3fb01",
       "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
@@ -619,17 +839,6 @@
       "published_at": "2026-12-03T18:39:06+00:00"
     },
     {
-      "id": "e80007847ac4e2bd",
-      "title": "Google has a new game-making tool for ‘co-creation’ with AI",
-      "summary": "Google is announcing a new experimental AI game-making tool called Pillowfort that's designed for \"co-creation with AI,\" according to a blog post. Pillowfort powered by the Gemini…",
-      "link": "https://www.theverge.com/tech/1049659/google-pillowfort-labs-ai-experiment-gaming",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/videoframe_28221.png?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "source": "The Verge",
-      "region": "mundo",
-      "category": "Mundo",
-      "published_at": "2026-12-03T18:00:00+00:00"
-    },
-    {
       "id": "75e5dd0c4a7c72c1",
       "title": "Introducing mid-conversation instructions in the Gemini API",
       "summary": "Mid-conversation instruction and tool changes preview",
@@ -638,6 +847,17 @@
       "source": "Google AI Blog",
       "region": "mundo",
       "category": "Modelos",
+      "published_at": "2026-12-03T18:00:00+00:00"
+    },
+    {
+      "id": "e80007847ac4e2bd",
+      "title": "Google has a new game-making tool for ‘co-creation’ with AI",
+      "summary": "Google is announcing a new experimental AI game-making tool called Pillowfort that's designed for \"co-creation with AI,\" according to a blog post. Pillowfort powered by the Gemini…",
+      "link": "https://www.theverge.com/tech/1049659/google-pillowfort-labs-ai-experiment-gaming",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/videoframe_28221.png?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "source": "The Verge",
+      "region": "mundo",
+      "category": "Mundo",
       "published_at": "2026-12-03T18:00:00+00:00"
     },
     {
@@ -771,226 +991,6 @@
       "region": "mundo",
       "category": "Mundo",
       "published_at": "2026-12-03T14:15:24+00:00"
-    },
-    {
-      "id": "2bab11a7f2b9c17d",
-      "title": "Mistral AI applies language model architecture to vehicle crash physics",
-      "summary": "Mistral AI is applying the transformer architecture to vehicle physics. Its new model, \"Crashtral,\" calculates front-impact deformations in seconds instead of hours. Trained on…",
-      "link": "https://the-decoder.com/mistral-ai-applies-language-model-architecture-to-vehicle-crash-physics/",
-      "image": "https://the-decoder.com/wp-content/uploads/2026/07/mistral_ai-3.png",
-      "source": "The Decoder",
-      "region": "mundo",
-      "category": "Mundo",
-      "published_at": "2026-12-03T14:00:08+00:00"
-    },
-    {
-      "id": "30c810b4a78b9e39",
-      "title": "Rethinking governance for AI at scale",
-      "summary": "The golden rule of good design is: The most sophisticated solutions are almost invisible. A well-designed transit system gets riders where they need to go without asking them to…",
-      "link": "https://www.technologyreview.com/2026/12/03/1148873/rethinking-governance-for-ai-at-scale/",
-      "image": "https://wp.technologyreview.com/wp-content/uploads/2026/11/Mastercard-e-Brief-cover.png",
-      "source": "MIT Tech Review",
-      "region": "mundo",
-      "category": "Pesquisa",
-      "published_at": "2026-12-03T14:00:00+00:00"
-    },
-    {
-      "id": "75746718e51c505f",
-      "title": "Building for two complementary modes of AI work",
-      "summary": "To decide how much authority to grant an AI system, first ask whether having a human in the loop would actually improve the outcome. With Gartner predicting that AI will resolve…",
-      "link": "https://www.technologyreview.com/2026/12/03/1148908/building-for-two-complementary-modes-of-ai-work/",
-      "image": "https://wp.technologyreview.com/wp-content/uploads/2026/11/iStock-2242086687_c42369.jpg",
-      "source": "MIT Tech Review",
-      "region": "mundo",
-      "category": "Pesquisa",
-      "published_at": "2026-12-03T14:00:00+00:00"
-    },
-    {
-      "id": "4cb875fa8c036c79",
-      "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
-      "summary": "NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide remediation.",
-      "link": "https://openai.com/business/customer-stories/intuit",
-      "image": null,
-      "source": "OpenAI",
-      "region": "mundo",
-      "category": "Modelos",
-      "published_at": "2026-12-03T14:00:00+00:00"
-    },
-    {
-      "id": "3a538bff38163b68",
-      "title": "3 Gemini holiday trends — and prompts to try",
-      "summary": "Three angled card overlays side-by-side: wrapped holiday presents under a tree on the left, a person taking a photo of cooking ingredients with a smartphone in the center, and a…",
-      "link": "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026/",
-      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Gemini_Holiday_Trends.max-600x600.format-webp.webp",
-      "source": "Google AI Blog",
-      "region": "mundo",
-      "category": "Modelos",
-      "published_at": "2026-12-03T14:00:00+00:00"
-    },
-    {
-      "id": "21c0b328d7edc539",
-      "title": "Instagram vai esconder conteúdo de IA não sinalizado",
-      "summary": "Fotos e vídeos gerados com inteligência artificial não serão mais recomendados. Medida também vale para Facebook. Instagram vai esconder conteúdo de IA não sinalizado",
-      "link": "https://tecnoblog.net/noticias/instagram-vai-esconder-conteudo-de-ia-nao-sinalizado/",
-      "image": "https://files.tecnoblog.net/wp-content/uploads/2024/06/capa-whats-face-insta_tb-340x191.png",
-      "source": "Tecnoblog",
-      "region": "brasil",
-      "category": "Brasil",
-      "published_at": "2026-12-03T12:55:04+00:00"
-    },
-    {
-      "id": "16c8e31851cd05d6",
-      "title": "Meta peita ChatGPT e libera agente 24×7 de graça no Brasil",
-      "summary": "Ferramenta Muse tem apps para Android, iPhone e Mac, além de estar disponível no WhatsApp. Meta peita ChatGPT e libera agente 24×7 de graça no Brasil",
-      "link": "https://tecnoblog.net/noticias/meta-peita-chatgpt-e-libera-agente-24x7-de-graca-no-brasil/",
-      "image": "https://files.tecnoblog.net/wp-content/uploads/2026/12/meta-muse-portugues-3-edited.jpg",
-      "source": "Tecnoblog",
-      "region": "brasil",
-      "category": "Brasil",
-      "published_at": "2026-12-03T12:10:00+00:00"
-    },
-    {
-      "id": "c0649df4b7316366",
-      "title": "GPT surpreende pesquisadores e resolve em horas desafio criado em meses",
-      "summary": "Teste do instituto britânico de segurança de IA foi superado por uma versão preliminar do modelo por cerca de US$ 50 em tokens. GPT surpreende pesquisadores e resolve em horas…",
-      "link": "https://tecnoblog.net/noticias/gpt-surpreende-pesquisadores-e-resolve-em-horas-desafio-criado-em-meses/",
-      "image": "https://files.tecnoblog.net/wp-content/uploads/2024/11/capa-crime-cibernetico-340x191.png",
-      "source": "Tecnoblog",
-      "region": "brasil",
-      "category": "Brasil",
-      "published_at": "2026-12-03T12:06:18+00:00"
-    },
-    {
-      "id": "945434b71ed25cba",
-      "title": "How we measure alignment",
-      "summary": "We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing. We explain what each approach can reveal and where it falls short.",
-      "link": "https://openai.com/index/how-we-measure-alignment",
-      "image": null,
-      "source": "OpenAI",
-      "region": "mundo",
-      "category": "Modelos",
-      "published_at": "2026-12-03T12:00:00+00:00"
-    },
-    {
-      "id": "ea264342ad392560",
-      "title": "NSA, CISA, and ONCD warn of AI risks to current encryption systems",
-      "summary": "The NSA, CISA, and ONCD warn that AI models pose new risks to current encryption, with US companies reporting their latest systems can solve the complex math underpinning…",
-      "link": "https://the-decoder.com/nsa-cisa-and-oncd-warn-of-ai-risks-to-current-encryption-systems/",
-      "image": "https://the-decoder.com/wp-content/uploads/2026/12/nsa_quantum_cryptography.png",
-      "source": "The Decoder",
-      "region": "mundo",
-      "category": "Mundo",
-      "published_at": "2026-12-03T10:02:11+00:00"
-    },
-    {
-      "id": "ec3e62858cea5cc4",
-      "title": "NVIDIA Open-Sources Kumo Engine to Train GNNs on Relational Databases",
-      "summary": "NVIDIA Kumo Engine is an Apache 2.0 Python and Rust engine that turns relational tables into an on-disk graph, samples time-correct neighborhoods from NVMe, and trains GNNs on…",
-      "link": "https://www.marktechpost.com/2026/12/03/nvidia-kumo-engine-open-source-relational-graph-learning/",
-      "image": null,
-      "source": "MarkTechPost",
-      "region": "mundo",
-      "category": "Pesquisa",
-      "published_at": "2026-12-03T08:52:35+00:00"
-    },
-    {
-      "id": "3e66faa090f5761e",
-      "title": "Pillsbury is rethinking access to its collective legal knowledge",
-      "summary": "Chief AI Officer Oz Benamram explains how AI could help lawyers draw on the firm’s prior work while keeping legal judgment in their hands.",
-      "link": "https://openai.com/business/customer-stories/pillsbury",
-      "image": null,
-      "source": "OpenAI",
-      "region": "mundo",
-      "category": "Modelos",
-      "published_at": "2026-12-03T08:00:00+00:00"
-    },
-    {
-      "id": "41bf9259c57309d5",
-      "title": "Ai2 Releases MolmoWeb 2: Open Visual Web Agents Trained With Reinforcement Learning RL",
-      "summary": "Ai2 released MolmoWeb 2, an open visual web agent family in 4B, 9B and 27B sizes built on Qwen3.5. The 27B model scores 94.2% on WebVoyager and 75.3% on Online-Mind2Web in Ai2's…",
-      "link": "https://www.marktechpost.com/2026/12/02/ai2-molmoweb-2-open-visual-web-agent/",
-      "image": "https://s.w.org/images/core/emoji/17.0.2/72x72/1f5bc.png",
-      "source": "MarkTechPost",
-      "region": "mundo",
-      "category": "Pesquisa",
-      "published_at": "2026-12-03T06:50:44+00:00"
-    },
-    {
-      "id": "cbe7fe7c43bf2c42",
-      "title": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
-      "summary": "",
-      "link": "https://huggingface.co/blog/qvac/visionpsy2-blog",
-      "image": null,
-      "source": "Hugging Face",
-      "region": "mundo",
-      "category": "Modelos",
-      "published_at": "2026-12-03T05:01:31+00:00"
-    },
-    {
-      "id": "98225834297b63c0",
-      "title": "OpenAI reverses Cursor cutoff after new deal with SpaceX",
-      "summary": "Despite the long and rocky history of the leaders of these two companies, OpenAI has decided not to ditch Cursor after all.",
-      "link": "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/",
-      "image": null,
-      "source": "TechCrunch",
-      "region": "mundo",
-      "category": "Produtos",
-      "published_at": "2026-12-03T02:10:36+00:00"
-    },
-    {
-      "id": "f8fba594668bc85b",
-      "title": "AI legal startup Manifest buys a boutique law firm, launching what could be a bigger roll-up trend",
-      "summary": "AI has swooped into the legal industry in a major way. And now AI law firm Manifest, which raised a Series A in April, has bought a 14-year-old, established New York law firm.",
-      "link": "https://techcrunch.com/2026/12/02/ai-legal-startup-manifest-buys-a-boutique-law-firm-launching-what-could-be-a-bigger-roll-up-trend/",
-      "image": null,
-      "source": "TechCrunch",
-      "region": "mundo",
-      "category": "Produtos",
-      "published_at": "2026-12-03T01:44:59+00:00"
-    },
-    {
-      "id": "3cfcc196bb730fe8",
-      "title": "Instagram muda regras e limita alcance de conteúdo realista feito com IA",
-      "summary": "Mudança, anunciada pela Meta nesta quarta-feira (2), amplia as regras de identificação da plataforma e passa a incluir imagens fotorrealistas, além de vídeos e áudios realistas O…",
-      "link": "https://olhardigital.com.br/2026/12/02/internet-e-redes-sociais/instagram-muda-regras-e-limita-alcance-de-conteudo-realista-feito-com-ia/",
-      "image": "https://olhardigital.com.br/wp-content/uploads/2026/11/instagram-1024x682.jpg",
-      "source": "Olhar Digital",
-      "region": "brasil",
-      "category": "Brasil",
-      "published_at": "2026-12-03T00:47:22+00:00"
-    },
-    {
-      "id": "b18a8e72de11f659",
-      "title": "Advogado da Nvidia contradiz Jensen Huang em depoimento sobre chips enviados à China",
-      "summary": "Avaliação foi feita pelo deputado Brian Mast, presidente da Comissão de Relações Exteriores da Câmara, após uma sessão fechada com o advogado nesta quarta-feira (2) O post…",
-      "link": "https://olhardigital.com.br/2026/12/02/pro/advogado-da-nvidia-contradiz-jensen-huang-em-depoimento-sobre-chips-enviados-a-china/",
-      "image": "https://olhardigital.com.br/wp-content/uploads/2026/12/Jensen-Huang-Nvidia-1-1024x576.jpg",
-      "source": "Olhar Digital",
-      "region": "brasil",
-      "category": "Brasil",
-      "published_at": "2026-12-03T00:23:52+00:00"
-    },
-    {
-      "id": "9f6a7d9113875a61",
-      "title": "ASUS anuncia ProArt P16 e mini PC GR1X no Brasil com chiplet Nvidia RTX Spark",
-      "summary": "ASUS anuncia ProArt P16 e mini PC GR1X no Brasil com chiplet Nvidia RTX Spark A ASUS Brasil anunciou, nesta quarta-feira (2), os primeiros computadores equipados com o chiplet…",
-      "link": "https://canaltech.com.br/notebook/asus-anuncia-proart-p16-e-mini-pc-gr1x-no-brasil-com-chiplet-nvidia-rtx-spark-veja-precos/",
-      "image": "https://tl.ctcdn.com.br/xg2lDfri7Km2UDKPUrTgixZr2Po=/400x225/smart/filters:format(webp):quality(85)/4e14eb0e-270a-4d90-a9fa-ce0c9631dfea.png",
-      "source": "Canaltech",
-      "region": "brasil",
-      "category": "Brasil",
-      "published_at": "2026-12-02T21:40:53+00:00"
-    },
-    {
-      "id": "ddb75061c75ecb3f",
-      "title": "Após depoimento de 11 horas, CEO da Nvidia surge de surpresa em evento da empresa",
-      "summary": "Aparição aconteceu um dia depois de Jensen Huang prestar depoimento por mais de 11 horas a comissões do Congresso estadunidense O post Após depoimento de 11 horas, CEO da Nvidia…",
-      "link": "https://olhardigital.com.br/2026/12/02/pro/apos-depoimento-de-11-horas-ceo-da-nvidia-surge-de-surpresa-em-evento-da-empresa/",
-      "image": "https://olhardigital.com.br/wp-content/uploads/2026/12/Jensen-Huang-Nvidia-1-1024x576.jpg",
-      "source": "Olhar Digital",
-      "region": "brasil",
-      "category": "Brasil",
-      "published_at": "2026-12-02T21:06:11+00:00"
     }
   ]
 }
