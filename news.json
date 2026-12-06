@@ -1,7 +1,128 @@
 {
-  "generated_at": "2026-12-06T05:53:13.556391+00:00",
+  "generated_at": "2026-12-06T15:16:06.895722+00:00",
   "total": 90,
   "items": [
+    {
+      "id": "b76ee347f9afe2ce",
+      "title": "IA no futebol: conheça a nova patrocinadora do Palmeiras",
+      "summary": "CloudWalk será a nova patrocinadora máster do clube; marca de seu agente de IA, Pierre, ocupará o espaço central da camisa alviverde O post IA no futebol: conheça a nova…",
+      "link": "https://olhardigital.com.br/2026/12/06/pro/ia-no-futebol-conheca-a-nova-patrocinadora-do-palmeiras/",
+      "image": "https://olhardigital.com.br/wp-content/uploads/2026/11/shutterstock_2743048891-2-1024x683.jpg",
+      "source": "Olhar Digital",
+      "region": "brasil",
+      "category": "Brasil",
+      "published_at": "2026-12-06T14:30:25+00:00"
+    },
+    {
+      "id": "b39e2ddd613c1d59",
+      "title": "Além dos modelos: o papel da soberania de dados na adoção da IA pelas empresas",
+      "summary": "A consolidação da IA no ambiente corporativo exige uma arquitetura capaz de integrar diferentes modelos e plataformas O post Além dos modelos: o papel da soberania de dados na…",
+      "link": "https://olhardigital.com.br/2026/12/06/inteligencia-artificial/alem-dos-modelos-o-papel-da-soberania-de-dados-na-adocao-da-ia-pelas-empresas/",
+      "image": null,
+      "source": "Olhar Digital",
+      "region": "brasil",
+      "category": "Brasil",
+      "published_at": "2026-12-06T14:03:00+00:00"
+    },
+    {
+      "id": "5834f633d0523f24",
+      "title": "Less news coverage pushed Claude users to seek more voting guidance",
+      "summary": "About 10 percent of US conversations on Claude.ai touched on politics on Election Day, the highest share Anthropic had seen during a US election. The less news coverage a race or…",
+      "link": "https://the-decoder.com/less-news-coverage-pushed-claude-users-to-seek-more-voting-guidance/",
+      "image": "https://the-decoder.com/wp-content/uploads/2026/12/anthropic_midterms.png",
+      "source": "The Decoder",
+      "region": "mundo",
+      "category": "Mundo",
+      "published_at": "2026-12-06T14:01:43+00:00"
+    },
+    {
+      "id": "178399d036a5ec47",
+      "title": "Testei minha primeira impressora 3D e já quero ter uma em casa",
+      "summary": "Testei minha primeira impressora 3D e já quero ter uma em casa Quando recebi a Elegoo Centauri Carbon 2 para testes aqui no Canaltech, já imaginava a quantidade de vídeos que…",
+      "link": "https://canaltech.com.br/produtos/testei-minha-primeira-impressora-3d-e-ja-quero-ter-uma-em-casa/",
+      "image": "https://tl.ctcdn.com.br/X-rgbet3WfRlEUJfdNv7sVi9pV8=/400x225/smart/filters:format(webp):quality(85)/c5984920-4007-4418-81c6-52fb3d2fd08d.jpg",
+      "source": "Canaltech",
+      "region": "brasil",
+      "category": "Brasil",
+      "published_at": "2026-12-06T13:30:02+00:00"
+    },
+    {
+      "id": "cf2b1bc09bebf124",
+      "title": "Clay Mathematics Institute calls the Riemann proof \"a moment of enormous historic significance\" but won't pay until humans understand it",
+      "summary": "The Clay Mathematics Institute calls Anthropic researcher Levent Alpöge’s formally verified proof of the Riemann hypothesis historic but is holding off on awarding the $1 million…",
+      "link": "https://the-decoder.com/clay-mathematics-institute-calls-the-riemann-proof-a-moment-of-enormous-historic-significance-but-wont-pay-until-humans-understand-it/",
+      "image": "https://the-decoder.com/wp-content/uploads/2026/12/riemann_synthwave.png",
+      "source": "The Decoder",
+      "region": "mundo",
+      "category": "Mundo",
+      "published_at": "2026-12-06T13:00:23+00:00"
+    },
+    {
+      "id": "27c39af346a168e8",
+      "title": "Pangram's own CEO says people trust the AI detector more than they should",
+      "summary": "Even Pangram CEO Max Spero says the detector isn't perfectly accurate. Its weakest spot is mixed human-AI writing, where it got the classification right only 65 percent of the…",
+      "link": "https://the-decoder.com/pangrams-own-ceo-says-people-trust-the-ai-detector-more-than-they-should/",
+      "image": "https://the-decoder.com/wp-content/uploads/2026/07/pangram_logo.png",
+      "source": "The Decoder",
+      "region": "mundo",
+      "category": "Mundo",
+      "published_at": "2026-12-06T11:44:43+00:00"
+    },
+    {
+      "id": "5f9917b93a1b7d53",
+      "title": "AI models may be building Plato's vision of one shared factual world",
+      "summary": "Stanford researchers transferred internal signals between 12 language models from eight families without retraining them. A simple mathematical transformation let one model use…",
+      "link": "https://the-decoder.com/ai-models-may-be-building-platos-vision-of-one-shared-factual-world/",
+      "image": "https://the-decoder.com/wp-content/uploads/2026/12/platos_key.png",
+      "source": "The Decoder",
+      "region": "mundo",
+      "category": "Mundo",
+      "published_at": "2026-12-06T11:10:17+00:00"
+    },
+    {
+      "id": "757e36498db6244b",
+      "title": "O que é o Claude Design? Entenda o que a ferramenta pode fazer",
+      "summary": "O que é o Claude Design? Entenda o que a ferramenta pode fazer O Claude Design é uma ferramenta para criar artes, elementos gráficos e outros ativos visuais dentro da IA da…",
+      "link": "https://canaltech.com.br/inteligencia-artificial/o-que-e-claude-design/",
+      "image": "https://tl.ctcdn.com.br/S8dRk5R8DVPXUCaNHQd24-zvfIM=/400x225/smart/filters:format(webp):quality(85)/4ef463f1-605c-4ee7-be94-35fafeebbf38.png",
+      "source": "Canaltech",
+      "region": "brasil",
+      "category": "Brasil",
+      "published_at": "2026-12-06T10:30:00+00:00"
+    },
+    {
+      "id": "f087e7a1b3883ec7",
+      "title": "An OpenAI model could close a chapter in mathematics spanning more than a century if its claimed proof holds up",
+      "summary": "An OpenAI AI model reportedly disproved the generalized Poincaré conjecture, another Millennium Prize Problem. One proof approach has already been verified in the formal language…",
+      "link": "https://the-decoder.com/an-openai-model-could-close-a-chapter-in-mathematics-spanning-more-than-a-century-if-its-claimed-proof-holds-up/",
+      "image": "https://the-decoder.com/wp-content/uploads/2026/12/poincare_proof.png",
+      "source": "The Decoder",
+      "region": "mundo",
+      "category": "Mundo",
+      "published_at": "2026-12-06T09:57:43+00:00"
+    },
+    {
+      "id": "d054344946dc9b0b",
+      "title": "A fake mini-internet built for under $20 can train AI research tools that outperform systems trained on the live web",
+      "summary": "Ai2 trained its DR Tulu 2 research agent in a search environment that cost $17.52 to build instead of paying for a commercial search API. With just 4 billion parameters, the agent…",
+      "link": "https://the-decoder.com/a-fake-mini-internet-built-for-under-20-can-train-ai-research-tools-that-outperform-systems-trained-on-the-live-web/",
+      "image": "https://the-decoder.com/wp-content/uploads/2026/12/Ai2-Logo-Wall-GPT-Image-2.jpg",
+      "source": "The Decoder",
+      "region": "mundo",
+      "category": "Mundo",
+      "published_at": "2026-12-06T09:47:05+00:00"
+    },
+    {
+      "id": "3cd795af3ffef190",
+      "title": "A corrida pela IA deu origem a outra corrida: a da cibersegurança | GITEX 2026",
+      "summary": "Estamos falando da Gitex, em Dubai. O Olhar Digital estará presente no evento O post A corrida pela IA deu origem a outra corrida: a da cibersegurança | GITEX 2026 apareceu…",
+      "link": "https://olhardigital.com.br/2026/12/06/seguranca/a-corrida-pela-ia-deu-origem-a-outra-corrida-a-da-ciberseguranca-gitex-2026/",
+      "image": "https://olhardigital.com.br/wp-content/uploads/2025/05/seguranca_online-1024x683.jpg",
+      "source": "Olhar Digital",
+      "region": "brasil",
+      "category": "Brasil",
+      "published_at": "2026-12-06T07:05:00+00:00"
+    },
     {
       "id": "ea4a2ae9babfaf9e",
       "title": "Amazon Releases Chronos-3, a 1.5B Time Series Model Steered by Text",
@@ -12,6 +133,17 @@
       "region": "mundo",
       "category": "Pesquisa",
       "published_at": "2026-12-06T04:15:25+00:00"
+    },
+    {
+      "id": "ea1ea82aff364a7e",
+      "title": "Brooklyn art space faces backlash after hosting Palantir holiday party",
+      "summary": "Pioneer Works, a non-profit arts venue in Red Hook, Brooklyn, is facing intense backlash and has been forced to apologize after hosting Palantir's holiday party. Dozens of…",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/image.webp?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "source": "The Verge",
+      "region": "mundo",
+      "category": "Mundo",
+      "published_at": "2026-12-05T22:46:47+00:00"
     },
     {
       "id": "30dcb36e482c6904",
@@ -859,138 +991,6 @@
       "region": "mundo",
       "category": "Mundo",
       "published_at": "2026-12-03T19:21:05+00:00"
-    },
-    {
-      "id": "ed90109a5ae07fd2",
-      "title": "LinkedIn quer reduzir IA nos posts, mas dados mostram o oposto",
-      "summary": "Levantamento classificou 40% das publicações como geradas por inteligência artificial. LinkedIn quer reduzir IA nos posts, mas dados mostram o oposto",
-      "link": "https://tecnoblog.net/noticias/linkedin-quer-reduzir-ia-nos-posts-mas-dados-mostram-o-oposto/",
-      "image": "https://files.tecnoblog.net/wp-content/uploads/2022/03/linkedin-capa-2-340x191.jpg",
-      "source": "Tecnoblog",
-      "region": "brasil",
-      "category": "Brasil",
-      "published_at": "2026-12-03T19:18:28+00:00"
-    },
-    {
-      "id": "094d5cb14035e559",
-      "title": "Microsoft sued by families sick of data center’s 24/7 noise, high-pitched squealing",
-      "summary": "Microsoft-linked New Jersey data center is destroying kids’ lives, lawsuit says.",
-      "link": "https://arstechnica.com/tech-policy/2026/12/microsoft-sued-by-families-sick-of-data-centers-24-7-noise-high-pitched-squealing/",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/09/DataOne-drone-image-via-Sustain-SJ-500x500-1796320629.jpg",
-      "source": "Ars Technica",
-      "region": "mundo",
-      "category": "Mundo",
-      "published_at": "2026-12-03T18:39:06+00:00"
-    },
-    {
-      "id": "75e5dd0c4a7c72c1",
-      "title": "Introducing mid-conversation instructions in the Gemini API",
-      "summary": "Mid-conversation instruction and tool changes preview",
-      "link": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
-      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/hero_light_1a_horizon_2784x1566.max-600x600.format-webp.webp",
-      "source": "Google AI Blog",
-      "region": "mundo",
-      "category": "Modelos",
-      "published_at": "2026-12-03T18:00:00+00:00"
-    },
-    {
-      "id": "e80007847ac4e2bd",
-      "title": "Google has a new game-making tool for ‘co-creation’ with AI",
-      "summary": "Google is announcing a new experimental AI game-making tool called Pillowfort that's designed for \"co-creation with AI,\" according to a blog post. Pillowfort powered by the Gemini…",
-      "link": "https://www.theverge.com/tech/1049659/google-pillowfort-labs-ai-experiment-gaming",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/videoframe_28221.png?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "source": "The Verge",
-      "region": "mundo",
-      "category": "Mundo",
-      "published_at": "2026-12-03T18:00:00+00:00"
-    },
-    {
-      "id": "cc81c93ee0e11daa",
-      "title": "My AI shopping agent failed me on Black Friday",
-      "summary": "Leading up to the holiday shopping season, tech companies have introduced consumer-facing bots that can read a person's email, browse the web, and supposedly make purchases on…",
-      "link": "https://www.theverge.com/report/1049633/black-friday-cyber-monday-agentic-ai-shopping-test",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/10/STKS539_AI_AGENTS_SHOPPING_C.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "source": "The Verge",
-      "region": "mundo",
-      "category": "Mundo",
-      "published_at": "2026-12-03T17:42:52+00:00"
-    },
-    {
-      "id": "99b5421dfae28939",
-      "title": "‘The board did not ask me to leave,’ Jensen Huang says",
-      "summary": "Nvidia CEO Jensen Huang testified that he resigned from Nvidia because he broke the company's code of conduct when he had an affair with a senior employee.",
-      "link": "https://techcrunch.com/2026/12/03/the-board-did-not-ask-me-to-leave-jensen-huang-says/",
-      "image": null,
-      "source": "TechCrunch",
-      "region": "mundo",
-      "category": "Produtos",
-      "published_at": "2026-12-03T17:36:34+00:00"
-    },
-    {
-      "id": "d44ee207c5415fbe",
-      "title": "LinkedIn still has a ton of AI posts",
-      "summary": "The AI content detection company GPTZero says its results show the percentage of LinkedIn posts it detected as written entirely with AI jumped from about 30 percent in March to 42…",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1049640/linkedin-ai-generated-posts-increase",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/09/STKS533_AI_AGENTS_HACKING_D_54a015.png?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "source": "The Verge",
-      "region": "mundo",
-      "category": "Mundo",
-      "published_at": "2026-12-03T17:30:05+00:00"
-    },
-    {
-      "id": "d6b6a32a1b442e60",
-      "title": "The latest AI news we announced in November 2026",
-      "summary": "iframe showing a hero asset moving through image cards depicting different AI news updates",
-      "link": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/",
-      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/AI_Recap_November_hero.max-600x600.format-webp.webp",
-      "source": "Google AI Blog",
-      "region": "mundo",
-      "category": "Modelos",
-      "published_at": "2026-12-03T17:00:00+00:00"
-    },
-    {
-      "id": "a874373c84227709",
-      "title": "Huang explains why Nvidia banned Megaspeed in June 2025",
-      "summary": "Nvidia stopped supplying Malaysian data center operator Megaspeed with AI chips in June 2025 after the company resisted efforts to inspect its equipment amid concerns about chip…",
-      "link": "https://techcrunch.com/2026/12/03/huang-explains-why-nvidia-banned-megaspeed-in-june-2025/",
-      "image": null,
-      "source": "TechCrunch",
-      "region": "mundo",
-      "category": "Produtos",
-      "published_at": "2026-12-03T16:40:08+00:00"
-    },
-    {
-      "id": "4f25c40a108b53be",
-      "title": "Amazon bans AI toys that taught kids about bondage and finding knives",
-      "summary": "Amazon is cracking down on the sale of AI-enabled toys after researchers found that several examples didn't have appropriate guardrails for interacting with children. The retail…",
-      "link": "https://www.theverge.com/tech/1049434/amazon-ai-chatbot-toys-removed-safety-concerns",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/12/258215_AI_toys_are_telling_kids_how_to_find_knives_and_senators_are_mad_CVirginia2.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "source": "The Verge",
-      "region": "mundo",
-      "category": "Mundo",
-      "published_at": "2026-12-03T16:24:27+00:00"
-    },
-    {
-      "id": "819365afcb32fd61",
-      "title": "Galaxy Buds 4 já teve menor preço, mas sai em 12x sem juros para presentear",
-      "summary": "Galaxy Buds 4 têm funções de IA e áudio Hi-Fi; fones da Samsung recebem desconto de 38% no prazo na Amazon e são boa opção de presente no Natal Galaxy Buds 4 já teve menor preço…",
-      "link": "https://tecnoblog.net/achados/galaxy-buds-4-ja-teve-menor-preco-mas-sai-em-12x-sem-juros-para-presentear/",
-      "image": "https://tecnoblog.net/tecnoblog.net/wp-content/themes/tb/blocks/toc-oferta/img/amz.png",
-      "source": "Tecnoblog",
-      "region": "brasil",
-      "category": "Brasil",
-      "published_at": "2026-12-03T16:16:28+00:00"
-    },
-    {
-      "id": "26935b3c2ed4e572",
-      "title": "NVIDIA Releases CodonFM 5B, an Open Codon-Level RNA Foundation Model",
-      "summary": "NVIDIA released CodonFM 5B and 5B-CDWT, two open 4.85B-parameter codon-level RNA models for mRNA design and variant scoring. The post NVIDIA Releases CodonFM 5B, an Open…",
-      "link": "https://www.marktechpost.com/2026/12/03/nvidia-codonfm-5b-rna-foundation-model/",
-      "image": null,
-      "source": "MarkTechPost",
-      "region": "mundo",
-      "category": "Pesquisa",
-      "published_at": "2026-12-03T16:11:33+00:00"
     }
   ]
 }
