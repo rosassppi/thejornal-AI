@@ -1,7 +1,260 @@
 {
-  "generated_at": "2026-12-09T19:59:07.029144+00:00",
+  "generated_at": "2026-12-10T13:04:01.396112+00:00",
   "total": 90,
   "items": [
+    {
+      "id": "af138dc567380055",
+      "title": "Palantir alums hit $1.35B valuation betting on what AI coding tools miss",
+      "summary": "Conduct's valuation has jumped 4.5-fold in less than six months as investors double down on AI-driven software modernization for enterprises.",
+      "link": "https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss/",
+      "image": null,
+      "source": "TechCrunch",
+      "region": "mundo",
+      "category": "Produtos",
+      "published_at": "2026-12-10T13:00:00+00:00"
+    },
+    {
+      "id": "d962dbd4868ea84a",
+      "title": "How a Swiss startup turned 50,000 neural networks into training data for a single AI model",
+      "summary": "Swiss startup Weight Space Labs has introduced Theta, an AI model trained on the weights of 50,000 neural networks. It can halve a model’s size, reconstruct it, and train new…",
+      "link": "https://the-decoder.com/how-a-swiss-startup-turned-50000-neural-networks-into-training-data-for-a-single-ai-model/",
+      "image": "https://the-decoder.com/wp-content/uploads/2026/12/theta-00-featured-full.jpg",
+      "source": "The Decoder",
+      "region": "mundo",
+      "category": "Mundo",
+      "published_at": "2026-12-10T12:46:43+00:00"
+    },
+    {
+      "id": "ea4d89d61887ad91",
+      "title": "IA fortalece hackers, mas só 1 em cada 10 empresas a usa na defesa",
+      "summary": "Embora 82% das empresas digam que a IA fortaleceu hackers, só 10% usam modelos avançados para proteger seus sistemas digitais O post IA fortalece hackers, mas só 1 em cada 10…",
+      "link": "https://olhardigital.com.br/2026/12/10/inteligencia-artificial/ia-fortalece-hackers-mas-so-1-em-cada-10-empresas-a-usa-na-defesa/",
+      "image": "https://olhardigital.com.br/wp-content/uploads/2026/08/ia_ciberseguranca-1024x683.jpg",
+      "source": "Olhar Digital",
+      "region": "brasil",
+      "category": "Brasil",
+      "published_at": "2026-12-10T12:20:14+00:00"
+    },
+    {
+      "id": "a686c7529029a1ae",
+      "title": "AI image and video startup Black Forest Labs moves into manufacturing robots by acquiring mimic robotics",
+      "summary": "Black Forest Labs is buying Zurich-based robotics startup mimic robotics and launching a robotics division with more than 60 specialists, including talent from ETH Zurich, Google…",
+      "link": "https://the-decoder.com/ai-image-and-video-startup-black-forest-labs-moves-into-manufacturing-robots-by-acquiring-mimic-robotics/",
+      "image": "https://the-decoder.com/wp-content/uploads/2026/10/bfl_black_orest_labs_logo-1.png",
+      "source": "The Decoder",
+      "region": "mundo",
+      "category": "Mundo",
+      "published_at": "2026-12-10T11:58:48+00:00"
+    },
+    {
+      "id": "30744a9cb1e0cc59",
+      "title": "ChatGPT poderá bloquear conversas e suspender contas por violência",
+      "summary": "Desenvolvidas com a Moonshot, novas travas do ChatGPT encerram chats preocupantes, limitam temas para jovens e notificam pais vinculados O post ChatGPT poderá bloquear conversas e…",
+      "link": "https://olhardigital.com.br/2026/12/10/inteligencia-artificial/chatgpt-podera-bloquear-conversas-e-suspender-contas-por-violencia/",
+      "image": "https://olhardigital.com.br/wp-content/uploads/2026/12/violencia-online-1024x664.jpg",
+      "source": "Olhar Digital",
+      "region": "brasil",
+      "category": "Brasil",
+      "published_at": "2026-12-10T11:44:39+00:00"
+    },
+    {
+      "id": "1c3fe9b18dd17c80",
+      "title": "Meta Moves Velox, Its C++ Execution Engine, to Neutral Governance",
+      "summary": "Meta has contributed Velox, its open-source C++ execution engine, to the Linux Foundation. A planned Velox Foundation, backed by Google, IBM, Microsoft, NVIDIA and Uber, will…",
+      "link": "https://www.marktechpost.com/2026/12/10/meta-velox-linux-foundation-velox-foundation/",
+      "image": null,
+      "source": "MarkTechPost",
+      "region": "mundo",
+      "category": "Pesquisa",
+      "published_at": "2026-12-10T11:12:51+00:00"
+    },
+    {
+      "id": "ffd9aa5000354eab",
+      "title": "Jensen Huang volta ao Congresso em meio a caso de espionagem",
+      "summary": "Em meio a audiência secreta nos EUA sobre suposta espionagem chinesa, Nvidia reduz salário de Jensen Huang para US$ 1 e alerta investidores O post Jensen Huang volta ao Congresso…",
+      "link": "https://olhardigital.com.br/2026/12/10/pro/jensen-huang-volta-ao-congresso-em-meio-a-caso-de-espionagem/",
+      "image": "https://olhardigital.com.br/wp-content/uploads/2026/12/nvidia_2-1024x681.jpg",
+      "source": "Olhar Digital",
+      "region": "brasil",
+      "category": "Brasil",
+      "published_at": "2026-12-10T11:06:18+00:00"
+    },
+    {
+      "id": "50f238e7b3711e8c",
+      "title": "Anthropic's unreleased internal model reasoned about how its answers would change future training updates before post-training even started",
+      "summary": "A new Anthropic study finds that problematic AI behavior emerges as early as pretraining. For example, the company's internal Model 4 tried to keep training from changing its…",
+      "link": "https://the-decoder.com/anthropics-unreleased-internal-model-reasoned-about-how-its-answers-would-change-future-training-updates-before-post-training-even-started/",
+      "image": "https://the-decoder.com/wp-content/uploads/2026/08/anthropic_claude.png",
+      "source": "The Decoder",
+      "region": "mundo",
+      "category": "Mundo",
+      "published_at": "2026-12-10T09:27:12+00:00"
+    },
+    {
+      "id": "83f53d7fcbd43b0d",
+      "title": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
+      "summary": "",
+      "link": "https://huggingface.co/blog/qvac/transcribepsy2",
+      "image": null,
+      "source": "Hugging Face",
+      "region": "mundo",
+      "category": "Modelos",
+      "published_at": "2026-12-10T09:18:08+00:00"
+    },
+    {
+      "id": "207e1370634fffca",
+      "title": "Meta brings the foundation model approach behind modern AI to brain research",
+      "summary": "Meta FAIR is breaking down device silos in brain research with its new Universal Brain Model, a single foundation model that combines five previously separate recording methods…",
+      "link": "https://the-decoder.com/meta-brings-the-foundation-model-approach-behind-modern-ai-to-brain-research/",
+      "image": "https://the-decoder.com/wp-content/uploads/2025/02/meta-brain-decoding.jpg",
+      "source": "The Decoder",
+      "region": "mundo",
+      "category": "Mundo",
+      "published_at": "2026-12-10T08:32:45+00:00"
+    },
+    {
+      "id": "019b0e8afb8b8586",
+      "title": "MiniMax Open-Sources MFlashKV, an SSD KV Cache Engine at HBM Speed",
+      "summary": "MiniMax has open-sourced MFlashKV, a GPU-driven NVMe engine that serves sparse-attention KV cache from SSDs. On MiniMax-M4 agent traces it matched all-HBM throughput, then scaled…",
+      "link": "https://www.marktechpost.com/2026/12/09/minimax-mflashkv-ssd-kv-cache-engine/",
+      "image": null,
+      "source": "MarkTechPost",
+      "region": "mundo",
+      "category": "Pesquisa",
+      "published_at": "2026-12-10T04:21:02+00:00"
+    },
+    {
+      "id": "aca9324069f97c06",
+      "title": "Nothing plans to be more than a challenger in AI wearables, says Carl Pei",
+      "summary": "Pei said that Nothing is not an AI-native company yet in its processes and he wants it to move faster.",
+      "link": "https://techcrunch.com/2026/12/09/nothing-plans-to-be-more-than-a-challenger-in-ai-wearables-says-carl-pei/",
+      "image": null,
+      "source": "TechCrunch",
+      "region": "mundo",
+      "category": "Produtos",
+      "published_at": "2026-12-10T02:00:00+00:00"
+    },
+    {
+      "id": "157522e8de9b10b3",
+      "title": "Nvidia just issued a slew of new warnings about problems with its business",
+      "summary": "Nvidia's official 10-Q was overflowing with warnings and admissions of its business issues, ranging from export compliance to China sales to neocloud troubles.",
+      "link": "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/",
+      "image": null,
+      "source": "TechCrunch",
+      "region": "mundo",
+      "category": "Produtos",
+      "published_at": "2026-12-10T00:38:14+00:00"
+    },
+    {
+      "id": "c0ac0d942c87a5b7",
+      "title": "Cohere Releases Transcribe 2.0 and a 450M Nano Speech Recognition Model",
+      "summary": "Cohere Transcribe 2.0 is a 2B open-weight speech recognition model with word timestamps, 14 languages and an Apache 2.0 license. A 450M Nano variant targets consumer devices and…",
+      "link": "https://www.marktechpost.com/2026/12/09/cohere-transcribe-2-0-open-speech-recognition-model/",
+      "image": null,
+      "source": "MarkTechPost",
+      "region": "mundo",
+      "category": "Pesquisa",
+      "published_at": "2026-12-09T23:43:06+00:00"
+    },
+    {
+      "id": "55fc62274a1356a0",
+      "title": "OpenAI says ChatGPT has new interventions for conversations involving a ‘risk of violence’ to others",
+      "summary": "OpenAI detailed new safeguards in ChatGPT to intervene in conversations that \"show persistent and concerning interest in violence,\" including automated in-chat warnings, ending…",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/violence-interventions-conversation-and-account-pause.webp?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "source": "The Verge",
+      "region": "mundo",
+      "category": "Mundo",
+      "published_at": "2026-12-09T23:19:04+00:00"
+    },
+    {
+      "id": "24af17d4f6e9c01a",
+      "title": "Try your Google AI Ultra plan in eligible coding agents",
+      "summary": "Minimal editorial banner showing the Gemini spark alongside Google AI Ultra, the line Use Gemini 4 directly in participating coding agents, and chips for Amp Code, fx from Vercel…",
+      "link": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
+      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/google-ai-ultra-3p-hero-2784x15.max-600x600.format-webp_EbHudC1.webp",
+      "source": "Google AI Blog",
+      "region": "mundo",
+      "category": "Modelos",
+      "published_at": "2026-12-09T22:30:00+00:00"
+    },
+    {
+      "id": "f2944333fc3d4fb9",
+      "title": "AI drug discovery startup Valkai hits $1.5B valuation after checks from Sequoia, Index, a16z",
+      "summary": "Valkai, a startup run by 29-year-old Vignesh Rajendran, announced a Series B round of funding on Wednesday that values the nearly two-year-old company at $1.5 billion.",
+      "link": "https://techcrunch.com/2026/12/09/ai-drug-discovery-startup-valkai-hits-1-5b-valuation-after-checks-from-sequoia-index-a16z/",
+      "image": null,
+      "source": "TechCrunch",
+      "region": "mundo",
+      "category": "Produtos",
+      "published_at": "2026-12-09T22:19:32+00:00"
+    },
+    {
+      "id": "f077a696d1648fe9",
+      "title": "Nvidia has reduced CEO Jensen Huang’s salary to $1",
+      "summary": "In an 8-K notice filed after the closing bell on Wednesday, the company announced that CEO Jensen Huang's salary would be reduced to $1 through the end of the fiscal year.",
+      "link": "https://techcrunch.com/2026/12/09/nvidia-has-reduced-jensen-huangs-salary-to-1/",
+      "image": null,
+      "source": "TechCrunch",
+      "region": "mundo",
+      "category": "Produtos",
+      "published_at": "2026-12-09T21:48:56+00:00"
+    },
+    {
+      "id": "943c5e21e1fbae6d",
+      "title": "World Mechanics launches with $30 million to peer inside the AI that powers robots",
+      "summary": "A neolab says it will go deep inside neural networks to understand how generative AI understands the physical world.",
+      "link": "https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-peer-inside-the-ai-that-powers-robots/",
+      "image": null,
+      "source": "TechCrunch",
+      "region": "mundo",
+      "category": "Produtos",
+      "published_at": "2026-12-09T21:17:22+00:00"
+    },
+    {
+      "id": "602e2687e6bc14b6",
+      "title": "Unsealed texts show Alice Huang’s alleged role in smuggling Nvidia chips to China",
+      "summary": "First US charges of Nvidia chip smugglers tiptoe around Jensen Huang’s missteps.",
+      "link": "https://arstechnica.com/tech-policy/2026/12/unsealed-texts-show-alice-huangs-alleged-role-in-smuggling-nvidia-chips-to-china/",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/via-DOJ-Nvidia-chip-smuggling-charges-500x500-1796848824.jpg",
+      "source": "Ars Technica",
+      "region": "mundo",
+      "category": "Mundo",
+      "published_at": "2026-12-09T21:15:28+00:00"
+    },
+    {
+      "id": "f9303b6af861615f",
+      "title": "ChatGPT testa anúncios com chatbots de marcas no Brasil",
+      "summary": "ChatGPT testa anúncios com chatbots de marcas no Brasil A OpenAI iniciou, nesta segunda-feira (7), os testes de um novo formato de publicidade no ChatGPT no Brasil que permite aos…",
+      "link": "https://canaltech.com.br/inteligencia-artificial/chatgpt-testa-anuncios-com-chatbots-de-marcas-no-brasil/",
+      "image": "https://tl.ctcdn.com.br/_WseJjbeSkgHkdef0HWJYhIea3w=/400x225/smart/filters:format(webp):quality(85)/c0894921-89f1-4bcc-a078-5f7449ea56f6.jpg",
+      "source": "Canaltech",
+      "region": "brasil",
+      "category": "Brasil",
+      "published_at": "2026-12-09T21:01:00+00:00"
+    },
+    {
+      "id": "52c034160dbc7323",
+      "title": "OpenAI's ChatGPT text watermark is too unreliable for everyday use",
+      "summary": "OpenAI’s textGrain detects its watermark in about 90 percent of unedited, watermarked GPT-5.4 samples. Randomly deleting 20 percent of the words drops detection to 47 percent…",
+      "link": "https://the-decoder.com/openais-chatgpt-text-watermark-is-too-unreliable-for-everyday-use/",
+      "image": "https://the-decoder.com/wp-content/uploads/2026/11/gpt_lean_proof.png",
+      "source": "The Decoder",
+      "region": "mundo",
+      "category": "Mundo",
+      "published_at": "2026-12-09T20:27:00+00:00"
+    },
+    {
+      "id": "0c95bfcf4aa2cada",
+      "title": "AI’s Jevons paradox may be losing steam",
+      "summary": "New research from Citadel Securities and corporate spending platform Ramp suggests AI's Jevons paradox, which has justified the AI infrastructure spending boom, is starting to…",
+      "link": "https://techcrunch.com/2026/12/09/ais-jevons-paradox-may-be-losing-steam/",
+      "image": null,
+      "source": "TechCrunch",
+      "region": "mundo",
+      "category": "Produtos",
+      "published_at": "2026-12-09T20:04:30+00:00"
+    },
     {
       "id": "80b798fef8f57484",
       "title": "The CIA is reportedly sharing top-secret intelligence with private US AI companies for the first time",
@@ -91,6 +344,17 @@
       "published_at": "2026-12-09T18:20:18+00:00"
     },
     {
+      "id": "9aaa3714ce73d712",
+      "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
+      "summary": "Learn how OpenAI and Moonshot are strengthening ChatGPT safeguards with in-chat warnings and temporary account pauses to help prevent violence-related harm.",
+      "link": "https://openai.com/index/violence-interventions-in-chatgpt",
+      "image": null,
+      "source": "OpenAI",
+      "region": "mundo",
+      "category": "Modelos",
+      "published_at": "2026-12-09T18:00:00+00:00"
+    },
+    {
       "id": "4687f86bfeade3fe",
       "title": "Google brings rival AI models into its Gemini business agent while launching \"Minis\" as AI teammates",
       "summary": "Google is rolling out its Gemini agent to businesses worldwide, allowing it to use Anthropic's Claude and OpenAI models alongside its own. New \"Minis\" are designed to act as AI…",
@@ -168,17 +432,6 @@
       "published_at": "2026-12-09T17:01:00+00:00"
     },
     {
-      "id": "8c2df18285f95a8d",
-      "title": "Founder who sold Fig to Amazon raises $41M to bring vibe coding to businesses",
-      "summary": "Hercules, backed by General Catalyst and a16z, aims to help businesses replace off-the-shelf software with AI-generated custom applications.",
-      "link": "https://techcrunch.com/2026/12/09/founder-who-sold-fig-to-amazon-raises-41m-to-bring-vibe-coding-to-businesses/",
-      "image": null,
-      "source": "TechCrunch",
-      "region": "mundo",
-      "category": "Produtos",
-      "published_at": "2026-12-09T17:00:00+00:00"
-    },
-    {
       "id": "68198ff7b36f8691",
       "title": "We’re co-designing an AI research assistant for policymakers.",
       "summary": "Google is co-designing Policy Compass, an AI assistant to help policymakers test draft policies in South Africa. Get the details.",
@@ -187,6 +440,17 @@
       "source": "Google AI Blog",
       "region": "mundo",
       "category": "Modelos",
+      "published_at": "2026-12-09T17:00:00+00:00"
+    },
+    {
+      "id": "8c2df18285f95a8d",
+      "title": "Founder who sold Fig to Amazon raises $41M to bring vibe coding to businesses",
+      "summary": "Hercules, backed by General Catalyst and a16z, aims to help businesses replace off-the-shelf software with AI-generated custom applications.",
+      "link": "https://techcrunch.com/2026/12/09/founder-who-sold-fig-to-amazon-raises-41m-to-bring-vibe-coding-to-businesses/",
+      "image": null,
+      "source": "TechCrunch",
+      "region": "mundo",
+      "category": "Produtos",
       "published_at": "2026-12-09T17:00:00+00:00"
     },
     {
@@ -235,8 +499,8 @@
     },
     {
       "id": "011a5653a825d873",
-      "title": "Google revela os usos de IA mais buscados no Brasil em 2026",
-      "summary": "Lista mostra que brasileiros têm interesse em ferramentas para criar vídeos, editar imagens e facilitar estudos. Google revela os usos de IA mais buscados no Brasil em 2026",
+      "title": "Google revela os usos de IA mais buscados por brasileiros",
+      "summary": "Lista mostra que brasileiros têm interesse em ferramentas para criar vídeos, editar imagens e facilitar estudos. Google revela os usos de IA mais buscados por brasileiros",
       "link": "https://tecnoblog.net/noticias/google-revela-os-usos-de-ia-mais-buscados-no-brasil-em-2026/",
       "image": "https://files.tecnoblog.net/wp-content/uploads/2026/05/capas-google-x-brasil-03-340x191.jpg",
       "source": "Tecnoblog",
@@ -386,6 +650,17 @@
       "region": "mundo",
       "category": "Mundo",
       "published_at": "2026-12-09T09:49:28+00:00"
+    },
+    {
+      "id": "d07834eb3d561c92",
+      "title": "How much water and electricity does AI use?",
+      "summary": "New research estimates the energy, water and emissions used to answer ChatGPT and Codex queries. Explore the findings, methodology and limits.",
+      "link": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
+      "image": null,
+      "source": "OpenAI",
+      "region": "mundo",
+      "category": "Modelos",
+      "published_at": "2026-12-09T09:00:00+00:00"
     },
     {
       "id": "b4f1d3a86262546a",
@@ -652,17 +927,6 @@
       "published_at": "2026-12-08T18:04:02+00:00"
     },
     {
-      "id": "0984068ac1884449",
-      "title": "Canva’s new AI agent can design across its entire platform",
-      "summary": "Canva says it is upgrading its platform with a new AI agent that has a deeper understanding of its formats and tools, allowing it to create better designs more efficiently. The AI…",
-      "link": "https://www.theverge.com/tech/1052003/canva-cora-ai-agent-launch",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Templates.png?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "source": "The Verge",
-      "region": "mundo",
-      "category": "Mundo",
-      "published_at": "2026-12-08T18:00:00+00:00"
-    },
-    {
       "id": "ed1489c8631c87b3",
       "title": "Scaling a coordinated response to critical vulnerabilities",
       "summary": "Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available.",
@@ -671,6 +935,17 @@
       "source": "OpenAI",
       "region": "mundo",
       "category": "Modelos",
+      "published_at": "2026-12-08T18:00:00+00:00"
+    },
+    {
+      "id": "0984068ac1884449",
+      "title": "Canva’s new AI agent can design across its entire platform",
+      "summary": "Canva says it is upgrading its platform with a new AI agent that has a deeper understanding of its formats and tools, allowing it to create better designs more efficiently. The AI…",
+      "link": "https://www.theverge.com/tech/1052003/canva-cora-ai-agent-launch",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Templates.png?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "source": "The Verge",
+      "region": "mundo",
+      "category": "Mundo",
       "published_at": "2026-12-08T18:00:00+00:00"
     },
     {
@@ -716,281 +991,6 @@
       "region": "brasil",
       "category": "Brasil",
       "published_at": "2026-12-08T17:16:16+00:00"
-    },
-    {
-      "id": "20befa488175bfb8",
-      "title": "Google unveils Nano Banana 3 image model supporting transparency and layers",
-      "summary": "The new model rolls out across Google's Gemini ecosystem today.",
-      "link": "https://arstechnica.com/ai/2026/12/google-unveils-nano-banana-3-image-model-supporting-transparency-and-layers/",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Nano-Banana-3-500x500-1796747844.png",
-      "source": "Ars Technica",
-      "region": "mundo",
-      "category": "Mundo",
-      "published_at": "2026-12-08T17:14:00+00:00"
-    },
-    {
-      "id": "c4b8f21d7862f15d",
-      "title": "US charges 3 men with diverting Nvidia GPUs to sell to Megaspeed",
-      "summary": "The men are charged with violating the Export Control Reform Act, conspiring to smuggle goods, and conspiring to defraud the United States.",
-      "link": "https://techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed/",
-      "image": null,
-      "source": "TechCrunch",
-      "region": "mundo",
-      "category": "Produtos",
-      "published_at": "2026-12-08T17:00:38+00:00"
-    },
-    {
-      "id": "2487ec2110ae942d",
-      "title": "Google lança Nano Banana 3 com edição de imagens mais precisa e novos recursos",
-      "summary": "Google lança Nano Banana 3 com edição de imagens mais precisa e novos recursos O Google lançou nesta terça-feira (8) o Nano Banana 3 , seu novo modelo de inteligência artificial…",
-      "link": "https://canaltech.com.br/inteligencia-artificial/google-lanca-nano-banana-3-com-edicao-de-imagens-mais-precisa-e-novos-recursos/",
-      "image": "https://tl.ctcdn.com.br/yJ3KAJ6Z-hxMqQnJcaw5-_aJBa4=/400x225/smart/filters:format(webp):quality(85)/036f0383-4583-4de9-a1bc-552c4f927f5a.png",
-      "source": "Canaltech",
-      "region": "brasil",
-      "category": "Brasil",
-      "published_at": "2026-12-08T17:00:05+00:00"
-    },
-    {
-      "id": "bf46f0cae61eb4cb",
-      "title": "The creator of Pokémon Go has built an AI model that mirrors the real world",
-      "summary": "Niantic Spatial has unveiled Vega, an AI model that can turn photos and sensor data into an accurate 3D map of the real world much faster than previously possible. The company—a…",
-      "link": "https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world/",
-      "image": null,
-      "source": "MIT Tech Review",
-      "region": "mundo",
-      "category": "Pesquisa",
-      "published_at": "2026-12-08T17:00:00+00:00"
-    },
-    {
-      "id": "8930167b62139fb9",
-      "title": "Create and edit images in Search with Nano Banana 3, our best image model yet.",
-      "summary": "Create and edit images in Google Search with Nano Banana 3. Enjoy precise step-by-step editing and transparent backgrounds. See what's new.",
-      "link": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
-      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/1920x1080_Holiday_Sweaters.max-600x600.format-webp.webp",
-      "source": "Google AI Blog",
-      "region": "mundo",
-      "category": "Modelos",
-      "published_at": "2026-12-08T17:00:00+00:00"
-    },
-    {
-      "id": "c876d96cc3a8eb73",
-      "title": "See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.",
-      "summary": "Review your 2026 results with Ask Advisor in Google Analytics. Use conversational Gemini insights to diagnose performance. Get the details.",
-      "link": "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/",
-      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Trends_and_Holiday_Google_Analy.max-600x600.format-webp.webp",
-      "source": "Google AI Blog",
-      "region": "mundo",
-      "category": "Modelos",
-      "published_at": "2026-12-08T17:00:00+00:00"
-    },
-    {
-      "id": "2d309876da951494",
-      "title": "Google’s Nano Banana 3 AI image generator can match your custom style",
-      "summary": "Google is announcing its new Nano Banana 3 image model today alongside an updated image generation experience in the Gemini app. As part of the changes, you can now build a…",
-      "link": "https://www.theverge.com/tech/1051620/google-gemini-nano-banana-3-ai-image-generator",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Styles_-Shawna-X-.png?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "source": "The Verge",
-      "region": "mundo",
-      "category": "Mundo",
-      "published_at": "2026-12-08T17:00:00+00:00"
-    },
-    {
-      "id": "567ee48ac2ede18e",
-      "title": "Aparelho da Xiaomi abre cortinas por voz e tem bateria que dura 4 meses",
-      "summary": "Aparelho da Xiaomi abre cortinas por voz e tem bateria que dura 4 meses A Xiaomi anunciou um dispositivo que transforma persianas convencionais em modelos inteligente s, com…",
-      "link": "https://canaltech.com.br/produtos/aparelho-da-xiaomi-abre-cortinas-por-voz-e-tem-bateria-que-dura-4-meses/",
-      "image": "https://tl.ctcdn.com.br/7IeGuKLQ--ZalaEkAEFR-AghjtQ=/400x225/smart/filters:format(webp):quality(85)/1b701ede-5dd6-40d5-a3d1-45e9ae784b5a.png",
-      "source": "Canaltech",
-      "region": "brasil",
-      "category": "Brasil",
-      "published_at": "2026-12-08T16:56:46+00:00"
-    },
-    {
-      "id": "04d093ac4d4a8d1e",
-      "title": "Instagram vai avisar pais quando menores interagirem com possíveis golpistas",
-      "summary": "Os alertas miram golpes de sextorsão, exigem supervisão parental e estreiam em quatro países. A Meta ainda não deu prazo para o Brasil. Instagram vai avisar pais quando menores…",
-      "link": "https://tecnoblog.net/noticias/instagram-vai-avisar-pais-quando-menores-interagirem-com-possiveis-golpistas/",
-      "image": "https://files.tecnoblog.net/wp-content/uploads/2022/03/instagram-capa-2-340x191.jpg",
-      "source": "Tecnoblog",
-      "region": "brasil",
-      "category": "Brasil",
-      "published_at": "2026-12-08T16:53:37+00:00"
-    },
-    {
-      "id": "dc1d9c0bcefe2312",
-      "title": "A crypto wunderkind raised $35M from a16z, Thrive to solve AI’s fundamental cybersecurity problem",
-      "summary": "Formal, founded by Mokhtar Bacha, has wowed investors by clamping down on what AI agents are allowed to do at the network layer, and rapidly signing big-name customers.",
-      "link": "https://techcrunch.com/2026/12/08/a-crypto-wunderkind-raised-35m-from-a16z-thrive-to-solve-ais-fundamental-cybersecurity-problem/",
-      "image": null,
-      "source": "TechCrunch",
-      "region": "mundo",
-      "category": "Produtos",
-      "published_at": "2026-12-08T16:41:00+00:00"
-    },
-    {
-      "id": "4242e7a9048ce745",
-      "title": "Nvidia: executivos da Megaspeed tinham ligações com serviço secreto chinês, diz jornal",
-      "summary": "Relatórios de inteligência dos EUA apontam contatos entre executivos da Megaspeed e o serviço de espionagem da China O post Nvidia: executivos da Megaspeed tinham ligações com…",
-      "link": "https://olhardigital.com.br/2026/12/08/pro/nvidia-executivos-da-megaspeed-mantiveram-contato-com-inteligencia-chinesa/",
-      "image": "https://olhardigital.com.br/wp-content/uploads/2026/12/nvidia-1-1024x708.jpg",
-      "source": "Olhar Digital",
-      "region": "brasil",
-      "category": "Brasil",
-      "published_at": "2026-12-08T16:17:17+00:00"
-    },
-    {
-      "id": "0b54ef26a739d21f",
-      "title": "Nothing’s Ear Note is a meeting recorder in a nice pair of headphones",
-      "summary": "The AI gadget era might still be a ways off, but there is one type of product that's already a hit. It goes by many names: Plaud, Pocket, Notta, HiDock. Its job is to record your…",
-      "link": "https://www.theverge.com/tech/1051816/nothing-ear-note-recorder-headphones",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Ear-note_GROUP-RENDER_WHITE_A_V4_16X9.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "source": "The Verge",
-      "region": "mundo",
-      "category": "Mundo",
-      "published_at": "2026-12-08T16:00:00+00:00"
-    },
-    {
-      "id": "3467c8ef0b541331",
-      "title": "Nothing’s $199 notetaking earbuds is the company’s first bet at AI productivity",
-      "summary": "Nothing said that it chose earbuds as a form factor meeting notetaking as people are already used to carrying them",
-      "link": "https://techcrunch.com/2026/12/08/nothings-199-notetaking-earbuds-is-the-companys-first-bet-at-ai-productivity/",
-      "image": null,
-      "source": "TechCrunch",
-      "region": "mundo",
-      "category": "Produtos",
-      "published_at": "2026-12-08T16:00:00+00:00"
-    },
-    {
-      "id": "ce34a5ed73c71f66",
-      "title": "Nori launches an AI agent to help families manage their everyday lives",
-      "summary": "SuperNori can plan meals, order groceries, make phone calls, organize family documents, and more.",
-      "link": "https://techcrunch.com/2026/12/08/nori-launches-an-ai-agent-to-help-families-manage-their-everyday-lives/",
-      "image": null,
-      "source": "TechCrunch",
-      "region": "mundo",
-      "category": "Produtos",
-      "published_at": "2026-12-08T16:00:00+00:00"
-    },
-    {
-      "id": "67b290abbf9bd3da",
-      "title": "Nvidia keeps finding out about chip diversion from journalists",
-      "summary": "Many senior executives seemed to have learned about the problems at Megaspeed from a New York Times piece on October 2025",
-      "link": "https://techcrunch.com/2026/12/08/nvidia-keeps-finding-out-about-chip-diversion-from-journalists/",
-      "image": null,
-      "source": "TechCrunch",
-      "region": "mundo",
-      "category": "Produtos",
-      "published_at": "2026-12-08T15:47:40+00:00"
-    },
-    {
-      "id": "8a866b97ebd47b05",
-      "title": "Roblox brings its AI game creation tool Build to the US",
-      "summary": "Roblox says Build has been used by more than 1.3 million players who have used it create more than 300,000 games.",
-      "link": "https://techcrunch.com/2026/12/08/roblox-brings-its-ai-game-creation-tool-build-to-the-us/",
-      "image": null,
-      "source": "TechCrunch",
-      "region": "mundo",
-      "category": "Produtos",
-      "published_at": "2026-12-08T15:41:08+00:00"
-    },
-    {
-      "id": "02c74fd68e9bd9b4",
-      "title": "IA “está escapando” do controle humano, diz presidente da Microsoft",
-      "summary": "Brad Smith defende que o governo dos EUA possa suspender modelos antes de chegarem ao público. IA “está escapando” do controle humano, diz presidente da Microsoft",
-      "link": "https://tecnoblog.net/noticias/ia-esta-escapando-para-alem-do-nosso-controle-diz-presidente-da-microsoft/",
-      "image": "https://files.tecnoblog.net/wp-content/uploads/2026/06/brad-smith-microsoft-340x191.jpg",
-      "source": "Tecnoblog",
-      "region": "brasil",
-      "category": "Brasil",
-      "published_at": "2026-12-08T15:36:32+00:00"
-    },
-    {
-      "id": "d84ea787aae34de4",
-      "title": "Novo visual do ChatGPT no celular irrita usuários e faz OpenAI repensar mudanças",
-      "summary": "Novo visual do ChatGPT no celular irrita usuários e faz OpenAI repensar mudanças A nova interface do ChatGPT para celulares está provocando reclamações entre os usuários. A OpenAI…",
-      "link": "https://canaltech.com.br/apps/novo-visual-do-chatgpt-no-celular-irrita-usuarios-e-faz-openai-repensar-mudancas/",
-      "image": "https://tl.ctcdn.com.br/Rt0iZc7q_3lbvs2iN1amVPX4TVE=/400x225/smart/filters:format(webp):quality(85)/a2f5608b-828b-404b-9143-f74eedc59325.jpg",
-      "source": "Canaltech",
-      "region": "brasil",
-      "category": "Brasil",
-      "published_at": "2026-12-08T15:06:00+00:00"
-    },
-    {
-      "id": "846bd283e62fe1d9",
-      "title": "The New York Times sues SpaceXAI for allegedly training Grok on its copyrighted work",
-      "summary": "The New York Times has already filed similar lawsuits against OpenAI, Microsoft, and Perplexity.",
-      "link": "https://techcrunch.com/2026/12/08/the-new-york-times-sues-spacexai-for-allegedly-training-grok-on-its-copyrighted-work/",
-      "image": null,
-      "source": "TechCrunch",
-      "region": "mundo",
-      "category": "Produtos",
-      "published_at": "2026-12-08T15:01:22+00:00"
-    },
-    {
-      "id": "4a7b45aa8e2508cd",
-      "title": "Como tirar o Muse do WhatsApp",
-      "summary": "Desativar o Muse do WhatsApp cancela o acesso imediato do agente de IA à sua conta do mensageiro Como tirar o Muse do WhatsApp",
-      "link": "https://tecnoblog.net/responde/como-tirar-o-muse-do-whatsapp/",
-      "image": "https://files.tecnoblog.net/wp-content/uploads/2026/12/como-tirar-o-muse-do-whatsapp-340x191.png",
-      "source": "Tecnoblog",
-      "region": "brasil",
-      "category": "Brasil",
-      "published_at": "2026-12-08T14:55:27+00:00"
-    },
-    {
-      "id": "f2210d108895ddba",
-      "title": "Ars Live: How to make sure AI benefits society",
-      "summary": "Join us for a talk with Alondra Nelson, who helped develop an AI Bill of Rights.",
-      "link": "https://arstechnica.com/staff/2026/12/ars-live-how-to-make-sure-ai-benefits-society/",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-1296738401-500x500.jpg",
-      "source": "Ars Technica",
-      "region": "mundo",
-      "category": "Mundo",
-      "published_at": "2026-12-08T14:30:39+00:00"
-    },
-    {
-      "id": "50454235b460d28e",
-      "title": "Grubhub co-founder’s AI-native food ordering startup Bites raises $6 million",
-      "summary": "Bites is focused on disrupting the online food ordering and delivery market by connecting consumers directly with restaurants through its app and AI assistants like ChatGPT…",
-      "link": "https://techcrunch.com/2026/12/08/grubhub-co-founders-ai-native-food-ordering-startup-bites-raises-6-million/",
-      "image": null,
-      "source": "TechCrunch",
-      "region": "mundo",
-      "category": "Produtos",
-      "published_at": "2026-12-08T14:00:00+00:00"
-    },
-    {
-      "id": "62e4c44450968c92",
-      "title": "Echo Show 8 com Alexa aparece 37% mais barato antes do Natal",
-      "summary": "Amazon Echo Show 8 (4.ª geração) tem tela de 8,7\" e suporte ao Alexa+; dispositivo de casa inteligente sai 37% mais barato no Pix no Mercado Livre e chega antes do Natal Echo Show…",
-      "link": "https://tecnoblog.net/achados/echo-show-8-com-alexa-aparece-37-mais-barato-antes-do-natal/",
-      "image": "https://files.tecnoblog.net/wp-content/uploads/2026/12/bkhvwiubmgy.jpg",
-      "source": "Tecnoblog",
-      "region": "brasil",
-      "category": "Brasil",
-      "published_at": "2026-12-08T13:42:20+00:00"
-    },
-    {
-      "id": "f0753e44c943e84c",
-      "title": "The Verge’s 2026 in review",
-      "summary": "2026 was a year worth remembering, for better or worse. Over the next month, The Verge will once again be publishing our reporters’ reflections on the last 12 months of tech…",
-      "link": "https://www.theverge.com/tech/1051634/2026-in-review-ai-elon-musk-gta-6-foldables",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/PACKAGE-HUB.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "source": "The Verge",
-      "region": "mundo",
-      "category": "Mundo",
-      "published_at": "2026-12-08T13:35:49+00:00"
-    },
-    {
-      "id": "621fb7e7fc19b608",
-      "title": "Anthropic tells companies to check whether simple code will do before building an AI agent",
-      "summary": "Anthropic has published a practical guide to taking AI agents into production, based on its work with customers. Building a prototype takes a few days, but most of the effort goes…",
-      "link": "https://the-decoder.com/anthropic-tells-companies-to-check-whether-simple-code-will-do-before-building-an-ai-agent/",
-      "image": "https://the-decoder.com/wp-content/uploads/2026/11/claude_novartis.png",
-      "source": "The Decoder",
-      "region": "mundo",
-      "category": "Mundo",
-      "published_at": "2026-12-08T13:11:17+00:00"
     }
   ]
 }
