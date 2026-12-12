@@ -1,7 +1,172 @@
 {
-  "generated_at": "2026-12-12T05:08:37.947421+00:00",
+  "generated_at": "2026-12-12T21:35:11.966910+00:00",
   "total": 90,
   "items": [
+    {
+      "id": "c99b94713a7f2077",
+      "title": "OpenAI apresenta respostas para problemas matemáticos sem solução",
+      "summary": "Modelo interno da empresa apresentou demonstrações para cerca de 12 problemas, incluindo a Conjectura de Schanuel e a Hipótese de Riemann estendida O post OpenAI apresenta…",
+      "link": "https://olhardigital.com.br/2026/12/12/inteligencia-artificial/openai-apresenta-respostas-para-problemas-matematicos-sem-solucao/",
+      "image": null,
+      "source": "Olhar Digital",
+      "region": "brasil",
+      "category": "Brasil",
+      "published_at": "2026-12-12T20:33:07+00:00"
+    },
+    {
+      "id": "3c85619f783829f5",
+      "title": "Como personalizar o ChatGPT para ter respostas melhores e sem enrolação",
+      "summary": "Como personalizar o ChatGPT para ter respostas melhores e sem enrolação Não é necessário aceitar qualquer resposta fornecida pela inteligência artificial. O ChatGPT, por exemplo…",
+      "link": "https://canaltech.com.br/inteligencia-artificial/como-personalizar-chatgpt-ter-respostas-melhores/",
+      "image": "https://tl.ctcdn.com.br/hEUYfyZf_iGi0KH_49nmjARxk00=/400x225/smart/filters:format(webp):quality(85)/eff842d1-2d07-43d0-ad5f-2cc5ef98c683.jpeg",
+      "source": "Canaltech",
+      "region": "brasil",
+      "category": "Brasil",
+      "published_at": "2026-12-12T20:00:08+00:00"
+    },
+    {
+      "id": "6cdfccfe5e211bc7",
+      "title": "Researchers derailed AI cyberattacks with video games",
+      "summary": "Security firm Tracebit demonstrated that, in some cases, video games could distract AI agents tasked with executing cyberattacks. In an experimental setting, researchers asked…",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/AI-games-tracebit.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "source": "The Verge",
+      "region": "mundo",
+      "category": "Mundo",
+      "published_at": "2026-12-12T19:13:02+00:00"
+    },
+    {
+      "id": "6c202ecbcff206b9",
+      "title": "OpenAI details Codex's Persistent Mode for keeping GPT-6.3 Astra working without repeated prompts",
+      "summary": "OpenAI explains how Codex's Persistent Mode is designed to let GPT-6.3 Astra tackle multistep projects without repeated prompts. From app migrations to 3D scenes, Codex keeps…",
+      "link": "https://the-decoder.com/openai-details-codexs-persistent-mode-for-keeping-gpt-6-3-astra-working-without-repeated-prompts/",
+      "image": "https://the-decoder.com/wp-content/uploads/2026/12/openai_logo_code.png",
+      "source": "The Decoder",
+      "region": "mundo",
+      "category": "Mundo",
+      "published_at": "2026-12-12T18:41:18+00:00"
+    },
+    {
+      "id": "fc7346e1d133e05a",
+      "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
+      "summary": "Former OpenAI and Anthropic safety employees are pushing for legislation to slow frontier AI development, citing concerns that competitive pressures inside the labs have…",
+      "link": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
+      "image": null,
+      "source": "TechCrunch",
+      "region": "mundo",
+      "category": "Produtos",
+      "published_at": "2026-12-12T18:00:00+00:00"
+    },
+    {
+      "id": "2137846223283e07",
+      "title": "OpenAI reportedly sees major revenue slowdown",
+      "summary": "OpenAI reportedly missed most of its revenue targets in November.",
+      "link": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
+      "image": null,
+      "source": "TechCrunch",
+      "region": "mundo",
+      "category": "Produtos",
+      "published_at": "2026-12-12T17:27:55+00:00"
+    },
+    {
+      "id": "145f5dd3b2f3ae57",
+      "title": "OpenAI’s new water and power numbers are missing the big picture",
+      "summary": "OpenAI is measuring its environmental impact in sesame seeds and seconds of TV watched, not the toll data centers actually take in communities. In a new technical report and blog…",
+      "link": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/04/STKS528_DATA_CENTERS_D.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "source": "The Verge",
+      "region": "mundo",
+      "category": "Mundo",
+      "published_at": "2026-12-12T17:24:57+00:00"
+    },
+    {
+      "id": "7e5b9afebc68ea72",
+      "title": "Britain's AI safety watchdog laid out its first playbook for frontier models",
+      "summary": "The UK's AI Security Institute has released its first three technical guidelines, outlining how frontier AI developers should monitor their systems, report on their research, and…",
+      "link": "https://the-decoder.com/britains-ai-safety-watchdog-laid-out-its-first-playbook-for-frontier-models/",
+      "image": "https://the-decoder.com/wp-content/uploads/2026/12/uk_flag_wireframe.png",
+      "source": "The Decoder",
+      "region": "mundo",
+      "category": "Mundo",
+      "published_at": "2026-12-12T17:18:55+00:00"
+    },
+    {
+      "id": "1f039a09a756bac4",
+      "title": "Onde baixar projetos prontos para impressora 3D? Veja 7 sites",
+      "summary": "Onde baixar projetos prontos para impressora 3D? Veja 7 sites Quem compra uma impressora 3D logo descobre que o equipamento é só o começo. Isso porque, para transformar ideias em…",
+      "link": "https://canaltech.com.br/produtos/onde-baixar-projetos-prontos-para-impressora-3d-veja-7-sites/",
+      "image": "https://tl.ctcdn.com.br/8UrQ1UCC6NmYRZ_Gv4U5Rdkj57w=/400x225/smart/filters:format(webp):quality(85)/71ad25ca-eb62-44e7-96ad-72df27da5f30.png",
+      "source": "Canaltech",
+      "region": "brasil",
+      "category": "Brasil",
+      "published_at": "2026-12-12T16:30:00+00:00"
+    },
+    {
+      "id": "c718a231bd164f44",
+      "title": "Como criar uma retrospectiva do Instagram com a IA da Meta",
+      "summary": "Como criar uma retrospectiva do Instagram com a IA da Meta O Muse é o assistente de IA pessoal da IA da Meta e pode ser conectado às redes sociais da empresa. Durante a reta final…",
+      "link": "https://canaltech.com.br/apps/como-criar-retrospectiva-do-instagram-com-ia-da-meta/",
+      "image": "https://tl.ctcdn.com.br/u4qg7yr8uegSPB37G6QHKk-5qzg=/400x225/smart/filters:format(webp):quality(85)/5a6062fd-15bf-4d46-ac8b-563b758d393f.png",
+      "source": "Canaltech",
+      "region": "brasil",
+      "category": "Brasil",
+      "published_at": "2026-12-12T13:30:05+00:00"
+    },
+    {
+      "id": "f633e4ac906669e8",
+      "title": "Molmo 3 brings open-source 3D spatial understanding to compact vision models",
+      "summary": "The Allen Institute for AI has released Molmo 3, an open vision model that estimates distances, tells which way surfaces face, and detects objects in 3D. Its 4-billion- and…",
+      "link": "https://the-decoder.com/molmo-3-brings-open-source-3d-spatial-understanding-to-compact-vision-models/",
+      "image": "https://the-decoder.com/wp-content/uploads/2026/12/molmo-3-01-hero.jpg",
+      "source": "The Decoder",
+      "region": "mundo",
+      "category": "Mundo",
+      "published_at": "2026-12-12T12:41:15+00:00"
+    },
+    {
+      "id": "2706b26c3db72914",
+      "title": "OpenAI, Google, and Anthropic rely on the same small group of data suppliers, study finds",
+      "summary": "OpenAI, Google, and Anthropic get their training data from a surprisingly small group of shared suppliers, according to a study posted on arXiv. Researchers analyzed 1,950…",
+      "link": "https://the-decoder.com/openai-google-and-anthropic-rely-on-the-same-small-group-of-data-suppliers-study-finds/",
+      "image": "https://the-decoder.com/wp-content/uploads/2026/12/ai_data_delivery.jpg",
+      "source": "The Decoder",
+      "region": "mundo",
+      "category": "Mundo",
+      "published_at": "2026-12-12T12:20:45+00:00"
+    },
+    {
+      "id": "a9c456a3b56e835a",
+      "title": "AI fan films have none of their low-budget predecessors’ human charm",
+      "summary": "Most of this year's bigger AI \"films\" like Odysseus: The Fall have just been pale imitations of studio blockbusters. They've been sloppy, but you could see how their creators were…",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1055263/ai-desi-batman",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/AIBatman.jpg?quality=90&#038;strip=all&#038;crop=0,0,92.466247558594,94.906056078174",
+      "source": "The Verge",
+      "region": "mundo",
+      "category": "Mundo",
+      "published_at": "2026-12-12T12:00:00+00:00"
+    },
+    {
+      "id": "57195f687f25ed6f",
+      "title": "Real-world business test shows leading AI agents still cannot turn a profit",
+      "summary": "Andon Labs gave three leading AI models—GPT-6.2 Astra, Claude Fable 5.2, and Gemini 4 Neon—$1,000 per venture to start real businesses. None of the 15 startups turned a profit…",
+      "link": "https://the-decoder.com/three-leading-ai-models-each-got-1000-to-start-a-business-and-all-15-companies-lost-money/",
+      "image": "https://the-decoder.com/wp-content/uploads/2026/12/ki-agenten-andon-labs-mmm-bench.jpg",
+      "source": "The Decoder",
+      "region": "mundo",
+      "category": "Mundo",
+      "published_at": "2026-12-12T11:58:53+00:00"
+    },
+    {
+      "id": "6faad9e63812f0a2",
+      "title": "OpenAI reportedly misses nearly all November targets while still eyeing a 2027 IPO",
+      "summary": "OpenAI missed nearly all its quarterly targets in November, falling 42 percent short in its enterprise business, according to The Wall Street Journal. The main reason was a weak…",
+      "link": "https://the-decoder.com/openai-reportedly-misses-nearly-all-november-targets-while-still-eyeing-a-2027-ipo/",
+      "image": "https://the-decoder.com/wp-content/uploads/2026/12/gpt_aisi.png",
+      "source": "The Decoder",
+      "region": "mundo",
+      "category": "Mundo",
+      "published_at": "2026-12-12T11:01:38+00:00"
+    },
     {
       "id": "aa99f2820e9eb4f2",
       "title": "OpenAI perde receita após fracasso do GPT-6.2 e aposta tudo em novo modelo",
@@ -826,171 +991,6 @@
       "region": "mundo",
       "category": "Mundo",
       "published_at": "2026-12-10T09:27:12+00:00"
-    },
-    {
-      "id": "83f53d7fcbd43b0d",
-      "title": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
-      "summary": "",
-      "link": "https://huggingface.co/blog/qvac/transcribepsy2",
-      "image": null,
-      "source": "Hugging Face",
-      "region": "mundo",
-      "category": "Modelos",
-      "published_at": "2026-12-10T09:18:08+00:00"
-    },
-    {
-      "id": "207e1370634fffca",
-      "title": "Meta brings the foundation model approach behind modern AI to brain research",
-      "summary": "Meta FAIR is breaking down device silos in brain research with its new Universal Brain Model, a single foundation model that combines five previously separate recording methods…",
-      "link": "https://the-decoder.com/meta-brings-the-foundation-model-approach-behind-modern-ai-to-brain-research/",
-      "image": "https://the-decoder.com/wp-content/uploads/2025/02/meta-brain-decoding.jpg",
-      "source": "The Decoder",
-      "region": "mundo",
-      "category": "Mundo",
-      "published_at": "2026-12-10T08:32:45+00:00"
-    },
-    {
-      "id": "4009cd96dd729370",
-      "title": "Reconstructing molecular structures with AI",
-      "summary": "OpenAI and Ligo Biosciences built CryoAnalysisBench to test AI on 100 cryo-EM tasks. GPT-6.2 Astra matched expert results on some simpler molecular structures.",
-      "link": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
-      "image": null,
-      "source": "OpenAI",
-      "region": "mundo",
-      "category": "Modelos",
-      "published_at": "2026-12-10T08:00:00+00:00"
-    },
-    {
-      "id": "019b0e8afb8b8586",
-      "title": "MiniMax Open-Sources MFlashKV, an SSD KV Cache Engine at HBM Speed",
-      "summary": "MiniMax has open-sourced MFlashKV, a GPU-driven NVMe engine that serves sparse-attention KV cache from SSDs. On MiniMax-M4 agent traces it matched all-HBM throughput, then scaled…",
-      "link": "https://www.marktechpost.com/2026/12/09/minimax-mflashkv-ssd-kv-cache-engine/",
-      "image": null,
-      "source": "MarkTechPost",
-      "region": "mundo",
-      "category": "Pesquisa",
-      "published_at": "2026-12-10T04:21:02+00:00"
-    },
-    {
-      "id": "aca9324069f97c06",
-      "title": "Nothing plans to be more than a challenger in AI wearables, says Carl Pei",
-      "summary": "Pei said that Nothing is not an AI-native company yet in its processes and he wants it to move faster.",
-      "link": "https://techcrunch.com/2026/12/09/nothing-plans-to-be-more-than-a-challenger-in-ai-wearables-says-carl-pei/",
-      "image": null,
-      "source": "TechCrunch",
-      "region": "mundo",
-      "category": "Produtos",
-      "published_at": "2026-12-10T02:00:00+00:00"
-    },
-    {
-      "id": "157522e8de9b10b3",
-      "title": "Nvidia just issued a slew of new warnings about problems with its business",
-      "summary": "Nvidia's official 10-Q was overflowing with warnings and admissions of its business issues, ranging from export compliance to China sales to neocloud troubles.",
-      "link": "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/",
-      "image": null,
-      "source": "TechCrunch",
-      "region": "mundo",
-      "category": "Produtos",
-      "published_at": "2026-12-10T00:38:14+00:00"
-    },
-    {
-      "id": "cfa192dac0f252fe",
-      "title": "Phonon TTS now speaks 15 languages",
-      "summary": "",
-      "link": "https://huggingface.co/blog/phonon-15-languages",
-      "image": null,
-      "source": "Hugging Face",
-      "region": "mundo",
-      "category": "Modelos",
-      "published_at": "2026-12-10T00:00:00+00:00"
-    },
-    {
-      "id": "e139230d88f71be2",
-      "title": "Accelerating Color’s beta development with open models",
-      "summary": "",
-      "link": "https://huggingface.co/blog/color-speech",
-      "image": null,
-      "source": "Hugging Face",
-      "region": "mundo",
-      "category": "Modelos",
-      "published_at": "2026-12-10T00:00:00+00:00"
-    },
-    {
-      "id": "361e2de483d07cc4",
-      "title": "Open, Standardized Reporting for the EU AI Office’s Harmful Manipulation Evaluations",
-      "summary": "",
-      "link": "https://huggingface.co/blog/evaleval-eu-ai-office",
-      "image": null,
-      "source": "Hugging Face",
-      "region": "mundo",
-      "category": "Modelos",
-      "published_at": "2026-12-10T00:00:00+00:00"
-    },
-    {
-      "id": "c0ac0d942c87a5b7",
-      "title": "Cohere Releases Transcribe 2.0 and a 450M Nano Speech Recognition Model",
-      "summary": "Cohere Transcribe 2.0 is a 2B open-weight speech recognition model with word timestamps, 14 languages and an Apache 2.0 license. A 450M Nano variant targets consumer devices and…",
-      "link": "https://www.marktechpost.com/2026/12/09/cohere-transcribe-2-0-open-speech-recognition-model/",
-      "image": null,
-      "source": "MarkTechPost",
-      "region": "mundo",
-      "category": "Pesquisa",
-      "published_at": "2026-12-09T23:43:06+00:00"
-    },
-    {
-      "id": "55fc62274a1356a0",
-      "title": "OpenAI says ChatGPT has new interventions for conversations involving a ‘risk of violence’ to others",
-      "summary": "OpenAI detailed new safeguards in ChatGPT to intervene in conversations that \"show persistent and concerning interest in violence,\" including automated in-chat warnings, ending…",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/violence-interventions-conversation-and-account-pause.webp?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "source": "The Verge",
-      "region": "mundo",
-      "category": "Mundo",
-      "published_at": "2026-12-09T23:19:04+00:00"
-    },
-    {
-      "id": "24af17d4f6e9c01a",
-      "title": "Try your Google AI Ultra plan in eligible coding agents",
-      "summary": "Minimal editorial banner showing the Gemini spark alongside Google AI Ultra, the line Use Gemini 4 directly in participating coding agents, and chips for Amp Code, fx from Vercel…",
-      "link": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
-      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/google-ai-ultra-3p-hero-2784x15.max-600x600.format-webp_EbHudC1.webp",
-      "source": "Google AI Blog",
-      "region": "mundo",
-      "category": "Modelos",
-      "published_at": "2026-12-09T22:30:00+00:00"
-    },
-    {
-      "id": "f2944333fc3d4fb9",
-      "title": "AI drug discovery startup Valkai hits $1.5B valuation after checks from Sequoia, Index, a16z",
-      "summary": "Valkai, a startup run by 29-year-old Vignesh Rajendran, announced a Series B round of funding on Wednesday that values the nearly two-year-old company at $1.5 billion.",
-      "link": "https://techcrunch.com/2026/12/09/ai-drug-discovery-startup-valkai-hits-1-5b-valuation-after-checks-from-sequoia-index-a16z/",
-      "image": null,
-      "source": "TechCrunch",
-      "region": "mundo",
-      "category": "Produtos",
-      "published_at": "2026-12-09T22:19:32+00:00"
-    },
-    {
-      "id": "f077a696d1648fe9",
-      "title": "Nvidia has reduced CEO Jensen Huang’s salary to $1",
-      "summary": "In an 8-K notice filed after the closing bell on Wednesday, the company announced that CEO Jensen Huang's salary would be reduced to $1 through the end of the fiscal year.",
-      "link": "https://techcrunch.com/2026/12/09/nvidia-has-reduced-jensen-huangs-salary-to-1/",
-      "image": null,
-      "source": "TechCrunch",
-      "region": "mundo",
-      "category": "Produtos",
-      "published_at": "2026-12-09T21:48:56+00:00"
-    },
-    {
-      "id": "943c5e21e1fbae6d",
-      "title": "World Mechanics launches with $30 million to peer inside the AI that powers robots",
-      "summary": "A neolab says it will go deep inside neural networks to understand how generative AI understands the physical world.",
-      "link": "https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-peer-inside-the-ai-that-powers-robots/",
-      "image": null,
-      "source": "TechCrunch",
-      "region": "mundo",
-      "category": "Produtos",
-      "published_at": "2026-12-09T21:17:22+00:00"
     }
   ]
 }
