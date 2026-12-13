@@ -1,7 +1,84 @@
 {
-  "generated_at": "2026-12-12T21:35:11.966910+00:00",
+  "generated_at": "2026-12-13T11:44:49.629751+00:00",
   "total": 90,
   "items": [
+    {
+      "id": "5fe3f3988c75b035",
+      "title": "How LLMs Are Trained: A Step-by-Step Guide From Raw Web Text to Reasoning Models",
+      "summary": "LLMs are trained in 2 phases. Pretraining predicts the next token over trillions of tokens. Post-training adds SFT, preference optimization and RL. Here is each stage, with the…",
+      "link": "https://www.marktechpost.com/2026/12/13/how-llms-are-trained/",
+      "image": "https://www.marktechpost.com/wp-content/uploads/2026/12/image-d2067490-150x150.png",
+      "source": "MarkTechPost",
+      "region": "mundo",
+      "category": "Pesquisa",
+      "published_at": "2026-12-13T11:27:32+00:00"
+    },
+    {
+      "id": "277e05efeacd689e",
+      "title": "Math professor calls OpenAI's new extended Riemann hypothesis proof \"a psychedelic dream conjured up by a superhuman AI\"",
+      "summary": "OpenAI has released 12 new math manuscripts, including a roughly 150-page proposed proof of the extended Riemann hypothesis. Math professor Abhishek Saha says the proof reads like…",
+      "link": "https://the-decoder.com/math-professor-calls-openais-new-extended-riemann-hypothesis-proof-a-psychedelic-dream-conjured-up-by-a-superhuman-ai/",
+      "image": "https://the-decoder.com/wp-content/uploads/2026/09/openai_math_solutions.png",
+      "source": "The Decoder",
+      "region": "mundo",
+      "category": "Mundo",
+      "published_at": "2026-12-13T11:22:52+00:00"
+    },
+    {
+      "id": "85cf02195141be80",
+      "title": "How decades of human management research could guide the design of AI agent teams",
+      "summary": "Stanford researchers want to apply decades of management research to AI agents. In early tests, an agent system designed around principles from organizational research solved 78…",
+      "link": "https://the-decoder.com/how-decades-of-human-management-research-could-guide-the-design-of-ai-agent-teams/",
+      "image": "https://the-decoder.com/wp-content/uploads/2026/12/agent-management-science.jpg",
+      "source": "The Decoder",
+      "region": "mundo",
+      "category": "Mundo",
+      "published_at": "2026-12-13T10:41:16+00:00"
+    },
+    {
+      "id": "e49227c9c035045b",
+      "title": "Google DeepMind Releases AlphaFold Kinome: 154M Kinase Predictions Across 6 Species",
+      "summary": "Google DeepMind released AlphaFold Kinome, an AlphaFold 3 based model that ranks which serine/threonine kinase phosphorylates a protein site. It ships 154.7M predictions across 6…",
+      "link": "https://www.marktechpost.com/2026/12/13/google-deepmind-alphafold-kinome-kinase-signaling-predictions/",
+      "image": null,
+      "source": "MarkTechPost",
+      "region": "mundo",
+      "category": "Pesquisa",
+      "published_at": "2026-12-13T10:25:40+00:00"
+    },
+    {
+      "id": "3317c55da4c5afeb",
+      "title": "O futuro das compras on-line passa pelos agentes de inteligência artificial",
+      "summary": "O futuro das compras pela internet pertence à aliança entre o critério humano e a execução matemática dos agentes de inteligência artificial O post O futuro das compras on-line…",
+      "link": "https://olhardigital.com.br/2026/12/13/colunistas/o-futuro-das-compras-on-line-passa-pelos-agentes-de-inteligencia-artificial/",
+      "image": null,
+      "source": "Olhar Digital",
+      "region": "brasil",
+      "category": "Brasil",
+      "published_at": "2026-12-13T10:03:00+00:00"
+    },
+    {
+      "id": "061ffbc8f8fcb249",
+      "title": "OpenAI Releases GPT-6.3 Astra: 67.3% on Terminal-Bench 4.1 at Same Price",
+      "summary": "OpenAI released GPT-6.3 Astra, its new flagship for coding, design and professional work. It keeps $8/$40 API pricing, adds a 24-hour persistent reasoning mode, and reports 67.3%…",
+      "link": "https://www.marktechpost.com/2026/12/12/openai-gpt-6-3-astra-release/",
+      "image": null,
+      "source": "MarkTechPost",
+      "region": "mundo",
+      "category": "Pesquisa",
+      "published_at": "2026-12-13T03:17:46+00:00"
+    },
+    {
+      "id": "50d7bb0166adc4ad",
+      "title": "Cloudflare Releases Clef 2, an Open-Weight Decision Model on Workers AI",
+      "summary": "Cloudflare released Clef 2, an Apache 2.0 decision model on a Qwen4 mixture-of-experts backbone. It reads text, JSON and up to 32 images, returns probabilities instead of text…",
+      "link": "https://www.marktechpost.com/2026/12/12/cloudflare-clef-2-decision-model-workers-ai/",
+      "image": null,
+      "source": "MarkTechPost",
+      "region": "mundo",
+      "category": "Pesquisa",
+      "published_at": "2026-12-13T02:41:28+00:00"
+    },
     {
       "id": "c99b94713a7f2077",
       "title": "OpenAI apresenta respostas para problemas matemáticos sem solução",
@@ -914,83 +991,6 @@
       "region": "mundo",
       "category": "Mundo",
       "published_at": "2026-12-10T12:46:43+00:00"
-    },
-    {
-      "id": "ea4d89d61887ad91",
-      "title": "IA fortalece hackers, mas só 1 em cada 10 empresas a usa na defesa",
-      "summary": "Embora 82% das empresas digam que a IA fortaleceu hackers, só 10% usam modelos avançados para proteger seus sistemas digitais O post IA fortalece hackers, mas só 1 em cada 10…",
-      "link": "https://olhardigital.com.br/2026/12/10/inteligencia-artificial/ia-fortalece-hackers-mas-so-1-em-cada-10-empresas-a-usa-na-defesa/",
-      "image": "https://olhardigital.com.br/wp-content/uploads/2026/08/ia_ciberseguranca-1024x683.jpg",
-      "source": "Olhar Digital",
-      "region": "brasil",
-      "category": "Brasil",
-      "published_at": "2026-12-10T12:20:14+00:00"
-    },
-    {
-      "id": "262bf506e3e1dae9",
-      "title": "Additional privacy information for Australian users",
-      "summary": "Learn what personal information OpenAI’s computer programs may use to manage accounts and personalise services for Australian users.",
-      "link": "https://openai.com/policies/au-privacy-information",
-      "image": null,
-      "source": "OpenAI",
-      "region": "mundo",
-      "category": "Modelos",
-      "published_at": "2026-12-10T12:00:00+00:00"
-    },
-    {
-      "id": "a686c7529029a1ae",
-      "title": "AI image and video startup Black Forest Labs moves into manufacturing robots by acquiring mimic robotics",
-      "summary": "Black Forest Labs is buying Zurich-based robotics startup mimic robotics and launching a robotics division with more than 60 specialists, including talent from ETH Zurich, Google…",
-      "link": "https://the-decoder.com/ai-image-and-video-startup-black-forest-labs-moves-into-manufacturing-robots-by-acquiring-mimic-robotics/",
-      "image": "https://the-decoder.com/wp-content/uploads/2026/10/bfl_black_orest_labs_logo-1.png",
-      "source": "The Decoder",
-      "region": "mundo",
-      "category": "Mundo",
-      "published_at": "2026-12-10T11:58:48+00:00"
-    },
-    {
-      "id": "30744a9cb1e0cc59",
-      "title": "ChatGPT poderá bloquear conversas e suspender contas por violência",
-      "summary": "Desenvolvidas com a Moonshot, novas travas do ChatGPT encerram chats preocupantes, limitam temas para jovens e notificam pais vinculados O post ChatGPT poderá bloquear conversas e…",
-      "link": "https://olhardigital.com.br/2026/12/10/inteligencia-artificial/chatgpt-podera-bloquear-conversas-e-suspender-contas-por-violencia/",
-      "image": "https://olhardigital.com.br/wp-content/uploads/2026/12/violencia-online-1024x664.jpg",
-      "source": "Olhar Digital",
-      "region": "brasil",
-      "category": "Brasil",
-      "published_at": "2026-12-10T11:44:39+00:00"
-    },
-    {
-      "id": "1c3fe9b18dd17c80",
-      "title": "Meta Moves Velox, Its C++ Execution Engine, to Neutral Governance",
-      "summary": "Meta has contributed Velox, its open-source C++ execution engine, to the Linux Foundation. A planned Velox Foundation, backed by Google, IBM, Microsoft, NVIDIA and Uber, will…",
-      "link": "https://www.marktechpost.com/2026/12/10/meta-velox-linux-foundation-velox-foundation/",
-      "image": null,
-      "source": "MarkTechPost",
-      "region": "mundo",
-      "category": "Pesquisa",
-      "published_at": "2026-12-10T11:12:51+00:00"
-    },
-    {
-      "id": "ffd9aa5000354eab",
-      "title": "Jensen Huang volta ao Congresso em meio a caso de espionagem",
-      "summary": "Em meio a audiência secreta nos EUA sobre suposta espionagem chinesa, Nvidia reduz salário de Jensen Huang para US$ 1 e alerta investidores O post Jensen Huang volta ao Congresso…",
-      "link": "https://olhardigital.com.br/2026/12/10/pro/jensen-huang-volta-ao-congresso-em-meio-a-caso-de-espionagem/",
-      "image": "https://olhardigital.com.br/wp-content/uploads/2026/12/nvidia_2-1024x681.jpg",
-      "source": "Olhar Digital",
-      "region": "brasil",
-      "category": "Brasil",
-      "published_at": "2026-12-10T11:06:18+00:00"
-    },
-    {
-      "id": "50f238e7b3711e8c",
-      "title": "Anthropic's unreleased internal model reasoned about how its answers would change future training updates before post-training even started",
-      "summary": "A new Anthropic study finds that problematic AI behavior emerges as early as pretraining. For example, the company's internal Model 4 tried to keep training from changing its…",
-      "link": "https://the-decoder.com/anthropics-unreleased-internal-model-reasoned-about-how-its-answers-would-change-future-training-updates-before-post-training-even-started/",
-      "image": "https://the-decoder.com/wp-content/uploads/2026/08/anthropic_claude.png",
-      "source": "The Decoder",
-      "region": "mundo",
-      "category": "Mundo",
-      "published_at": "2026-12-10T09:27:12+00:00"
     }
   ]
 }
