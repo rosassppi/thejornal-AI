@@ -1,7 +1,150 @@
 {
-  "generated_at": "2026-12-13T11:44:49.629751+00:00",
+  "generated_at": "2026-12-14T03:16:58.393283+00:00",
   "total": 90,
   "items": [
+    {
+      "id": "d5daf70a295b5d05",
+      "title": "Microsoft alerta: haverá grande ataque de IA em 60 dias",
+      "summary": "O presidente da Microsoft, Brad Smith, ainda relatou que times de TI em todas as áreas estão mais sobrecarregados e exaustos O post Microsoft alerta: haverá grande ataque de IA em…",
+      "link": "https://olhardigital.com.br/2026/12/13/inteligencia-artificial/microsoft-alerta-havera-grande-ataque-de-ia-em-60-dias/",
+      "image": null,
+      "source": "Olhar Digital",
+      "region": "brasil",
+      "category": "Brasil",
+      "published_at": "2026-12-13T20:30:00+00:00"
+    },
+    {
+      "id": "147ee710fd9342b7",
+      "title": "Claude users’ biggest request is AI safety",
+      "summary": "Anthropic asked 490,074 Claude and Claude Code users about how AI has affected their lives and what they want from the company.",
+      "link": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
+      "image": null,
+      "source": "TechCrunch",
+      "region": "mundo",
+      "category": "Produtos",
+      "published_at": "2026-12-13T19:33:17+00:00"
+    },
+    {
+      "id": "74277d750ecd3074",
+      "title": "Setup inteligente? Chips com NPU já invadiram todos seus hardwares",
+      "summary": "Setup inteligente? Chips com NPU já invadiram todos seus hardwares Durante muito tempo, falar em inteligência artificial no PC significava depender exclusivamente de placas de…",
+      "link": "https://canaltech.com.br/hardware/setup-inteligente-chips-com-npu/",
+      "image": "https://tl.ctcdn.com.br/GAwYNrp6cb23Mb-MwwDBren69ME=/400x225/smart/filters:format(webp):quality(85)/9074f545-6b7b-413c-9e20-3bec5f7fa646.jpg",
+      "source": "Canaltech",
+      "region": "brasil",
+      "category": "Brasil",
+      "published_at": "2026-12-13T19:30:00+00:00"
+    },
+    {
+      "id": "0e4e8537841467f4",
+      "title": "People worry they'll forget how to think for themselves, Anthropic survey finds",
+      "summary": "Anthropic surveyed nearly 500,000 Claude users in 180 countries. About 215,000 brought up AI dependence unprompted. Of those, 62 percent said they'd already noticed that they or…",
+      "link": "https://the-decoder.com/people-worry-theyll-forget-how-to-think-for-themselves-anthropic-survey-finds/",
+      "image": "https://the-decoder.com/wp-content/uploads/2026/11/anthropic_claude_logo.png",
+      "source": "The Decoder",
+      "region": "mundo",
+      "category": "Mundo",
+      "published_at": "2026-12-13T19:15:52+00:00"
+    },
+    {
+      "id": "3d419d883ce81015",
+      "title": "7 dicas que transformam o ChatGPT em um assistente completo no Android",
+      "summary": "7 dicas que transformam o ChatGPT em um assistente completo no Android O ChatGPT possui uma série de funcionalidades que permitem transformar a inteligência artificial (IA) em um…",
+      "link": "https://canaltech.com.br/software/dicas-transformar-chatgpt-em-assistente-completo-android/",
+      "image": "https://tl.ctcdn.com.br/b4R5hEfcVRcV810O1kkVzitalSo=/400x225/smart/filters:format(webp):quality(85)/97152151-5f4c-428c-8a36-8807f9ba7465.png",
+      "source": "Canaltech",
+      "region": "brasil",
+      "category": "Brasil",
+      "published_at": "2026-12-13T18:00:00+00:00"
+    },
+    {
+      "id": "4a6b048d4518ed0a",
+      "title": "TechCrunch Mobility: Rivian’s big autonomy bet is starting to pay off",
+      "summary": "Welcome back to TechCrunch Mobility, your hub for the future of transportation and, now more than ever, the role AI is playing in it.",
+      "link": "https://techcrunch.com/2026/12/13/techcrunch-mobility-rivians-big-autonomy-bet-is-starting-to-pay-off/",
+      "image": null,
+      "source": "TechCrunch",
+      "region": "mundo",
+      "category": "Produtos",
+      "published_at": "2026-12-13T17:05:00+00:00"
+    },
+    {
+      "id": "ecd827ef173e0529",
+      "title": "Aleph Alpha Releases Bienenelfe-Mini: 11.9B MoE, 0.65B Active Params",
+      "summary": "Aleph Alpha released Bienenelfe-Mini, an 11.9B English-German MoE model with 0.65B active parameters. It runs on 1 GPU, ships under Apache 2.0, and comes with open checkpoints…",
+      "link": "https://www.marktechpost.com/2026/12/13/aleph-alpha-bienenelfe-mini-moe-model/",
+      "image": null,
+      "source": "MarkTechPost",
+      "region": "mundo",
+      "category": "Pesquisa",
+      "published_at": "2026-12-13T16:54:20+00:00"
+    },
+    {
+      "id": "5c4642ceada79070",
+      "title": "There’s more to the AI viking slop that’s circulating the internet",
+      "summary": "These videos echo Viking-inspired imagery that lingers around far-right political movements.",
+      "link": "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet/",
+      "image": null,
+      "source": "TechCrunch",
+      "region": "mundo",
+      "category": "Produtos",
+      "published_at": "2026-12-13T16:00:00+00:00"
+    },
+    {
+      "id": "d6961be03430f5a6",
+      "title": "Nvidia's Nanolize uses AI agents to rebuild bloated codebases from scratch",
+      "summary": "Nvidia Research has introduced Nanolize, a method that uses AI agents to rebuild open-source projects with 45 to 59 percent less code on average while retaining full…",
+      "link": "https://the-decoder.com/nvidias-nanolize-uses-ai-agents-to-rebuild-bloated-codebases-from-scratch/",
+      "image": "https://the-decoder.com/wp-content/uploads/2026/08/nvidia_logo.png",
+      "source": "The Decoder",
+      "region": "mundo",
+      "category": "Mundo",
+      "published_at": "2026-12-13T15:08:42+00:00"
+    },
+    {
+      "id": "2cc31cfc78850576",
+      "title": "Researchers found that video games like Tetris can hinder AI cyberattacks",
+      "summary": "Researchers identified an unusual tool that could help combat the growing threat of AI-powered cyberattacks.",
+      "link": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/",
+      "image": null,
+      "source": "TechCrunch",
+      "region": "mundo",
+      "category": "Produtos",
+      "published_at": "2026-12-13T15:00:00+00:00"
+    },
+    {
+      "id": "9683dbcd5e676ea6",
+      "title": "GPT-6.3 Astra learned to run a robotic microfilm scanner in 20 minutes",
+      "summary": "In a test by historian Mark Humphries, OpenAI's GPT-6.3 Astra learned to operate a microfilm scanner on its own using Computer Use, from adjusting focus and zoom to naming files…",
+      "link": "https://the-decoder.com/gpt-6-3-astra-learned-to-run-a-robotic-microfilm-scanner-in-20-minutes/",
+      "image": "https://the-decoder.com/wp-content/uploads/2026/12/historian_films_astra.jpg",
+      "source": "The Decoder",
+      "region": "mundo",
+      "category": "Mundo",
+      "published_at": "2026-12-13T14:35:39+00:00"
+    },
+    {
+      "id": "fe0bd92b62b1a5b0",
+      "title": "5 apps para gerenciamento de rotina que você pode criar com o Muse",
+      "summary": "5 apps para gerenciamento de rotina que você pode criar com o Muse O Muse, agente pessoal de inteligência artificial (IA) da Meta que chegou ao Brasil na quinta-feira (3), permite…",
+      "link": "https://canaltech.com.br/apps/criar-apps-para-gerenciar-rotina-com-o-muse/",
+      "image": "https://tl.ctcdn.com.br/B23ouJ0bIijSvarmhtIgcHxtkxs=/400x225/smart/filters:format(webp):quality(85)/437ae541-f205-4309-b43c-207cb834ad18.png",
+      "source": "Canaltech",
+      "region": "brasil",
+      "category": "Brasil",
+      "published_at": "2026-12-13T13:30:00+00:00"
+    },
+    {
+      "id": "aa0410bcd9541e14",
+      "title": "Messy, open-ended tasks might not be the permanent wall for AI that critics expect",
+      "summary": "AI is improving rapidly even on hard-to-evaluate tasks like philosophical reasoning and legal analysis. The gains just arrive later, Benjamin Todd argues in a wide-ranging…",
+      "link": "https://the-decoder.com/messy-open-ended-tasks-might-not-be-the-permanent-wall-for-ai-that-critics-expect/",
+      "image": "https://the-decoder.com/wp-content/uploads/2026/12/ai_progress_verifiable_tasks.jpg",
+      "source": "The Decoder",
+      "region": "mundo",
+      "category": "Mundo",
+      "published_at": "2026-12-13T13:22:12+00:00"
+    },
     {
       "id": "5fe3f3988c75b035",
       "title": "How LLMs Are Trained: A Step-by-Step Guide From Raw Web Text to Reasoning Models",
@@ -848,149 +991,6 @@
       "region": "mundo",
       "category": "Mundo",
       "published_at": "2026-12-10T16:40:59+00:00"
-    },
-    {
-      "id": "19da22fe1ca90469",
-      "title": "Instinct brings its AI agent to Google Messages with RCS support",
-      "summary": "The AI assistant is expanding its reach through a Google partnership that lets users interact with it via RCS, with no new app to download.",
-      "link": "https://techcrunch.com/2026/12/10/instinct-brings-its-ai-agent-to-google-messages-with-rcs-support/",
-      "image": null,
-      "source": "TechCrunch",
-      "region": "mundo",
-      "category": "Produtos",
-      "published_at": "2026-12-10T16:39:55+00:00"
-    },
-    {
-      "id": "2ffb2d4390ec3e1f",
-      "title": "Our work with the Farm Bureau to support U.S. farmers",
-      "summary": "A barn in a grass field",
-      "link": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/american-farm-bureau-federation-partnership/",
-      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Indiana_Geo.max-600x600.format-webp.webp",
-      "source": "Google AI Blog",
-      "region": "mundo",
-      "category": "Modelos",
-      "published_at": "2026-12-10T16:00:00+00:00"
-    },
-    {
-      "id": "a1454d3cac8f157b",
-      "title": "Meta adds paid plan to Edits with more storage and higher AI limits",
-      "summary": "Meta's video-editing app will also offer a free tier called Edits Cloud, which includes 10GB of storage.",
-      "link": "https://techcrunch.com/2026/12/10/meta-adds-paid-plan-to-edits-with-more-storage-and-higher-ai-limits/",
-      "image": null,
-      "source": "TechCrunch",
-      "region": "mundo",
-      "category": "Produtos",
-      "published_at": "2026-12-10T16:00:00+00:00"
-    },
-    {
-      "id": "480e806d9782da9c",
-      "title": "Nubank: cliente poderá usar IA para gerenciar conta",
-      "summary": "CEO do Nubank, David Vélez, espera permitir o uso de agentes de IA externos nas contas dos clientes a partir de 2027. Nubank: cliente poderá usar IA para gerenciar conta",
-      "link": "https://tecnoblog.net/noticias/nubank-cliente-podera-usar-ia-para-gerenciar-conta/",
-      "image": "https://files.tecnoblog.net/wp-content/uploads/2026/09/capa-nubank-alta-de-preco-340x191.jpg",
-      "source": "Tecnoblog",
-      "region": "brasil",
-      "category": "Brasil",
-      "published_at": "2026-12-10T15:53:48+00:00"
-    },
-    {
-      "id": "48a2166b69c4e9a2",
-      "title": "AI Writes the Code. Who’s Securing It? Findings from the 2026 State of AI in AppSec Report",
-      "summary": "Mend.io surveyed 500 security practitioners for its 2026 State of AI in AppSec report. AI is lifting code output, but findings, dependencies and backlogs are growing too, and…",
-      "link": "https://www.marktechpost.com/2026/12/10/mend-io-2026-state-of-ai-in-appsec-report/",
-      "image": null,
-      "source": "MarkTechPost",
-      "region": "mundo",
-      "category": "Pesquisa",
-      "published_at": "2026-12-10T15:32:23+00:00"
-    },
-    {
-      "id": "33270ab39ee3c0db",
-      "title": "Training the next Olmo with Google Cloud TPUs",
-      "summary": "",
-      "link": "https://huggingface.co/blog/allenai/google-cloud-neurips",
-      "image": null,
-      "source": "Hugging Face",
-      "region": "mundo",
-      "category": "Modelos",
-      "published_at": "2026-12-10T15:05:52+00:00"
-    },
-    {
-      "id": "72e7ac6d826c1ee3",
-      "title": "OpenAI revela quanto o ChatGPT consome de água e energia por pedido",
-      "summary": "Estudo estima gasto médio de 0,97 ml de água e 2,9 Wh de eletricidade por solicitação feita ao ChatGPT e ao Codex. OpenAI revela quanto o ChatGPT consome de água e energia por…",
-      "link": "https://tecnoblog.net/noticias/openai-revela-quanto-o-chatgpt-consome-de-agua-e-energia-por-pedido/",
-      "image": "https://files.tecnoblog.net/wp-content/uploads/2023/06/sam-altman-3-capa-340x191.png",
-      "source": "Tecnoblog",
-      "region": "brasil",
-      "category": "Brasil",
-      "published_at": "2026-12-10T15:02:51+00:00"
-    },
-    {
-      "id": "41662e5aecd5b067",
-      "title": "Investing in San Francisco",
-      "summary": "OpenAI is committing up to $100 million in loans to the Housing Accelerator Fund. The goal is to help stalled housing projects in San Francisco break ground.",
-      "link": "https://openai.com/index/investing-in-san-francisco-housing",
-      "image": null,
-      "source": "OpenAI",
-      "region": "mundo",
-      "category": "Modelos",
-      "published_at": "2026-12-10T15:00:00+00:00"
-    },
-    {
-      "id": "32862f55b034ae5a",
-      "title": "Meet the man who designed Anthropic’s wild corporate structure",
-      "summary": "Today, I’m talking with Noah Feldman, the Harvard Law professor who helped design Anthropic’s extremely unusual corporate structure, which features a Long-Term Benefit Trust…",
-      "link": "https://www.theverge.com/podcast/1049441/anthropic-ai-structure-noah-feldman-corporate-governance-ipo-control-dario-amodei",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/decoder.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "source": "The Verge",
-      "region": "mundo",
-      "category": "Mundo",
-      "published_at": "2026-12-10T15:00:00+00:00"
-    },
-    {
-      "id": "cf030aa2cfc26279",
-      "title": "Honoring human rights defenders",
-      "summary": "On Human Rights Day, OpenAI shares resources for human rights defenders who use AI. Learn how to secure your account, manage data, and report concerns.",
-      "link": "https://openai.com/index/honoring-human-rights-defenders",
-      "image": null,
-      "source": "OpenAI",
-      "region": "mundo",
-      "category": "Modelos",
-      "published_at": "2026-12-10T14:00:00+00:00"
-    },
-    {
-      "id": "68e169364fed64d1",
-      "title": "I wore Google’s trendy new AI glasses for a week",
-      "summary": "Earlier this week, I stood outside of the New York Public Library, yelling over the blare of taxis to chat with Gemini. The AI assistant, listening in through a pair of Android XR…",
-      "link": "https://www.theverge.com/tech/1053553/warby-parker-gentle-monster-google-android-xr-smart-glasses-hands-on",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/268879_Android_XR_glasses_AKrales_0336.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "source": "The Verge",
-      "region": "mundo",
-      "category": "Mundo",
-      "published_at": "2026-12-10T14:00:00+00:00"
-    },
-    {
-      "id": "af138dc567380055",
-      "title": "Palantir alums hit $1.35B valuation betting on what AI coding tools miss",
-      "summary": "Conduct's valuation has jumped 4.5-fold in less than six months as investors double down on AI-driven software modernization for enterprises.",
-      "link": "https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss/",
-      "image": null,
-      "source": "TechCrunch",
-      "region": "mundo",
-      "category": "Produtos",
-      "published_at": "2026-12-10T13:00:00+00:00"
-    },
-    {
-      "id": "d962dbd4868ea84a",
-      "title": "How a Swiss startup turned 50,000 neural networks into training data for a single AI model",
-      "summary": "Swiss startup Weight Space Labs has introduced Theta, an AI model trained on the weights of 50,000 neural networks. It can halve a model’s size, reconstruct it, and train new…",
-      "link": "https://the-decoder.com/how-a-swiss-startup-turned-50000-neural-networks-into-training-data-for-a-single-ai-model/",
-      "image": "https://the-decoder.com/wp-content/uploads/2026/12/theta-00-featured-full.jpg",
-      "source": "The Decoder",
-      "region": "mundo",
-      "category": "Mundo",
-      "published_at": "2026-12-10T12:46:43+00:00"
     }
   ]
 }
