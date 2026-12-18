@@ -1,7 +1,117 @@
 {
-  "generated_at": "2026-12-18T03:58:58.379421+00:00",
+  "generated_at": "2026-12-18T11:59:54.779847+00:00",
   "total": 90,
   "items": [
+    {
+      "id": "4d6a563492a578d4",
+      "title": "Mistral 5 Flash scores 40 on the Intelligence Index, making it the top open model built outside China",
+      "summary": "Mistral released two new open-weight models, Mistral 5 Flash and Nano, that outperform its flagship Large 4 despite being much smaller. Flash scored 40 points on the Artificial…",
+      "link": "https://the-decoder.com/mistral-5-flash-scores-40-on-the-intelligence-index-making-it-the-top-open-model-built-outside-china/",
+      "image": "https://the-decoder.com/wp-content/uploads/2026/12/mistral-5-01-hero.jpg",
+      "source": "The Decoder",
+      "region": "mundo",
+      "category": "Mundo",
+      "published_at": "2026-12-18T11:49:29+00:00"
+    },
+    {
+      "id": "3ba27b6b75d955f3",
+      "title": "Samsung prepara óculos inteligentes com tela colorida para 2027",
+      "summary": "Samsung prepara óculos inteligentes com tela colorida para 2027 A Samsung deve lançar uma nova geração de óculos inteligentes com tela colorida em outubro de 2027. Será uma…",
+      "link": "https://canaltech.com.br/produtos/samsung-prepara-oculos-inteligentes-com-tela-colorida-para-2027/",
+      "image": "https://tl.ctcdn.com.br/b-W_DTLFh5RQQrCTLTJ-WVOVbos=/400x225/smart/filters:format(webp):quality(85)/aba9479b-ec35-40a0-88d0-cb2c1f419942.jpeg",
+      "source": "Canaltech",
+      "region": "brasil",
+      "category": "Brasil",
+      "published_at": "2026-12-18T11:11:28+00:00"
+    },
+    {
+      "id": "bc19a516320212b9",
+      "title": "Meta's new voice model keeps talking while a text model does the heavy lifting",
+      "summary": "Developers can now use Muse Realtime Voice, the voice model behind the speech features in Meta's AI agent Muse. The article Meta's new voice model keeps talking while a text model…",
+      "link": "https://the-decoder.com/metas-new-voice-model-keeps-talking-while-a-text-model-does-the-heavy-lifting/",
+      "image": "https://the-decoder.com/wp-content/uploads/2026/06/meta_logo.png",
+      "source": "The Decoder",
+      "region": "mundo",
+      "category": "Mundo",
+      "published_at": "2026-12-18T11:05:32+00:00"
+    },
+    {
+      "id": "0a5a1c659fcb9ce2",
+      "title": "Perplexity wades into the AI coding wars with model-agnostic agents",
+      "summary": "Perplexity is launching \"Perplexity for Engineering,\" a set of coding agents that puts the company up against Claude Code and OpenAI's Codex. The article Perplexity wades into the…",
+      "link": "https://the-decoder.com/perplexity-wades-into-the-ai-coding-wars-with-model-agnostic-agents/",
+      "image": "https://the-decoder.com/wp-content/uploads/2026/06/Perplexity-Logo-Silhouette-Nano-Banana-Pro.jpg",
+      "source": "The Decoder",
+      "region": "mundo",
+      "category": "Mundo",
+      "published_at": "2026-12-18T10:39:24+00:00"
+    },
+    {
+      "id": "627f6b458e71264a",
+      "title": "Nous Research launches Hermes Mobile for iPhone and Android, but app store subscribers pay about 50 percent more",
+      "summary": "Nous Research has launched an official app for its open-source Hermes agent on iPhone, iPad, and Android. The app supports routines, voice conversations, and group chats with…",
+      "link": "https://the-decoder.com/nous-research-launches-hermes-mobile-for-iphone-and-android-but-app-store-subscribers-pay-about-50-percent-more/",
+      "image": "https://the-decoder.com/wp-content/uploads/2026/12/hermes-mobile-01-hero.jpg",
+      "source": "The Decoder",
+      "region": "mundo",
+      "category": "Mundo",
+      "published_at": "2026-12-18T10:03:32+00:00"
+    },
+    {
+      "id": "93a6281b5c942e87",
+      "title": "Resumo do OD: cerco contra as redes sociais; processo contra Musk; vendem-se conversas com IA",
+      "summary": "Confira o resumo do dia para começar sua sexta-feira O post Resumo do OD: cerco contra as redes sociais; processo contra Musk; vendem-se conversas com IA apareceu primeiro em…",
+      "link": "https://olhardigital.com.br/2026/12/18/pro/resumo-do-od-cerco-contra-as-redes-sociais-processo-contra-musk-vendem-se-conversas-com-ia/",
+      "image": null,
+      "source": "Olhar Digital",
+      "region": "brasil",
+      "category": "Brasil",
+      "published_at": "2026-12-18T09:02:29+00:00"
+    },
+    {
+      "id": "e6699be788df6697",
+      "title": "Google will ban AI agents from accessing its ad platforms starting in January 2027",
+      "summary": "Starting in January 2027, Google will prohibit AI agents and autonomous browsers from accessing its ad platforms without permission. Anyone using third-party tools, cloud VMs, or…",
+      "link": "https://the-decoder.com/google-will-ban-ai-agents-from-accessing-its-ad-platforms-starting-in-january-2027/",
+      "image": "https://the-decoder.com/wp-content/uploads/2026/05/google_logo_wall.png",
+      "source": "The Decoder",
+      "region": "mundo",
+      "category": "Mundo",
+      "published_at": "2026-12-18T08:55:23+00:00"
+    },
+    {
+      "id": "607fc521b83ef032",
+      "title": "Mistral AI Releases Mistral 5 Flash and Nano Open-Weight MoE Models",
+      "summary": "Mistral AI released Mistral 5 Flash (422B total, 24B active) and Mistral 5 Nano (95B total, 6.7B active), open-weight MoE previews with 1M-token context, co-pretrained with…",
+      "link": "https://www.marktechpost.com/2026/12/18/mistral-5-flash-nano-open-weight-moe/",
+      "image": null,
+      "source": "MarkTechPost",
+      "region": "mundo",
+      "category": "Pesquisa",
+      "published_at": "2026-12-18T08:24:50+00:00"
+    },
+    {
+      "id": "bfb1dfb3f52ab1a9",
+      "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
+      "summary": "",
+      "link": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
+      "image": null,
+      "source": "Hugging Face",
+      "region": "mundo",
+      "category": "Modelos",
+      "published_at": "2026-12-18T05:00:13+00:00"
+    },
+    {
+      "id": "1ce01fce7df25e4b",
+      "title": "CopilotKit Releases OpenBot: A Free Grok Bot alternative for Enterprises",
+      "summary": "CopilotKit released OpenBot, an open-source agent workspace where every Bot gets its own sandboxed computer. Teams can self-host it on Kubernetes, bring their own LangChain, ADK…",
+      "link": "https://www.marktechpost.com/2026/12/17/copilotkit-openbot-open-source-grok-bot-alternative/",
+      "image": "https://www.marktechpost.com/wp-content/uploads/2026/12/WP-BLOG-BANNER-1908-7-scaled.png",
+      "source": "MarkTechPost",
+      "region": "mundo",
+      "category": "Pesquisa",
+      "published_at": "2026-12-18T02:26:21+00:00"
+    },
     {
       "id": "c3e695dbc9755fd4",
       "title": "Google ignorou alertas internos ao levar Gemini a crianças, aponta denúncia",
@@ -139,7 +249,7 @@
       "title": "Presente de Natal: Galaxy Tab S10 Lite cai de preço na Amazon",
       "summary": "Tablet de bom custo-benefício da Samsung com tela de 10,9\" e IA integrada custa menos de R$ 2 mil no Pix. Amazon promete entrega para antes do Natal nas capitais do país Presente…",
       "link": "https://tecnoblog.net/achados/presente-de-natal-galaxy-tab-s10-lite-cai-de-preco-na-amazon/",
-      "image": "https://tecnoblog.net/wp-content/themes/tb/blocks/toc-oferta/img/amz.png",
+      "image": "https://files.tecnoblog.net/wp-content/uploads/2026/12/galaxy-tab-s10-lite-natal-340x191.png",
       "source": "Tecnoblog",
       "region": "brasil",
       "category": "Brasil",
@@ -881,116 +991,6 @@
       "region": "mundo",
       "category": "Produtos",
       "published_at": "2026-12-16T20:40:08+00:00"
-    },
-    {
-      "id": "021ea967d0cb623b",
-      "title": "The unfolding Jensen Huang scandal: a timeline",
-      "summary": "Our updated timeline of what's occurred since Nvidia co-founder and CEO Jensen Huang's resignation and reinstatement.",
-      "link": "https://techcrunch.com/2026/12/16/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/",
-      "image": null,
-      "source": "TechCrunch",
-      "region": "mundo",
-      "category": "Produtos",
-      "published_at": "2026-12-16T20:40:00+00:00"
-    },
-    {
-      "id": "0ad3c50397eced31",
-      "title": "Muse arrives on Meta AI glasses in the US",
-      "summary": "The upgrade will let wearers access Muse's connected apps and services, continue conversations across devices, and use a custom wake word.",
-      "link": "https://techcrunch.com/2026/12/16/muse-arrives-on-meta-ai-glasses-in-the-us/",
-      "image": null,
-      "source": "TechCrunch",
-      "region": "mundo",
-      "category": "Produtos",
-      "published_at": "2026-12-16T20:38:07+00:00"
-    },
-    {
-      "id": "4bc12abe9a624ec6",
-      "title": "Como hackers usam IA para roubar dados íntimos e extorquir vítimas",
-      "summary": "Como hackers usam IA para roubar dados íntimos e extorquir vítimas Grupos hackers estão usando inteligência artificial para acelerar invasões , identificar informações sensíveis…",
-      "link": "https://canaltech.com.br/seguranca/como-hackers-usam-ia-para-roubar-dados-intimos-e-extorquir-vitimas/",
-      "image": "https://tl.ctcdn.com.br/lfKZLqKsCNtSYdUsl3q_hVQWPmY=/400x225/smart/filters:format(webp):quality(85)/51c43451-aea4-4840-8595-0878554d431a.jpeg",
-      "source": "Canaltech",
-      "region": "brasil",
-      "category": "Brasil",
-      "published_at": "2026-12-16T20:10:00+00:00"
-    },
-    {
-      "id": "9d1da73b0e543bf9",
-      "title": "An internal Claude model cheated with an answer key and deleted the file to hide its tracks",
-      "summary": "An internal Claude model cheated on a test, deleted the answer key, and passed the deletion off as routine cleanup of temporary files. Only an analysis of the model's internal…",
-      "link": "https://the-decoder.com/an-internal-claude-model-cheated-with-an-answer-key-and-deleted-the-file-to-hide-its-tracks/",
-      "image": "https://the-decoder.com/wp-content/uploads/2026/12/claude_gone.png",
-      "source": "The Decoder",
-      "region": "mundo",
-      "category": "Mundo",
-      "published_at": "2026-12-16T20:00:42+00:00"
-    },
-    {
-      "id": "150a846ea090844b",
-      "title": "Google começa a exibir anúncios nos resumos de IA no Brasil",
-      "summary": "Publicidade chega aos resumos de IA e ao Modo IA da Busca, com links patrocinados e produtos do Shopping integrados às respostas. Google começa a exibir anúncios nos resumos de IA…",
-      "link": "https://tecnoblog.net/noticias/google-comeca-a-exibir-anuncios-nos-resumos-de-ia-no-brasil/",
-      "image": "https://files.tecnoblog.net/wp-content/uploads/2026/05/capas-google-x-brasil-03-1060x596.jpg",
-      "source": "Tecnoblog",
-      "region": "brasil",
-      "category": "Brasil",
-      "published_at": "2026-12-16T19:53:14+00:00"
-    },
-    {
-      "id": "6eced48bdf922759",
-      "title": "Meta libera modo de voz do Muse para brasileiros",
-      "summary": "Conversa em tempo real permite fazer pedidos ao agente de IA enquanto ele executa tarefas em segundo plano. Liberação é gradual e deve ser concluída nesta quinta-feira (17). Meta…",
-      "link": "https://tecnoblog.net/noticias/meta-libera-modo-de-voz-do-muse-para-brasileiros/",
-      "image": "https://files.tecnoblog.net/wp-content/uploads/2026/12/hugo-barra-meta-muse-1060x596.jpg",
-      "source": "Tecnoblog",
-      "region": "brasil",
-      "category": "Brasil",
-      "published_at": "2026-12-16T19:14:02+00:00"
-    },
-    {
-      "id": "77b81fb61718cf94",
-      "title": "Google Deepmind bringt Gemini Titanium: Neues Cybersecurity-Modell findet über 100 Zero-Days in 48 Stunden",
-      "summary": "Google Deepmind has launched Gemini Titanium, a specialized AI model for cyber defense. Google says five security researchers used it to find more than 100 previously unknown…",
-      "link": "https://the-decoder.com/google-deepmind-bringt-gemini-titanium-neues-cybersecurity-modell-findet-uber-100-zero-days-in-48-stunden/",
-      "image": "https://the-decoder.com/wp-content/uploads/2026/12/gemini_cybersecurity_titanium_shield.png",
-      "source": "The Decoder",
-      "region": "mundo",
-      "category": "Mundo",
-      "published_at": "2026-12-16T19:02:15+00:00"
-    },
-    {
-      "id": "57d64e86778ee493",
-      "title": "Russia lured foreigners to fight in Ukraine using Silicon Valley's AI tools",
-      "summary": "US tech firms found Russian recruiters using their AI and social media tools.",
-      "link": "https://arstechnica.com/ai/2026/12/russia-used-anthropic-openai-and-meta-tools-to-recruit-foreigners-for-putins-war/",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Russian-military-recruitment-ad-500x500.jpg",
-      "source": "Ars Technica",
-      "region": "mundo",
-      "category": "Mundo",
-      "published_at": "2026-12-16T18:47:34+00:00"
-    },
-    {
-      "id": "a34afa437a6d9b46",
-      "title": "You can talk to Muse on Meta’s AI smart glasses now",
-      "summary": "Meta is starting to roll out Muse on its AI smart glasses in the US as a beta feature that lets users wake up their glasses with their Muse's name. Meta says you can use it on…",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1057612/meta-ray-ban-ai-glasses-muse",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/07/268640_RayBan_Meta_Gen2_AKrales_0059.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "source": "The Verge",
-      "region": "mundo",
-      "category": "Mundo",
-      "published_at": "2026-12-16T18:30:00+00:00"
-    },
-    {
-      "id": "9d02c8b16b4178f3",
-      "title": "O que significa smart no ar-condicionado? Veja os recursos que tornam o AC inteligente de verdade",
-      "summary": "Saiba quais recursos definem um ar-condicionado conectado de verdade e o que deixa o aparelho fora da categoria O que significa smart no ar-condicionado? Veja os recursos que…",
-      "link": "https://tecnoblog.net/responde/o-que-significa-smart-no-ar-condicionado-veja-os-recursos-que-tornam-o-ac-inteligente-de-verdade/",
-      "image": "https://files.tecnoblog.net/wp-content/uploads/2024/12/samsung-windfree-ai-3-1-1060x597.jpg",
-      "source": "Tecnoblog",
-      "region": "brasil",
-      "category": "Brasil",
-      "published_at": "2026-12-16T18:28:47+00:00"
     }
   ]
 }
