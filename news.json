@@ -1,7 +1,128 @@
 {
-  "generated_at": "2026-12-18T17:37:58.615604+00:00",
+  "generated_at": "2026-12-18T21:36:59.941444+00:00",
   "total": 90,
   "items": [
+    {
+      "id": "f7a0e2eee2b39cf8",
+      "title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
+      "summary": "Wall Street projects trillion-dollar revenues for Anthropic, even as the AI company, safety researchers, and lawmakers push for restrictions on the pace of development of…",
+      "link": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
+      "image": null,
+      "source": "TechCrunch",
+      "region": "mundo",
+      "category": "Produtos",
+      "published_at": "2026-12-18T20:48:26+00:00"
+    },
+    {
+      "id": "ad60a1af929b3593",
+      "title": "Suspeita de contrabando de chips da Nvidia leva EUA a punir unidade da Megaspeed",
+      "summary": "Governo estadunidense incluiu 47 entidades na relação de empresas impedidas de receber tecnologias avançadas dos EUA O post Suspeita de contrabando de chips da Nvidia leva EUA a…",
+      "link": "https://olhardigital.com.br/2026/12/18/pro/suspeita-de-contrabando-de-chips-da-nvidia-leva-eua-a-punir-unidade-da-megaspeed/",
+      "image": "https://olhardigital.com.br/wp-content/uploads/2026/12/nvidia-3-1024x683.jpg",
+      "source": "Olhar Digital",
+      "region": "brasil",
+      "category": "Brasil",
+      "published_at": "2026-12-18T20:28:13+00:00"
+    },
+    {
+      "id": "df279669a3a1655a",
+      "title": "Conectar Nubank ao ChatGPT é seguro? Entenda o que acontece com seus dados",
+      "summary": "Nova função deixa você consultar saldo e preparar Pix com IA, mas especialista alerta sobre riscos; entenda até que ponto isso é seguro O post Conectar Nubank ao ChatGPT é seguro?…",
+      "link": "https://olhardigital.com.br/2026/12/18/pro/entenda-o-que-acontece-com-seus-dados-quando-voce-usa-nubank-para-ias/",
+      "image": "https://olhardigital.com.br/wp-content/uploads/2026/08/chatgpt-claude-e1789570405839-1024x577.jpg",
+      "source": "Olhar Digital",
+      "region": "brasil",
+      "category": "Brasil",
+      "published_at": "2026-12-18T20:16:17+00:00"
+    },
+    {
+      "id": "8490a00c253bfe1e",
+      "title": "IA acelera riscos à criptografia e Microsoft corre para reforçar segurança",
+      "summary": "Empresa mudou prazo de 2029 para o fim de 2027 e cita riscos associados ao avanço da inteligência artificial e da computação quântica; iniciativa também inclui novas ferramentas…",
+      "link": "https://olhardigital.com.br/2026/12/18/seguranca/ia-acelera-riscos-a-criptografia-e-microsoft-corre-para-reforcar-seguranca/",
+      "image": "https://olhardigital.com.br/wp-content/uploads/2026/12/microsoft-1-1024x682.jpg",
+      "source": "Olhar Digital",
+      "region": "brasil",
+      "category": "Brasil",
+      "published_at": "2026-12-18T19:49:27+00:00"
+    },
+    {
+      "id": "c8f05e70e8add655",
+      "title": "Brasileiros querem tirar o Muse do WhatsApp, mas a Meta não deixa",
+      "summary": "Ícone do agente de IA aparece até para quem nunca ativou o recurso. Busca pelo assunto disparou mais de 5.000%. Brasileiros querem tirar o Muse do WhatsApp, mas a Meta não deixa",
+      "link": "https://tecnoblog.net/noticias/brasileiros-querem-tirar-o-muse-do-whatsapp-mas-a-meta-nao-deixa/",
+      "image": "https://files.tecnoblog.net/wp-content/uploads/2026/12/capa-muse-no-whatsapp-v2-1060x596.jpg",
+      "source": "Tecnoblog",
+      "region": "brasil",
+      "category": "Brasil",
+      "published_at": "2026-12-18T19:30:00+00:00"
+    },
+    {
+      "id": "a8d0b671f409d370",
+      "title": "IA ajuda pesquisador chinês a encontrar falha na criptografia",
+      "summary": "A descoberta ainda é teórica, mas especialistas avaliam os possíveis riscos de avanços da IA para sistemas de criptografia O post IA ajuda pesquisador chinês a encontrar falha na…",
+      "link": "https://olhardigital.com.br/2026/12/18/seguranca/ia-ajuda-pesquisador-chines-a-encontrar-falha-na-criptografia/",
+      "image": "https://olhardigital.com.br/wp-content/uploads/2026/09/shutterstock_2758295197-1024x683.jpg",
+      "source": "Olhar Digital",
+      "region": "brasil",
+      "category": "Brasil",
+      "published_at": "2026-12-18T19:17:54+00:00"
+    },
+    {
+      "id": "afe78322cf53e12b",
+      "title": "Gemini Helium: Google troca modelo de IA padrão após apenas cinco semanas",
+      "summary": "Sucessor do Hydrogen consome menos tokens, com avanços em programação, raciocínio e execução de tarefas por agentes. Gemini Helium: Google troca modelo de IA padrão após apenas…",
+      "link": "https://tecnoblog.net/noticias/gemini-helium-google-troca-modelo-de-ia-padrao-apos-apenas-cinco-semanas/",
+      "image": "https://files.tecnoblog.net/wp-content/uploads/2026/12/gemini-helium-1060x596.jpeg",
+      "source": "Tecnoblog",
+      "region": "brasil",
+      "category": "Brasil",
+      "published_at": "2026-12-18T18:59:33+00:00"
+    },
+    {
+      "id": "b588b93c4f0fe205",
+      "title": "Gemini Helium: novo modelo do Google promete corte de até 30% nos custos",
+      "summary": "O Gemini Helium trabalha com agentes em paralelo, analisa documentos e chega a serviços do Google para assinantes e desenvolvedores O post Gemini Helium: novo modelo do Google…",
+      "link": "https://olhardigital.com.br/2026/12/18/inteligencia-artificial/gemini-helium-novo-modelo-do-google-promete-corte-de-ate-30-nos-custos/",
+      "image": "https://olhardigital.com.br/wp-content/uploads/2026/12/gemini-1024x575.jpg",
+      "source": "Olhar Digital",
+      "region": "brasil",
+      "category": "Brasil",
+      "published_at": "2026-12-18T18:29:53+00:00"
+    },
+    {
+      "id": "a9db10aa4252bb63",
+      "title": "Coifa inteligente da Xiaomi consegue detectar vazamento de gás na cozinha",
+      "summary": "Coifa inteligente da Xiaomi consegue detectar vazamento de gás na cozinha Uma coifa costuma ser lembrada pela função de eliminar fumaça e gordura durante o preparo dos alimentos…",
+      "link": "https://canaltech.com.br/eletro/coifa-inteligente-da-xiaomi-consegue-detectar-vazamento-de-gas-na-cozinha/",
+      "image": "https://tl.ctcdn.com.br/Wt1dzd0B6jMzFd0MMw6tX8k1oSg=/400x225/smart/filters:format(webp):quality(85)/10ef788f-3f31-4af0-84bf-f69922bcc65a.jpeg",
+      "source": "Canaltech",
+      "region": "brasil",
+      "category": "Brasil",
+      "published_at": "2026-12-18T18:11:45+00:00"
+    },
+    {
+      "id": "083e5c8a0a7bac01",
+      "title": "ChatGPT chega ao Apple Watch para disputar com a Siri",
+      "summary": "Agentes Dots agora podem ser acionados no Apple Watch e acessar apps nativos, como Casa, Lembretes e Contatos. ChatGPT chega ao Apple Watch para disputar com a Siri",
+      "link": "https://tecnoblog.net/noticias/chatgpt-chega-ao-apple-watch-para-disputar-com-a-siri/",
+      "image": "https://files.tecnoblog.net/wp-content/uploads/2026/12/dots-apple-watch-1060x596.jpeg",
+      "source": "Tecnoblog",
+      "region": "brasil",
+      "category": "Brasil",
+      "published_at": "2026-12-18T18:06:25+00:00"
+    },
+    {
+      "id": "7006916e2d14286c",
+      "title": "Drone swarm talks like dolphins to hide military comms while hunting subs",
+      "summary": "Europe buys Greyshark drones to guard subsea Internet cables, map naval mines.",
+      "link": "https://arstechnica.com/ai/2026/12/drone-swarm-talks-like-dolphins-to-hide-military-comms-while-hunting-subs/",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GREYSHARK-with-dolphins-500x500.jpg",
+      "source": "Ars Technica",
+      "region": "mundo",
+      "category": "Mundo",
+      "published_at": "2026-12-18T17:59:32+00:00"
+    },
     {
       "id": "fac4abea06e12d06",
       "title": "Anthropic wants to solve biology. It needs scientists’ help.",
@@ -33,6 +154,17 @@
       "source": "TechCrunch",
       "region": "mundo",
       "category": "Produtos",
+      "published_at": "2026-12-18T16:00:00+00:00"
+    },
+    {
+      "id": "5deaeedc4f145dbf",
+      "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
+      "summary": "Collage of 2026 research visuals, including a robot in a kitchen, a hummingbird, and tiles for Gemini Neon and Gemma 4.",
+      "link": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
+      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/EOY_Wrap_up_hero.max-600x600.format-webp.webp",
+      "source": "Google AI Blog",
+      "region": "mundo",
+      "category": "Modelos",
       "published_at": "2026-12-18T16:00:00+00:00"
     },
     {
@@ -144,6 +276,17 @@
       "region": "mundo",
       "category": "Mundo",
       "published_at": "2026-12-18T11:49:29+00:00"
+    },
+    {
+      "id": "88f5bfc0a828ea1a",
+      "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+      "summary": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.",
+      "link": "https://openai.com/index/human-oversight-of-ai-research",
+      "image": null,
+      "source": "OpenAI",
+      "region": "mundo",
+      "category": "Modelos",
+      "published_at": "2026-12-18T11:30:00+00:00"
     },
     {
       "id": "3ba27b6b75d955f3",
@@ -848,149 +991,6 @@
       "region": "mundo",
       "category": "Mundo",
       "published_at": "2026-12-17T12:03:01+00:00"
-    },
-    {
-      "id": "cdd6332d9fef4dce",
-      "title": "Open models had a moment this year: Here's what you need to know about them.",
-      "summary": "Experts explain why open models don’t work quite like open source software.",
-      "link": "https://arstechnica.com/ai/2026/12/open-models-had-a-moment-this-year-heres-what-you-need-to-know-about-them/",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/open-models-year-2026-500x500.jpg",
-      "source": "Ars Technica",
-      "region": "mundo",
-      "category": "Mundo",
-      "published_at": "2026-12-17T12:00:05+00:00"
-    },
-    {
-      "id": "2c7a7946be2dad03",
-      "title": "Google releases Gemini Live 1 and Gemini Live Duplex 1 for voice and video conversations",
-      "summary": "Google released Gemini Live 1 and Gemini Live Duplex 1, two specialized voice models built on Gemini 4 Live. Duplex 1 does away with strict turn-taking and processes audio, video…",
-      "link": "https://the-decoder.com/google-releases-gemini-live-1-and-gemini-live-duplex-1-for-voice-and-video-conversations/",
-      "image": "https://the-decoder.com/wp-content/uploads/2026/10/gemini_4_logo_wall.png",
-      "source": "The Decoder",
-      "region": "mundo",
-      "category": "Mundo",
-      "published_at": "2026-12-17T11:56:38+00:00"
-    },
-    {
-      "id": "0b8e9ffde91a50ff",
-      "title": "Suas conversas com a Character.AI podem ser vendidas; entenda o que vai acontecer",
-      "summary": "Com 9 milhões de contas de brasileiros, a Character.AI enfrenta disputa sobre dados privados; contas de menores deverão ficar fora da transferência O post Suas conversas com a…",
-      "link": "https://olhardigital.com.br/2026/12/17/inteligencia-artificial/suas-conversas-com-a-character-ai-podem-ser-vendidas-entenda-o-que-vai-acontecer/",
-      "image": "https://olhardigital.com.br/wp-content/uploads/2026/01/Character-AI-1024x576.jpg",
-      "source": "Olhar Digital",
-      "region": "brasil",
-      "category": "Brasil",
-      "published_at": "2026-12-17T11:06:55+00:00"
-    },
-    {
-      "id": "910b46d4e4e0c502",
-      "title": "Google pays $1 billion and finally lets schools opt out of AI search after FTC privacy settlement",
-      "summary": "Google is paying $1 billion in an FTC settlement, the largest penalty ever for violating children's online privacy rules in the US. The company will now let schools and parents…",
-      "link": "https://the-decoder.com/google-pays-1-billion-and-finally-lets-schools-opt-out-of-ai-search-after-ftc-privacy-settlement/",
-      "image": "https://the-decoder.com/wp-content/uploads/2026/05/google_logo_wall.png",
-      "source": "The Decoder",
-      "region": "mundo",
-      "category": "Mundo",
-      "published_at": "2026-12-17T10:49:51+00:00"
-    },
-    {
-      "id": "a83989d24ba1f710",
-      "title": "Reports detail a $1.2 billion Taiwan pipeline funneling banned Nvidia Blackwell Ultra chips to China",
-      "summary": "Internal US documents show that a smuggling network diverted at least $1.2 billion worth of AI chips to China through Taiwan, including Nvidia's Blackwell Ultra processors, which…",
-      "link": "https://the-decoder.com/reports-detail-a-1-2-billion-taiwan-pipeline-funneling-banned-nvidia-blackwell-ultra-chips-to-china/",
-      "image": "https://the-decoder.com/wp-content/uploads/2026/11/jensen_huang_china.png",
-      "source": "The Decoder",
-      "region": "mundo",
-      "category": "Mundo",
-      "published_at": "2026-12-17T10:27:01+00:00"
-    },
-    {
-      "id": "f0e119d2074b6040",
-      "title": "IA já substituiu trabalhadores em quase metade das pequenas e médias empresas brasileiras",
-      "summary": "Pesquisa aponta que 81% das companhias ouvidas utilizam ferramentas de IA com resultados práticos nos negócios O post IA já substituiu trabalhadores em quase metade das pequenas e…",
-      "link": "https://olhardigital.com.br/2026/12/17/inteligencia-artificial/ia-ja-substituiu-trabalhadores-em-quase-metade-das-pequenas-e-medias-empresas-brasileiras/",
-      "image": null,
-      "source": "Olhar Digital",
-      "region": "brasil",
-      "category": "Brasil",
-      "published_at": "2026-12-17T10:00:00+00:00"
-    },
-    {
-      "id": "ae3d9de5f0b57572",
-      "title": "These 10 charts show what changed in AI in 2026",
-      "summary": "It’s been a crazy year for AI. The technology is being used to launch massive cyberattacks around the world, solve some of the hardest problems in mathematics, and even improve…",
-      "link": "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/",
-      "image": null,
-      "source": "MIT Tech Review",
-      "region": "mundo",
-      "category": "Pesquisa",
-      "published_at": "2026-12-17T09:40:09+00:00"
-    },
-    {
-      "id": "68d4f7ad5c16dc8f",
-      "title": "Meta launches Muse Video 2 and Muse Image 2 AI models",
-      "summary": "Meta has launched Muse Video 2 and Muse Image 2, its new AI models for video and images. The article Meta launches Muse Video 2 and Muse Image 2 AI models appeared first on The…",
-      "link": "https://the-decoder.com/meta-launches-muse-video-2-and-muse-image-2-ai-models/",
-      "image": "https://the-decoder.com/wp-content/uploads/2026/12/Muse-Image-gallery-01-desert-delivery-v1.jpg",
-      "source": "The Decoder",
-      "region": "mundo",
-      "category": "Mundo",
-      "published_at": "2026-12-17T09:33:28+00:00"
-    },
-    {
-      "id": "d43faf9f7e4ff437",
-      "title": "TypeSafe AI Releases Jev 1.16 Decision Model With 24-Month Support",
-      "summary": "TypeSafe AI has released Jev 1.16, a decision model guaranteed through at least December 16, 2028. It adds workspaces, HIPAA support and a US-only endpoint, at $0.021 per 1M input…",
-      "link": "https://www.marktechpost.com/2026/12/17/typesafe-ai-jev-1-16-decision-model-long-term-support/",
-      "image": null,
-      "source": "MarkTechPost",
-      "region": "mundo",
-      "category": "Pesquisa",
-      "published_at": "2026-12-17T09:25:17+00:00"
-    },
-    {
-      "id": "50234739eb0bb193",
-      "title": "Perplexity AI Releases Guardian 1 Decider, a Decision Model for Security Detection",
-      "summary": "Perplexity has released Guardian 1 Decider, a security detection model that scores logs and agent sessions in 1 forward pass. It reports 0.923 AUPRC on SecDetect, its internal…",
-      "link": "https://www.marktechpost.com/2026/12/16/perplexity-guardian-1-decider-security-detection-model/",
-      "image": null,
-      "source": "MarkTechPost",
-      "region": "mundo",
-      "category": "Pesquisa",
-      "published_at": "2026-12-17T05:25:14+00:00"
-    },
-    {
-      "id": "c15a5e33bf07a7d9",
-      "title": "How Higgsfield built a fast-growing business around AI video",
-      "summary": "Higgsfield’s co-founder explains what’s fueling the AI video startup’s rapid growth and how it aims to stay ahead of competitors.",
-      "link": "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/",
-      "image": null,
-      "source": "TechCrunch",
-      "region": "mundo",
-      "category": "Produtos",
-      "published_at": "2026-12-17T04:53:24+00:00"
-    },
-    {
-      "id": "cb90e24d264b5329",
-      "title": "Olhar do Amanhã: Brasil quer regular IA e treinar modelo nacional; é possível?",
-      "summary": "Álvaro Machado Dias, colunista do Olhar Digital News, analisa os planos do Brasil para o futuro da IA O post Olhar do Amanhã: Brasil quer regular IA e treinar modelo nacional; é…",
-      "link": "https://olhardigital.com.br/2026/12/16/colunistas/olhar-do-amanha-brasil-quer-regular-ia-e-treinar-modelo-nacional-e-possivel/",
-      "image": null,
-      "source": "Olhar Digital",
-      "region": "brasil",
-      "category": "Brasil",
-      "published_at": "2026-12-17T02:28:28+00:00"
-    },
-    {
-      "id": "ae4a72c74eed5cd8",
-      "title": "Best AI Decision Models in 2026: 10 Models Ranked and Compared",
-      "summary": "We rank the 10 best AI decision models of 2026 by independent Decision Index score. The guide compares GLiDE v1.3, Gemini Decision 2, SubQ Snap 1.3, Bison-1, Jev and others on…",
-      "link": "https://www.marktechpost.com/2026/12/16/best-ai-decision-models/",
-      "image": "https://www.marktechpost.com/wp-content/uploads/2026/12/How-an-AI-decision-model-works-150x150.png",
-      "source": "MarkTechPost",
-      "region": "mundo",
-      "category": "Pesquisa",
-      "published_at": "2026-12-17T02:26:09+00:00"
     }
   ]
 }
