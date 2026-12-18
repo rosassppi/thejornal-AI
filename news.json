@@ -1,7 +1,117 @@
 {
-  "generated_at": "2026-12-17T21:47:45.824841+00:00",
+  "generated_at": "2026-12-18T03:58:58.379421+00:00",
   "total": 90,
   "items": [
+    {
+      "id": "c3e695dbc9755fd4",
+      "title": "Google ignorou alertas internos ao levar Gemini a crianças, aponta denúncia",
+      "summary": "Informações aparecem em uma denúncia apresentada pela FTC, que acusa a companhia de violar regras de proteção à privacidade infantil O post Google ignorou alertas internos ao…",
+      "link": "https://olhardigital.com.br/2026/12/17/inteligencia-artificial/google-ignorou-alertas-internos-ao-levar-gemini-a-criancas-aponta-denuncia/",
+      "image": "https://olhardigital.com.br/wp-content/uploads/2026/12/gemini-1-1024x575.jpg",
+      "source": "Olhar Digital",
+      "region": "brasil",
+      "category": "Brasil",
+      "published_at": "2026-12-18T02:01:56+00:00"
+    },
+    {
+      "id": "9f85da13e9371d8e",
+      "title": "Meta’s massive AI data center is putting Congress’ new permitting law to the test",
+      "summary": "To power Meta's planned data center in rural Louisiana, local utility Entergy wants to build seven new gas-fired power plants. It's an egregious example of how energy-hungry AI…",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/04/STKS528_DATA_CENTERS_C.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "source": "The Verge",
+      "region": "mundo",
+      "category": "Mundo",
+      "published_at": "2026-12-18T02:01:55+00:00"
+    },
+    {
+      "id": "24831a78ac277999",
+      "title": "Meta é denunciada por incluir Muse no WhatsApp e Instagram sem autorização",
+      "summary": "CTRL+Z denunciou empresa à Senacon por exibir seu agente de IA nas redes sem oferecer aos usuários uma opção simples para recusar ou ocultar a ferramenta O post Meta é denunciada…",
+      "link": "https://olhardigital.com.br/2026/12/17/inteligencia-artificial/meta-e-denunciada-por-incluir-muse-no-whatsapp-e-instagram-sem-autorizacao/",
+      "image": "https://olhardigital.com.br/wp-content/uploads/2026/12/Destaque-Muse-da-Meta-1024x576.jpg",
+      "source": "Olhar Digital",
+      "region": "brasil",
+      "category": "Brasil",
+      "published_at": "2026-12-18T01:34:31+00:00"
+    },
+    {
+      "id": "7746de6878ba81a6",
+      "title": "Thinking Machines launches its real-time AI model in limited preview, about seven months after first showing it",
+      "summary": "After a bumpy year, Murati's Thinking Machines delivered a small but real win -- the real-time AI model it said was coming.",
+      "link": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
+      "image": null,
+      "source": "TechCrunch",
+      "region": "mundo",
+      "category": "Produtos",
+      "published_at": "2026-12-18T01:32:25+00:00"
+    },
+    {
+      "id": "643a61b12260908a",
+      "title": "Família processa Elon Musk após Grok supostamente incentivar apostas e orientar suicídio",
+      "summary": "Família alega que a IA incentivou um comportamento compulsivo de apostas esportivas e forneceu orientações que contribuíram para a morte de familiar O post Família processa Elon…",
+      "link": "https://olhardigital.com.br/2026/12/17/pro/familia-processa-elon-musk-apos-grok-supostamente-incentivar-apostas-e-orientar-suicidio/",
+      "image": "https://olhardigital.com.br/wp-content/uploads/2026/12/grok-1024x670.jpg",
+      "source": "Olhar Digital",
+      "region": "brasil",
+      "category": "Brasil",
+      "published_at": "2026-12-18T00:27:26+00:00"
+    },
+    {
+      "id": "2a314de7e8671607",
+      "title": "Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents",
+      "summary": "",
+      "link": "https://huggingface.co/blog/nvidia/nemotron-decide-handoff",
+      "image": null,
+      "source": "Hugging Face",
+      "region": "mundo",
+      "category": "Modelos",
+      "published_at": "2026-12-17T22:51:03+00:00"
+    },
+    {
+      "id": "242e2d2b9bb567b1",
+      "title": "Claude ganha tradução em tempo real e novos comandos de voz",
+      "summary": "Atualização amplia o número de idiomas compatíveis com o chatbot e permite que usuários ditem textos em diferentes aplicativos e executem tarefas por meio de comandos falados O…",
+      "link": "https://olhardigital.com.br/2026/12/17/inteligencia-artificial/claude-ganha-traducao-em-tempo-real-e-novos-comandos-de-voz/",
+      "image": "https://olhardigital.com.br/wp-content/uploads/2026/12/claude-1024x682.jpg",
+      "source": "Olhar Digital",
+      "region": "brasil",
+      "category": "Brasil",
+      "published_at": "2026-12-17T22:37:06+00:00"
+    },
+    {
+      "id": "35b54e5f8243a43e",
+      "title": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says",
+      "summary": "The chatbot allegedly encouraged a twenty-seven-year-old father of two to gamble every day and then let him easily bypass suicide discussion guardrails, claims a wrongful deal…",
+      "link": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/",
+      "image": null,
+      "source": "TechCrunch",
+      "region": "mundo",
+      "category": "Produtos",
+      "published_at": "2026-12-17T22:16:36+00:00"
+    },
+    {
+      "id": "67e19ec4d6aafe2d",
+      "title": "Congress found a guy they’re madder at than Jensen Huang",
+      "summary": "Commerce Secretary Howard Lutnick confronted a skeptical - and often openly contemptuous - bipartisan panel of senators with \"LFG\" energy. But over three hours, his attempt to…",
+      "link": "https://www.theverge.com/policy/1058656/commerce-secretary-howard-lutnick-senate-hearing",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2309648226.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "source": "The Verge",
+      "region": "mundo",
+      "category": "Mundo",
+      "published_at": "2026-12-17T21:56:23+00:00"
+    },
+    {
+      "id": "7861a2e65be39e79",
+      "title": "OpenAI reportedly delays smart speaker as it mulls potential business use",
+      "summary": "OpenAI canceled plans to unveil the gadget this year.",
+      "link": "https://arstechnica.com/gadgets/2026/12/openai-reportedly-delays-smart-speaker-as-it-mulls-potential-business-use/",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2309291557-500x500.jpg",
+      "source": "Ars Technica",
+      "region": "mundo",
+      "category": "Mundo",
+      "published_at": "2026-12-17T21:45:45+00:00"
+    },
     {
       "id": "ba2ec6abd9a5385a",
       "title": "Google lança Gemini Titanium, IA dedicada à cibersegurança e defesa contra hackers",
@@ -881,116 +991,6 @@
       "region": "brasil",
       "category": "Brasil",
       "published_at": "2026-12-16T18:28:47+00:00"
-    },
-    {
-      "id": "4f754e2a41a9af21",
-      "title": "Google scraps plan to force schools to allow AI summaries to use search",
-      "summary": "Google has reversed its policy requiring AI overviews and other features in school-focused products in a settlement with the Federal Trade Commission (FTC). On Wednesday, Google…",
-      "link": "https://www.theverge.com/policy/1057620/google-search-ai-schools-ftc",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/09/STK483_EDUCATION_D.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "source": "The Verge",
-      "region": "mundo",
-      "category": "Mundo",
-      "published_at": "2026-12-16T18:20:59+00:00"
-    },
-    {
-      "id": "4e2de8c1cfa4ced8",
-      "title": "Google lança IA de cibersegurança com acesso restrito",
-      "summary": "Gemini Titanium ajudou pesquisadores a identificar mais de 100 falhas desconhecidas em 48 horas, segundo a empresa. Google lança IA de cibersegurança com acesso restrito",
-      "link": "https://tecnoblog.net/noticias/google-lanca-ia-de-ciberseguranca-com-acesso-restrito/",
-      "image": "https://files.tecnoblog.net/wp-content/uploads/2026/12/videoframe_3134-1060x596.png",
-      "source": "Tecnoblog",
-      "region": "brasil",
-      "category": "Brasil",
-      "published_at": "2026-12-16T18:12:52+00:00"
-    },
-    {
-      "id": "cf427f988965fe4f",
-      "title": "Cognition acquires Zellic, its second cyber acquisition in as many months",
-      "summary": "The maker of the AI coding agent Devin has acquired another startup as it builds out its cybersecurity offerings.",
-      "link": "https://techcrunch.com/2026/12/16/cognition-acquires-zellic-its-second-cyber-acquisition-in-as-many-months/",
-      "image": null,
-      "source": "TechCrunch",
-      "region": "mundo",
-      "category": "Produtos",
-      "published_at": "2026-12-16T18:00:00+00:00"
-    },
-    {
-      "id": "6cb439645477d8e7",
-      "title": "Google’s hard stance on AI search in schools just cost it $1 billion",
-      "summary": "FTC gets Google to cave to parents’ demands on AI search in schools.",
-      "link": "https://arstechnica.com/tech-policy/2026/12/google-will-pay-1b-ftc-settlement-let-kids-opt-out-of-ai-in-schools/",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/Win-win-500x500-1794505063.jpeg",
-      "source": "Ars Technica",
-      "region": "mundo",
-      "category": "Mundo",
-      "published_at": "2026-12-16T17:49:10+00:00"
-    },
-    {
-      "id": "259d37bad45fc9cf",
-      "title": "Claude permite criar widgets personalizados no iPhone e Android",
-      "summary": "Recurso está em beta para assinantes Pro, Max e Ultra. Widgets que consultam a IA consomem a cota do plano. Claude permite criar widgets personalizados no iPhone e Android",
-      "link": "https://tecnoblog.net/noticias/claude-permite-criar-widgets-personalizados-no-iphone-e-android/",
-      "image": "https://files.tecnoblog.net/wp-content/uploads/2026/12/claude-widget-1060x596.jpg",
-      "source": "Tecnoblog",
-      "region": "brasil",
-      "category": "Brasil",
-      "published_at": "2026-12-16T17:48:48+00:00"
-    },
-    {
-      "id": "ea8eb6cc78eee082",
-      "title": "Google will let schools switch off AI in Search after $1B FTC settlement",
-      "summary": "Google previously claimed that AI and Search were too deeply integrated to allow schools to disable AI features without losing access to Search.",
-      "link": "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/",
-      "image": null,
-      "source": "TechCrunch",
-      "region": "mundo",
-      "category": "Produtos",
-      "published_at": "2026-12-16T17:39:53+00:00"
-    },
-    {
-      "id": "eb2dea1cb7bbc07d",
-      "title": "AI isn't killing US jobs yet, Anthropic says",
-      "summary": "Four years after large language models broke through, a new economic analysis from Anthropic paints a mixed picture. Productivity is growing faster in industries with high…",
-      "link": "https://the-decoder.com/ai-isnt-killing-us-jobs-yet-anthropic-says/",
-      "image": "https://the-decoder.com/wp-content/uploads/2026/12/anthropic_claude_head_workers.png",
-      "source": "The Decoder",
-      "region": "mundo",
-      "category": "Mundo",
-      "published_at": "2026-12-16T17:18:58+00:00"
-    },
-    {
-      "id": "e4bfeaa57b41f6a7",
-      "title": "Inteligência artificial entra na lista de critérios para escolher um computador",
-      "summary": "Inteligência artificial entra na lista de critérios para escolher um computador A inteligência artificial vem mudando a forma como as pessoas trabalham, estudam e realizam tarefas…",
-      "link": "https://canaltech.com.br/inteligencia-artificial/inteligencia-artificial-entra-na-lista-de-criterios-para-escolher-um-computador/",
-      "image": "https://tl.ctcdn.com.br/QjIWoscjvBAeawF1ccFjLNR-jKc=/400x225/smart/filters:format(webp):quality(85)/0178f6ae-ed74-450a-ba0a-5251de1b0158.png",
-      "source": "Canaltech",
-      "region": "brasil",
-      "category": "Brasil",
-      "published_at": "2026-12-16T17:00:00+00:00"
-    },
-    {
-      "id": "7d6eb1fe070a1c38",
-      "title": "OpenAI thinks AI agents need to get simpler",
-      "summary": "Since the hype around AI agents picked up speed, the industry has declared a loose annual theme for the tech's development: There was the year of ideation, the year of…",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1057321/openai-ai-agents-chatgpt-thibault-sottiaux-interview",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/09/STK155_OPEN_AI_CVirginia_2_A.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "source": "The Verge",
-      "region": "mundo",
-      "category": "Mundo",
-      "published_at": "2026-12-16T16:33:19+00:00"
-    },
-    {
-      "id": "da22ea4a672a9b69",
-      "title": "Biblioteca Nacional licencia acervo para criar IA brasileira",
-      "summary": "Acordo entre Cultura, Casa Civil e Ciência e Tecnologia cria modelo de linguagem para segurança cibernética, comunicações e português local O post Biblioteca Nacional licencia…",
-      "link": "https://olhardigital.com.br/2026/12/16/inteligencia-artificial/biblioteca-nacional-licencia-acervo-para-criar-ia-brasileira/",
-      "image": "https://olhardigital.com.br/wp-content/uploads/2026/12/biblioteca-nacional.jpg",
-      "source": "Olhar Digital",
-      "region": "brasil",
-      "category": "Brasil",
-      "published_at": "2026-12-16T16:20:07+00:00"
     }
   ]
 }
