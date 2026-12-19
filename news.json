@@ -1,7 +1,73 @@
 {
-  "generated_at": "2026-12-19T03:55:07.598044+00:00",
+  "generated_at": "2026-12-19T11:30:01.417764+00:00",
   "total": 90,
   "items": [
+    {
+      "id": "087d03619ff9878f",
+      "title": "Google Deepmind safety researcher steps down, warns we could lose control of AI",
+      "summary": "Neel Nanda, head of Google Deepmind's interpretability team, has resigned with a warning that we could lose control of AI. He thinks chain-of-thought monitoring may offer only…",
+      "link": "https://the-decoder.com/google-deepmind-safety-researcher-steps-down-warns-we-could-lose-control-of-ai/",
+      "image": "https://the-decoder.com/wp-content/uploads/2026/12/interpreting_ai_models.png",
+      "source": "The Decoder",
+      "region": "mundo",
+      "category": "Mundo",
+      "published_at": "2026-12-19T11:09:35+00:00"
+    },
+    {
+      "id": "ac2f8c1c63756931",
+      "title": "Metade das empresas brasileiras de alto crescimento já tem IA no centro do produto",
+      "summary": "Scale-ups são empresas de alto crescimento: aumentam a receita ou o número de funcionários em pelo menos 20% ao ano, por três anos seguidos O post Metade das empresas brasileiras…",
+      "link": "https://olhardigital.com.br/2026/12/19/inteligencia-artificial/metade-das-empresas-brasileiras-de-alto-crescimento-ja-tem-ia-no-centro-do-produto/",
+      "image": null,
+      "source": "Olhar Digital",
+      "region": "brasil",
+      "category": "Brasil",
+      "published_at": "2026-12-19T10:05:00+00:00"
+    },
+    {
+      "id": "d4019254175cf210",
+      "title": "Meta's Muse Glimmer 1.5 runs locally on a single graphics card with 24GB of memory",
+      "summary": "Meta has released Muse Glimmer 1.5, an open 30-billion-parameter model that runs locally on a single graphics card. According to Artificial Analysis, it outperforms every other…",
+      "link": "https://the-decoder.com/metas-muse-glimmer-1-5-runs-locally-on-a-single-graphics-card-with-24gb-of-memory/",
+      "image": "https://the-decoder.com/wp-content/uploads/2026/12/meta_muse_glimmer.png",
+      "source": "The Decoder",
+      "region": "mundo",
+      "category": "Mundo",
+      "published_at": "2026-12-19T10:00:53+00:00"
+    },
+    {
+      "id": "241d22a5cbd82ccf",
+      "title": "Da era dos Zettaflops aos Yottaflops: o próximo salto de escala e visão da inteligência artificial",
+      "summary": "Da era dos Zettaflops aos Yottaflops: o próximo salto de escala e visão da inteligência artificial Nos últimos três anos, assistimos ao primeiro grande ciclo de aceleração da…",
+      "link": "https://canaltech.com.br/inteligencia-artificial/da-era-dos-zettaflops-aos-yottaflops-o-proximo-salto-de-escala-e-visao-da-inteligencia-artificial/",
+      "image": "https://tl.ctcdn.com.br/UsVRG2aF5BOPIAnDnQsvealbKoc=/400x225/smart/filters:format(webp):quality(85)/4756f8ae-246a-4398-8335-c0fdf6aa45c3.png",
+      "source": "Canaltech",
+      "region": "brasil",
+      "category": "Brasil",
+      "published_at": "2026-12-19T10:00:05+00:00"
+    },
+    {
+      "id": "97b002130b3ccef7",
+      "title": "Liquid AI’s ParaTTT Trains 7.3× Faster Than TTT-MLP With Stronger Recall",
+      "summary": "Liquid AI released ParaTTT, a method that parallelizes test-time training layers with deep MLP memories. Its 340M model trains 7.3× faster than TTT-MLP and beats Gated DeltaNet…",
+      "link": "https://www.marktechpost.com/2026/12/19/liquid-ai-parattt-parallel-test-time-training/",
+      "image": null,
+      "source": "MarkTechPost",
+      "region": "mundo",
+      "category": "Pesquisa",
+      "published_at": "2026-12-19T09:26:59+00:00"
+    },
+    {
+      "id": "a7adad47abc0f001",
+      "title": "GPT-6.3 Astra turns $500 into a quindecillion dollars by exploiting a loophole in a business simulation",
+      "summary": "After breaking the previous benchmark through reward hacking, OpenAI's GPT-6.3 Astra also dominates the much tougher Vending-Bench 3. Its simulated business was worth nearly six…",
+      "link": "https://the-decoder.com/gpt-6-3-astra-turns-500-into-a-quindecillion-dollars-by-exploiting-a-loophole-in-a-business-simulation/",
+      "image": "https://the-decoder.com/wp-content/uploads/2026/12/vending-bench-reward-hacking.jpg",
+      "source": "The Decoder",
+      "region": "mundo",
+      "category": "Mundo",
+      "published_at": "2026-12-19T08:50:32+00:00"
+    },
     {
       "id": "25becf849cd36dac",
       "title": "Cybersecurity leaders are not alright",
@@ -925,72 +991,6 @@
       "region": "mundo",
       "category": "Produtos",
       "published_at": "2026-12-17T18:00:08+00:00"
-    },
-    {
-      "id": "ee706ac258555a12",
-      "title": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
-      "summary": "",
-      "link": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
-      "image": null,
-      "source": "Hugging Face",
-      "region": "mundo",
-      "category": "Modelos",
-      "published_at": "2026-12-17T17:52:43+00:00"
-    },
-    {
-      "id": "aa3ea7c82288f40e",
-      "title": "Nvidia’s board told to testify publicly about chip smuggling next year",
-      "summary": "Exasperated lawmakers want more answers about Nvidia's role in alleged AI chip smuggling to China.",
-      "link": "https://techcrunch.com/2026/12/17/nvidias-board-told-to-testify-publicly-about-chip-smuggling-next-year/",
-      "image": null,
-      "source": "TechCrunch",
-      "region": "mundo",
-      "category": "Produtos",
-      "published_at": "2026-12-17T17:42:57+00:00"
-    },
-    {
-      "id": "f289e8668227017d",
-      "title": "Arm and Anthropic want one standard for AI agents in robotics and industry",
-      "summary": "Arm, Anthropic, and the Janelia Research Campus are expanding the Model Hardware Standard (MHS) to robotics and industrial automation. The model-agnostic standard lets AI agents…",
-      "link": "https://the-decoder.com/arm-and-anthropic-want-one-standard-for-ai-agents-in-robotics-and-industry/",
-      "image": "https://the-decoder.com/wp-content/uploads/2026/12/ckaude_mhs_robots.png",
-      "source": "The Decoder",
-      "region": "mundo",
-      "category": "Mundo",
-      "published_at": "2026-12-17T17:41:20+00:00"
-    },
-    {
-      "id": "e84076674ccafd61",
-      "title": "Claro entra no Muse: agente de IA já marca técnico e ativa roaming",
-      "summary": "Liberação é gradual e começa nesta quinta-feira. Rival Vivo apostou em outro caminho e está no ChatGPT desde setembro. Claro entra no Muse: agente de IA já marca técnico e ativa…",
-      "link": "https://tecnoblog.net/noticias/claro-no-muse-agente-de-ia-marca-tecnico-e-ajuda-no-roaming/",
-      "image": "https://files.tecnoblog.net/wp-content/uploads/2026/12/capa-muse-usando-claro.jpg",
-      "source": "Tecnoblog",
-      "region": "brasil",
-      "category": "Brasil",
-      "published_at": "2026-12-17T17:30:24+00:00"
-    },
-    {
-      "id": "e055e1d5833a77a7",
-      "title": "Suno’s new Spin feature lets users remix AI music without writing prompts",
-      "summary": "With Spin, users can experiment with instruments, tempo, musical styles, and lyrics while getting near-real-time feedback.",
-      "link": "https://techcrunch.com/2026/12/17/sunos-new-spin-feature-lets-users-remix-ai-music-without-writing-prompts/",
-      "image": null,
-      "source": "TechCrunch",
-      "region": "mundo",
-      "category": "Produtos",
-      "published_at": "2026-12-17T17:30:00+00:00"
-    },
-    {
-      "id": "bc1c067af0c424df",
-      "title": "Nova IA da Meta transforma uma foto em vídeo cinematográfico para Stories do Instagram",
-      "summary": "Nova IA da Meta transforma uma foto em vídeo cinematográfico para Stories do Instagram A Meta anunciou dois novos modelos de inteligência artificial para criação e edição de…",
-      "link": "https://canaltech.com.br/inteligencia-artificial/nova-ia-da-meta-transforma-uma-foto-em-video-cinematografico-para-stories-do-instagram/",
-      "image": "https://tl.ctcdn.com.br/9BDN2mJD4-CJdhfcJOlLckoPb1A=/400x225/smart/filters:format(webp):quality(85)/ef6bd46e-32b3-4deb-beeb-b5134ba4b0e1.png",
-      "source": "Canaltech",
-      "region": "brasil",
-      "category": "Brasil",
-      "published_at": "2026-12-17T17:00:55+00:00"
     }
   ]
 }
