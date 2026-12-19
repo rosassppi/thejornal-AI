@@ -1,7 +1,139 @@
 {
-  "generated_at": "2026-12-18T21:36:59.941444+00:00",
+  "generated_at": "2026-12-19T03:55:07.598044+00:00",
   "total": 90,
   "items": [
+    {
+      "id": "25becf849cd36dac",
+      "title": "Cybersecurity leaders are not alright",
+      "summary": "A massive uptick in AI-driven cyberattacks has CISOs on notice, alarmed, and freaked out about their ability to defend against cybercriminal and government attackers. Some believe…",
+      "link": "https://techcrunch.com/2026/12/18/cybersecurity-leaders-are-not-alright/",
+      "image": null,
+      "source": "TechCrunch",
+      "region": "mundo",
+      "category": "Produtos",
+      "published_at": "2026-12-19T02:45:00+00:00"
+    },
+    {
+      "id": "85d530ec5c2e9f02",
+      "title": "Skydive chega ao Windows e permite controlar o computador falando com o ChatGPT",
+      "summary": "Ferramenta permite que a IA veja a tela, clique, digite e execute tarefas no computador; novidade também chega temporariamente a mais assinantes O post Skydive chega ao Windows e…",
+      "link": "https://olhardigital.com.br/2026/12/18/inteligencia-artificial/skydive-chega-ao-windows-e-permite-controlar-o-computador-falando-com-o-chatgpt/",
+      "image": "https://olhardigital.com.br/wp-content/uploads/2026/12/chatgpt_-1024x576.jpg",
+      "source": "Olhar Digital",
+      "region": "brasil",
+      "category": "Brasil",
+      "published_at": "2026-12-19T01:58:31+00:00"
+    },
+    {
+      "id": "2974e3a32b6f3ee3",
+      "title": "Google é pressionado a permitir que usuários desliguem recursos de IA",
+      "summary": "Fundação de defesa dos direitos digitais lançou extensão que remove resumos gerados por IA do Google e do Bing O post Google é pressionado a permitir que usuários desliguem…",
+      "link": "https://olhardigital.com.br/2026/12/18/inteligencia-artificial/google-e-pressionado-a-permitir-que-usuarios-desliguem-recursos-de-ia/",
+      "image": "https://olhardigital.com.br/wp-content/uploads/2026/12/google-1-1024x683.jpg",
+      "source": "Olhar Digital",
+      "region": "brasil",
+      "category": "Brasil",
+      "published_at": "2026-12-19T01:41:50+00:00"
+    },
+    {
+      "id": "a9e9a7296dfae188",
+      "title": "Meta Releases Muse Realtime Voice: Speech-to-Speech Model at $0.02 per Minute",
+      "summary": "Meta has released Muse Realtime Voice, a speech-to-speech model on the Meta Model API. It talks while a Muse model or your own agent works in the background, costs $0.02 per…",
+      "link": "https://www.marktechpost.com/2026/12/18/meta-muse-realtime-voice-speech-to-speech/",
+      "image": "https://s.w.org/images/core/emoji/17.0.2/72x72/1f399.png",
+      "source": "MarkTechPost",
+      "region": "mundo",
+      "category": "Pesquisa",
+      "published_at": "2026-12-19T01:33:27+00:00"
+    },
+    {
+      "id": "7e0898dc0f67ab77",
+      "title": "OpenAI muda comando da segurança após conflitos entre pesquisadores",
+      "summary": "Empresa reverte reorganização feita no meio do ano e coloca novamente as equipes de segurança sob supervisão de Mark Chen O post OpenAI muda comando da segurança após conflitos…",
+      "link": "https://olhardigital.com.br/2026/12/18/pro/openai-muda-comando-da-seguranca-apos-conflitos-entre-pesquisadores/",
+      "image": "https://olhardigital.com.br/wp-content/uploads/2026/12/openai-2-1024x682.jpg",
+      "source": "Olhar Digital",
+      "region": "brasil",
+      "category": "Brasil",
+      "published_at": "2026-12-19T00:58:01+00:00"
+    },
+    {
+      "id": "d28fc1877bc1c49f",
+      "title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
+      "summary": "Andreessen Horowitz's star AI investor Martin Casado says of all the things that bother him about AI (and he has his list), cybersecurity doesn't scare him.",
+      "link": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
+      "image": null,
+      "source": "TechCrunch",
+      "region": "mundo",
+      "category": "Produtos",
+      "published_at": "2026-12-18T23:43:27+00:00"
+    },
+    {
+      "id": "a6e5a764e5dc6f4a",
+      "title": "ChatGPT’s Skydive voice control is now on Windows",
+      "summary": "OpenAI just launched its Skydive voice control mode for computers on macOS earlier this week, but it's now available on the ChatGPT desktop app for Windows, OpenAI announced…",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/DSC04475_processed.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "source": "The Verge",
+      "region": "mundo",
+      "category": "Mundo",
+      "published_at": "2026-12-18T23:04:08+00:00"
+    },
+    {
+      "id": "459b9f1e320ff2ad",
+      "title": "FTC and DOJ say that reverse acquihires need to go through antitrust review",
+      "summary": "Deals where one company acquires both talent and technology from another have become common for tech giants swallowing up startups, particularly in the age of AI. Now the Federal…",
+      "link": "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/03/STKS500_FTC_B.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "source": "The Verge",
+      "region": "mundo",
+      "category": "Mundo",
+      "published_at": "2026-12-18T22:37:33+00:00"
+    },
+    {
+      "id": "5600f3c41c060f45",
+      "title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
+      "summary": "The digital rights group also introduced a free browser extension that removes AI-generated summaries from Google and Bing.",
+      "link": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
+      "image": null,
+      "source": "TechCrunch",
+      "region": "mundo",
+      "category": "Produtos",
+      "published_at": "2026-12-18T22:19:44+00:00"
+    },
+    {
+      "id": "fe4cbae8cf994029",
+      "title": "Mom sues Google, says Gemini urged teen daughter to run away",
+      "summary": "Lawsuit: Chatbot called parents “emotional vampires,” told girl to “secure your freedom.”",
+      "link": "https://arstechnica.com/tech-policy/2026/12/mom-sues-google-says-gemini-urged-teen-daughter-to-run-away/",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2200734588-500x500.jpg",
+      "source": "Ars Technica",
+      "region": "mundo",
+      "category": "Mundo",
+      "published_at": "2026-12-18T21:59:31+00:00"
+    },
+    {
+      "id": "ae46ac6888afc96f",
+      "title": "EUA: bancos temem ataques de IA e suspeitam de operação ligada à China",
+      "summary": "Executivos de grandes instituições financeiras avaliam que governos estrangeiros podem estar por trás de parte das invasões; IA aumenta a velocidade e a sofisticação das ameaças O…",
+      "link": "https://olhardigital.com.br/2026/12/18/seguranca/eua-bancos-temem-ataques-de-ia-e-suspeitam-de-operacao-ligada-a-china/",
+      "image": "https://olhardigital.com.br/wp-content/uploads/2026/12/ataque-hacker-1-1024x576.jpg",
+      "source": "Olhar Digital",
+      "region": "brasil",
+      "category": "Brasil",
+      "published_at": "2026-12-18T21:34:31+00:00"
+    },
+    {
+      "id": "3a8ecab667006a6f",
+      "title": "A culpa é da IA? Por que consoles e PCs gamers podem ficar mais caros em 2027",
+      "summary": "A expansão da inteligência artificial (IA) pode ter consequências para o mercado de videogames. A crescente demanda por componentes utilizados em data centers pressiona a produção…",
+      "link": "https://olhardigital.com.br/2026/12/18/games-e-consoles/inteligencia-artificial-precos-consoles-pc-gamer-2027/",
+      "image": "https://img.odcdn.com.br/wp-content/uploads/2026/12/playstation-5-playstation-1-1024x538.webp",
+      "source": "Olhar Digital",
+      "region": "brasil",
+      "category": "Brasil",
+      "published_at": "2026-12-18T21:00:00+00:00"
+    },
     {
       "id": "f7a0e2eee2b39cf8",
       "title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
@@ -48,8 +180,8 @@
     },
     {
       "id": "c8f05e70e8add655",
-      "title": "Brasileiros querem tirar o Muse do WhatsApp, mas a Meta não deixa",
-      "summary": "Ícone do agente de IA aparece até para quem nunca ativou o recurso. Busca pelo assunto disparou mais de 5.000%. Brasileiros querem tirar o Muse do WhatsApp, mas a Meta não deixa",
+      "title": "Brasileiros querem muito tirar este bonequinho do WhatsApp, mas a Meta não deixa",
+      "summary": "Ícone do agente de IA Muse aparece até para quem nunca ativou o recurso. Busca pelo assunto disparou mais de 5.000%. Brasileiros querem muito tirar este bonequinho do WhatsApp…",
       "link": "https://tecnoblog.net/noticias/brasileiros-querem-tirar-o-muse-do-whatsapp-mas-a-meta-nao-deixa/",
       "image": "https://files.tecnoblog.net/wp-content/uploads/2026/12/capa-muse-no-whatsapp-v2-1060x596.jpg",
       "source": "Tecnoblog",
@@ -69,6 +201,17 @@
       "published_at": "2026-12-18T19:17:54+00:00"
     },
     {
+      "id": "d814e9cde1e29b11",
+      "title": "Microsoft moves up its quantum-safe encryption deadline to the end of 2027, citing AI risks",
+      "summary": "Microsoft has moved up its deadline for switching critical products and services to quantum-safe encryption from 2029 to the end of 2027, citing recent findings that AI can find…",
+      "link": "https://the-decoder.com/microsoft-moves-up-its-quantum-safe-encryption-deadline-to-the-end-of-2027-citing-ai-risks/",
+      "image": "https://the-decoder.com/wp-content/uploads/2026/12/ai_crypto_hacking.png",
+      "source": "The Decoder",
+      "region": "mundo",
+      "category": "Mundo",
+      "published_at": "2026-12-18T19:14:55+00:00"
+    },
+    {
       "id": "afe78322cf53e12b",
       "title": "Gemini Helium: Google troca modelo de IA padrão após apenas cinco semanas",
       "summary": "Sucessor do Hydrogen consome menos tokens, com avanços em programação, raciocínio e execução de tarefas por agentes. Gemini Helium: Google troca modelo de IA padrão após apenas…",
@@ -78,6 +221,17 @@
       "region": "brasil",
       "category": "Brasil",
       "published_at": "2026-12-18T18:59:33+00:00"
+    },
+    {
+      "id": "ea4bfb686bc865c0",
+      "title": "Google launches Gemini Helium, a fast new AI model for everyday work and AI agents",
+      "summary": "Google has launched Gemini Helium, a faster, cheaper AI model for coding, routine workflows, and AI agents that work in parallel. At its highest reasoning setting, Helium matches…",
+      "link": "https://the-decoder.com/google-launches-gemini-helium-a-fast-new-ai-model-for-everyday-work-and-ai-agents/",
+      "image": "https://the-decoder.com/wp-content/uploads/2026/12/google_gemini_helium.png",
+      "source": "The Decoder",
+      "region": "mundo",
+      "category": "Mundo",
+      "published_at": "2026-12-18T18:34:29+00:00"
     },
     {
       "id": "b588b93c4f0fe205",
@@ -122,6 +276,17 @@
       "region": "mundo",
       "category": "Mundo",
       "published_at": "2026-12-18T17:59:32+00:00"
+    },
+    {
+      "id": "103a584614cd367e",
+      "title": "GPT-Live-1.2 lets ChatGPT see, hear, and speak at the same time",
+      "summary": "OpenAI has replaced its Advanced Voice Mode with GPT-Live-1.2, a voice model that natively processes live video. ChatGPT can now respond to what it sees on camera or on a shared…",
+      "link": "https://the-decoder.com/gpt-live-1-2-lets-chatgpt-see-hear-and-speak-at-the-same-time/",
+      "image": "https://the-decoder.com/wp-content/uploads/2026/12/openai_voice_gpt_live_12.png",
+      "source": "The Decoder",
+      "region": "mundo",
+      "category": "Mundo",
+      "published_at": "2026-12-18T17:43:37+00:00"
     },
     {
       "id": "fac4abea06e12d06",
@@ -465,10 +630,43 @@
       "published_at": "2026-12-18T00:27:26+00:00"
     },
     {
+      "id": "5bd559d3620895a8",
+      "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
+      "summary": "Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become problems.",
+      "link": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
+      "image": null,
+      "source": "OpenAI",
+      "region": "mundo",
+      "category": "Modelos",
+      "published_at": "2026-12-18T00:00:00+00:00"
+    },
+    {
+      "id": "cafa28babd98a68f",
+      "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
+      "summary": "GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%.",
+      "link": "https://openai.com/business/customer-stories/qodo",
+      "image": null,
+      "source": "OpenAI",
+      "region": "mundo",
+      "category": "Modelos",
+      "published_at": "2026-12-18T00:00:00+00:00"
+    },
+    {
       "id": "d83a856607b58afd",
       "title": "Market beyond your means",
       "summary": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.",
       "link": "https://openai.com/index/market-beyond-your-means",
+      "image": null,
+      "source": "OpenAI",
+      "region": "mundo",
+      "category": "Modelos",
+      "published_at": "2026-12-18T00:00:00+00:00"
+    },
+    {
+      "id": "30bc467cf00aa228",
+      "title": "From better models to faster inference with Etched",
+      "summary": "OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.",
+      "link": "https://openai.com/index/faster-inference-with-etched",
       "image": null,
       "source": "OpenAI",
       "region": "mundo",
@@ -793,204 +991,6 @@
       "region": "brasil",
       "category": "Brasil",
       "published_at": "2026-12-17T17:00:55+00:00"
-    },
-    {
-      "id": "61dfc5adcd2de856",
-      "title": "Google Finance lands on iPhone with AI answers about your portfolio",
-      "summary": "iPhone users can now track the markets and their own portfolios in a dedicated Google Finance app. The article Google Finance lands on iPhone with AI answers about your portfolio…",
-      "link": "https://the-decoder.com/google-finance-lands-on-iphone-with-ai-answers-about-your-portfolio/",
-      "image": "https://the-decoder.com/wp-content/uploads/2026/06/google_logo_wall-2.png",
-      "source": "The Decoder",
-      "region": "mundo",
-      "category": "Mundo",
-      "published_at": "2026-12-17T17:00:48+00:00"
-    },
-    {
-      "id": "87588e29dd0215bb",
-      "title": "Global post-election report",
-      "summary": "OpenAI reviews how ChatGPT helped voters find reliable information in 2026. The report covers efforts to curb AI misuse and protect election systems.",
-      "link": "https://openai.com/index/global-post-election-report",
-      "image": null,
-      "source": "OpenAI",
-      "region": "mundo",
-      "category": "Modelos",
-      "published_at": "2026-12-17T17:00:00+00:00"
-    },
-    {
-      "id": "c55ac896ce09b958",
-      "title": "Introducing EmbeddingGemma for Biomedicine",
-      "summary": "EmbeddingGemma for Biomedicine",
-      "link": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
-      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/FINAL__2_-__A__BLOG-IMG__Embedd.max-600x600.format-webp.webp",
-      "source": "Google AI Blog",
-      "region": "mundo",
-      "category": "Modelos",
-      "published_at": "2026-12-17T17:00:00+00:00"
-    },
-    {
-      "id": "e5453592470cc1df",
-      "title": "Try the new Google Finance app on iOS for real-time market data and instant insights.",
-      "summary": "The new Google Finance app is now on iOS. Track portfolios with real-time data and get instant AI insights. Download the app today.",
-      "link": "https://blog.google/products-and-platforms/products/search/google-finance-ios-app/",
-      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Finance_iOSApp_SocialShare_2784.max-600x600.format-webp_7tnTmM5.webp",
-      "source": "Google AI Blog",
-      "region": "mundo",
-      "category": "Modelos",
-      "published_at": "2026-12-17T17:00:00+00:00"
-    },
-    {
-      "id": "e501facf08d81011",
-      "title": "Readwise Books launches its all-in-one alternative to Kindle and Goodreads",
-      "summary": "The app lets book lovers track their reading across e-books, audiobooks, and physical books, while offering detailed reading stats and AI tools.",
-      "link": "https://techcrunch.com/2026/12/17/readwise-books-launches-its-all-in-one-alternative-to-kindle-and-goodreads/",
-      "image": null,
-      "source": "TechCrunch",
-      "region": "mundo",
-      "category": "Produtos",
-      "published_at": "2026-12-17T16:57:03+00:00"
-    },
-    {
-      "id": "502c6d2469fc1b49",
-      "title": "OpenAI's donut-shaped AI speaker reportedly slips to March or April amid supply chain issues",
-      "summary": "OpenAI's donut-shaped AI speaker won't launch until March at the earliest, possibly April, according to The Information. One source blames supply chain issues. The device…",
-      "link": "https://the-decoder.com/openais-donut-shaped-ai-speaker-reportedly-slips-to-march-or-april-amid-supply-chain-issues/",
-      "image": "https://the-decoder.com/wp-content/uploads/2026/12/openai_hardware.png",
-      "source": "The Decoder",
-      "region": "mundo",
-      "category": "Mundo",
-      "published_at": "2026-12-17T16:53:32+00:00"
-    },
-    {
-      "id": "67435b164dc7644a",
-      "title": "Chega de IA? Photoshop ganha botão que desliga geração de imagens",
-      "summary": "Configuração também chega às versões para computador e navegador do Lightroom. Illustrator e InDesign devem receber opção em janeiro de 2027. Chega de IA? Photoshop ganha botão…",
-      "link": "https://tecnoblog.net/noticias/adobe-cria-botao-para-desligar-toda-a-ia-generativa-do-photoshop/",
-      "image": "https://files.tecnoblog.net/wp-content/uploads/2026/12/adobe-gen-ai-preference-12-16-edited-1.webp",
-      "source": "Tecnoblog",
-      "region": "brasil",
-      "category": "Brasil",
-      "published_at": "2026-12-17T16:18:32+00:00"
-    },
-    {
-      "id": "6d0e94e1a743c247",
-      "title": "Google paga valor bilionário e terá de oferecer busca sem IA a estudantes",
-      "summary": "Empresa permitirá que escolas desativem o Modo IA e as Visões Gerais Criadas por IA. Google paga valor bilionário e terá de oferecer busca sem IA a estudantes",
-      "link": "https://tecnoblog.net/noticias/google-paga-valor-bilionario-e-tera-de-oferecer-busca-sem-ia-a-estudantes/",
-      "image": "https://files.tecnoblog.net/wp-content/uploads/2024/08/google-ia-capa-1-edited-2.jpg",
-      "source": "Tecnoblog",
-      "region": "brasil",
-      "category": "Brasil",
-      "published_at": "2026-12-17T16:07:13+00:00"
-    },
-    {
-      "id": "a12bc9dd0fdde736",
-      "title": "Frontier labs aren’t opening up AI chatbots for user safety testing",
-      "summary": "AI safety researchers say they can't determine if chatbots are safe for users' mental health without more access from frontier labs.",
-      "link": "https://techcrunch.com/2026/12/17/frontier-labs-arent-opening-up-ai-chatbots-for-user-safety-testing/",
-      "image": null,
-      "source": "TechCrunch",
-      "region": "mundo",
-      "category": "Produtos",
-      "published_at": "2026-12-17T15:21:16+00:00"
-    },
-    {
-      "id": "eb49e3c157e63e0c",
-      "title": "AI models uncover earliest known Shakespeare court document from 1593 in digitized legal records",
-      "summary": "Using Claude and GPT, a researcher discovered a previously unknown 1593 court document about William Shakespeare in the AI database Glyph Machina. The find pushes back the…",
-      "link": "https://the-decoder.com/ai-models-uncover-earliest-known-shakespeare-court-document-from-1593-in-digitized-legal-records/",
-      "image": "https://the-decoder.com/wp-content/uploads/2026/12/ai_shakespeare.jpg",
-      "source": "The Decoder",
-      "region": "mundo",
-      "category": "Mundo",
-      "published_at": "2026-12-17T15:19:58+00:00"
-    },
-    {
-      "id": "4884cfe984011dcd",
-      "title": "ChatGPT causa revolta entre usuários após mudança",
-      "summary": "Chats mais avançados passam a dividir cota com o Codex, ferramenta de programação da empresa. Em novembro, a OpenAI já previa que assinantes mais intensivos seriam impactados…",
-      "link": "https://tecnoblog.net/noticias/pto-com-a-openai-assinantes-se-revoltam-com-chatgpt-apos-mudanca/",
-      "image": "https://files.tecnoblog.net/wp-content/uploads/2026/12/capa-chatgpt-revolta-1060x596.jpg",
-      "source": "Tecnoblog",
-      "region": "brasil",
-      "category": "Brasil",
-      "published_at": "2026-12-17T15:14:56+00:00"
-    },
-    {
-      "id": "afb0093ec8862122",
-      "title": "Physical Intelligence reveals new robotic model π1, hitting a nearly seven-minute task horizon",
-      "summary": "For the first time, Physical Intelligence has trained a robotics model, π1, on movement alongside language, images, and video. In internal tests, π1 handled tasks lasting nearly…",
-      "link": "https://the-decoder.com/physical-intelligence-reveals-new-robotic-model-%cf%801-hitting-a-nearly-seven-minute-task-horizon/",
-      "image": "https://the-decoder.com/wp-content/uploads/2026/12/Pi-1-Robot-Cutting.png",
-      "source": "The Decoder",
-      "region": "mundo",
-      "category": "Mundo",
-      "published_at": "2026-12-17T15:06:45+00:00"
-    },
-    {
-      "id": "5fecc9d7a6dd8665",
-      "title": "Signal’s Meredith Whittaker warns AI could end private messaging within two years",
-      "summary": "Today, I’m talking with Meredith Whittaker, president of the Signal Foundation, the nonprofit that oversees the encrypted messaging app Signal. Meredith is also the cofounder and…",
-      "link": "https://www.theverge.com/podcast/1057751/signal-meredith-whittaker-privacy-ai-cybersecurity-post-quantum-encryption",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/DCD-Meredith-Whittaker.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "source": "The Verge",
-      "region": "mundo",
-      "category": "Mundo",
-      "published_at": "2026-12-17T15:00:00+00:00"
-    },
-    {
-      "id": "ef28f2aca8f711e4",
-      "title": "Perplexity Releases Hydra 1 Flash, a 321B Open-Weight Research Model",
-      "summary": "Perplexity has released Perplexity Hydra 1 Flash, an open-weight model for web research. It can work alone or as a team of agents sharing the same weights. For developers, the…",
-      "link": "https://www.marktechpost.com/2026/12/17/perplexity-releases-hydra-1-flash-a-321b-open-weight-research-model/",
-      "image": null,
-      "source": "MarkTechPost",
-      "region": "mundo",
-      "category": "Pesquisa",
-      "published_at": "2026-12-17T14:14:33+00:00"
-    },
-    {
-      "id": "baa5e5182193b637",
-      "title": "Adobe agora permite desativar a IA generativa do Photoshop e do Lightroom",
-      "summary": "Adobe agora permite desativar a IA generativa do Photoshop e do Lightroom A Adobe lançou nesta quarta-feira (16) uma configuração que permite aos usuários do Photoshop e do…",
-      "link": "https://canaltech.com.br/software/adobe-agora-permite-desativar-a-ia-generativa-do-photoshop-e-do-lightroom/",
-      "image": "https://tl.ctcdn.com.br/cOL7bm7Y35ubaFVLcyQqFKRWNhU=/400x225/smart/filters:format(webp):quality(85)/6acf49e8-41e8-460b-9ab5-abc0a98bbb20.jpg",
-      "source": "Canaltech",
-      "region": "brasil",
-      "category": "Brasil",
-      "published_at": "2026-12-17T14:01:00+00:00"
-    },
-    {
-      "id": "5780ebee5f59eacf",
-      "title": "What artists taught us about creative tools in 2026",
-      "summary": "Scrolling collage of various artistic works",
-      "link": "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/",
-      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Blog_thumbnail.max-600x600.format-webp.webp",
-      "source": "Google AI Blog",
-      "region": "mundo",
-      "category": "Modelos",
-      "published_at": "2026-12-17T14:00:00+00:00"
-    },
-    {
-      "id": "40dbfac25aab41f7",
-      "title": "Who’s responsible for what an AI agent does with your money? No one’s sure",
-      "summary": "Over the past few months, financial institutions including Citibank, Bank of America, and JPMorgan Chase have all warned their customers: If you give an AI agent access to your…",
-      "link": "https://www.theverge.com/report/1057810/ai-agents-liability-banking-shopping-law",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/10/STKS539_AI_AGENTS_SHOPPING_B.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "source": "The Verge",
-      "region": "mundo",
-      "category": "Mundo",
-      "published_at": "2026-12-17T13:30:00+00:00"
-    },
-    {
-      "id": "a2797aff435874de",
-      "title": "OpenAI's \"Dynamic Weird Machine Programming\" lets AI adapt cyberattacks in real time",
-      "summary": "OpenAI described a technique called \"Dynamic Weird Machine Programming\" that lets GPT-6 Cyber adapt exploit code in real time to a target system's memory state during an active…",
-      "link": "https://the-decoder.com/openais-dynamic-weird-machine-programming-lets-ai-adapt-cyberattacks-in-real-time/",
-      "image": "https://the-decoder.com/wp-content/uploads/2026/12/openai_altman.png",
-      "source": "The Decoder",
-      "region": "mundo",
-      "category": "Mundo",
-      "published_at": "2026-12-17T12:03:01+00:00"
     }
   ]
 }
