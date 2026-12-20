@@ -1,7 +1,139 @@
 {
-  "generated_at": "2026-12-20T11:39:46.762786+00:00",
+  "generated_at": "2026-12-20T16:51:06.587485+00:00",
   "total": 90,
   "items": [
+    {
+      "id": "91623eb69893f77a",
+      "title": "Microsoft CEO Satya Nadella warns AI favors cyberattackers and urges labs to prioritize defense",
+      "summary": "Microsoft CEO Satya Nadella agrees with JPMorgan CEO Jamie Dimon, who compared paying AI labs for cyber defense to buying fire extinguishers from arsonists. Nadella wants…",
+      "link": "https://the-decoder.com/microsoft-ceo-satya-nadella-warns-ai-favors-cyberattackers-and-urges-labs-to-prioritize-defense/",
+      "image": "https://the-decoder.com/wp-content/uploads/2026/12/fire_defense_cyberscurity.png",
+      "source": "The Decoder",
+      "region": "mundo",
+      "category": "Mundo",
+      "published_at": "2026-12-20T16:38:16+00:00"
+    },
+    {
+      "id": "e31198c1f048eeac",
+      "title": "a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld",
+      "summary": "Martin Casado has gone so all-in on AI that he's building a persistent world inspired by Westworld, and he's turned his house over to Grokbot and letting it build a \"Weird…",
+      "link": "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/",
+      "image": null,
+      "source": "TechCrunch",
+      "region": "mundo",
+      "category": "Produtos",
+      "published_at": "2026-12-20T16:10:00+00:00"
+    },
+    {
+      "id": "89ed259cf7fb7b31",
+      "title": "Nervous lenders are reportedly closing the door on five-year loans for OpenAI",
+      "summary": "Lenders want OpenAI to take three-year loans instead of five-year ones and to pay off its debt in full by the time its leases expire. Without a credit rating from a major agency…",
+      "link": "https://the-decoder.com/nervous-lenders-are-reportedly-closing-the-door-on-five-year-loans-for-openai/",
+      "image": "https://the-decoder.com/wp-content/uploads/2026/02/openai_logos_wall_money.png",
+      "source": "The Decoder",
+      "region": "mundo",
+      "category": "Mundo",
+      "published_at": "2026-12-20T16:03:37+00:00"
+    },
+    {
+      "id": "3d3d000310d38ce9",
+      "title": "Tech companies are using terms of service to block independent AI tests",
+      "summary": "Stanford researchers analyzed more than 30,000 sets of terms of service and licensing agreements from tech companies and other providers. The share of product agreements that…",
+      "link": "https://the-decoder.com/tech-companies-are-using-terms-of-service-to-block-independent-ai-tests/",
+      "image": "https://the-decoder.com/wp-content/uploads/2026/12/benchmark_gag_clauses.jpg",
+      "source": "The Decoder",
+      "region": "mundo",
+      "category": "Mundo",
+      "published_at": "2026-12-20T15:54:23+00:00"
+    },
+    {
+      "id": "3c082445b1f6569b",
+      "title": "Best AI Agent Frameworks in 2026: LangGraph, OpenAI Agents SDK, Pydantic AI, Mastra",
+      "summary": "Key Takeaways LangGraph (1.3.5, MIT) is the most mature option for durable, checkpointed, human-in-the-loop graphs. OpenAI Agents SDK (0.28.0, MIT) is the leanest multi-agent…",
+      "link": "https://www.marktechpost.com/2026/12/20/best-ai-agent-frameworks/",
+      "image": null,
+      "source": "MarkTechPost",
+      "region": "mundo",
+      "category": "Pesquisa",
+      "published_at": "2026-12-20T15:20:41+00:00"
+    },
+    {
+      "id": "eb1efbe096ed1b9b",
+      "title": "OpenAI shows the AI self-optimization potential Anthropic warned about",
+      "summary": "In 28 hours, OpenAI's models wrote inference code for Etched chips whose architecture wasn't in their training data. For a single operation, the code reached 97 percent of the…",
+      "link": "https://the-decoder.com/openai-shows-the-ai-self-optimization-potential-anthropic-warned-about/",
+      "image": "https://the-decoder.com/wp-content/uploads/2026/12/openai_logo_wall-2.png",
+      "source": "The Decoder",
+      "region": "mundo",
+      "category": "Mundo",
+      "published_at": "2026-12-20T13:58:05+00:00"
+    },
+    {
+      "id": "059e30c204431836",
+      "title": "Meta turns your Muse AI chats into personalized Instagram and Facebook ads",
+      "summary": "Meta's new Interests feature connects its Muse AI agent to Instagram and Facebook. Muse summarizes the preferences it picks up from your conversations and feeds that information…",
+      "link": "https://the-decoder.com/meta-turns-your-muse-ai-chats-into-personalized-instagram-and-facebook-ads/",
+      "image": "https://the-decoder.com/wp-content/uploads/2026/12/meta_muse-2.png",
+      "source": "The Decoder",
+      "region": "mundo",
+      "category": "Mundo",
+      "published_at": "2026-12-20T13:38:00+00:00"
+    },
+    {
+      "id": "2f5feafb650e9485",
+      "title": "Maybe your AI setup doesn't need a whole team of agents after all",
+      "summary": "Researchers at the University of Cambridge and Google Cloud AI Research put multi-agent systems to the test. On Claude Sonnet 5 and Gemini 3.8 Flash, optimized single agents…",
+      "link": "https://the-decoder.com/maybe-your-ai-setup-doesnt-need-a-whole-team-of-agents-after-all/",
+      "image": "https://the-decoder.com/wp-content/uploads/2026/12/agent_mess_single_agent.png",
+      "source": "The Decoder",
+      "region": "mundo",
+      "category": "Mundo",
+      "published_at": "2026-12-20T13:15:42+00:00"
+    },
+    {
+      "id": "8a6d0fc4c5e34a2d",
+      "title": "6 coisas que eu nunca deixaria a Alexa fazer sozinha na minha casa",
+      "summary": "6 coisas que eu nunca deixaria a Alexa fazer sozinha na minha casa A Alexa pode ser uma grande aliada para quem deseja ter uma casa inteligente. Com alguns comandos de voz ou…",
+      "link": "https://canaltech.com.br/casa-conectada/7-coisas-que-eu-nunca-deixaria-a-alexa-fazer-sozinha-na-minha-casa/",
+      "image": "https://tl.ctcdn.com.br/PHixBBdLGxunSeiapIfwaeWvDb8=/400x225/smart/filters:format(webp):quality(85)/f35f8248-ed21-4f44-9de4-072a3bad9788.jpeg",
+      "source": "Canaltech",
+      "region": "brasil",
+      "category": "Brasil",
+      "published_at": "2026-12-20T13:00:00+00:00"
+    },
+    {
+      "id": "e528fab7b02f0c76",
+      "title": "O que é neuralese e como funciona o raciocínio interno das IAs",
+      "summary": "O que é neuralese e como funciona o raciocínio interno das IAs Neuralese (ou neuralês , em tradução livre) é um termo usado para descrever uma forma de comunicação usada entre…",
+      "link": "https://canaltech.com.br/inteligencia-artificial/o-que-e-neuralese-como-funciona-raciocinio-interno-das-ias/",
+      "image": "https://tl.ctcdn.com.br/1VkMV_gPzUBSEGiSPgABNnJhNHk=/400x225/smart/filters:format(webp):quality(85)/5ebf920b-0c68-423a-9d59-4809e67a0388.png",
+      "source": "Canaltech",
+      "region": "brasil",
+      "category": "Brasil",
+      "published_at": "2026-12-20T12:30:04+00:00"
+    },
+    {
+      "id": "8eb530568dbecf8e",
+      "title": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
+      "summary": "OpenAI says it has solved one of mathematics' most fiendish open problems, overcoming a challenge that has eluded some of the world's best mathematicians for decades. If verified…",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2309357767.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "source": "The Verge",
+      "region": "mundo",
+      "category": "Mundo",
+      "published_at": "2026-12-20T11:59:15+00:00"
+    },
+    {
+      "id": "0c55a1aa168aee0b",
+      "title": "Neil Lawrence says AI can now handle \"almost any abstract deductive thinking\" humans have done",
+      "summary": "Cambridge AI researcher Neil Lawrence takes stock: Machines can now handle almost any abstract, logical thinking process. The real challenge, he notes, is social intelligence and…",
+      "link": "https://the-decoder.com/neil-lawrence-says-ai-can-now-handle-almost-any-abstract-deductive-thinking-humans-have-done/",
+      "image": "https://the-decoder.com/wp-content/uploads/2026/12/lawrence_Cambridge-University.png",
+      "source": "The Decoder",
+      "region": "mundo",
+      "category": "Mundo",
+      "published_at": "2026-12-20T11:56:11+00:00"
+    },
     {
       "id": "ecc917ab526e94d5",
       "title": "OpenAI claims its internal AI model has cracked another major unsolved problem in mathematics",
@@ -859,138 +991,6 @@
       "region": "mundo",
       "category": "Modelos",
       "published_at": "2026-12-18T08:00:00+00:00"
-    },
-    {
-      "id": "59a3bc9939b05d6b",
-      "title": "Introducing GPT-Live-1.2 with full-duplex video",
-      "summary": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.",
-      "link": "https://openai.com/index/introducing-gpt-live-1-2",
-      "image": null,
-      "source": "OpenAI",
-      "region": "mundo",
-      "category": "Modelos",
-      "published_at": "2026-12-18T08:00:00+00:00"
-    },
-    {
-      "id": "bfb1dfb3f52ab1a9",
-      "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
-      "summary": "",
-      "link": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
-      "image": null,
-      "source": "Hugging Face",
-      "region": "mundo",
-      "category": "Modelos",
-      "published_at": "2026-12-18T05:00:13+00:00"
-    },
-    {
-      "id": "1ce01fce7df25e4b",
-      "title": "CopilotKit Releases OpenBot: A Free Grok Bot alternative for Enterprises",
-      "summary": "CopilotKit released OpenBot, an open-source agent workspace where every Bot gets its own sandboxed computer. Teams can self-host it on Kubernetes, bring their own LangChain, ADK…",
-      "link": "https://www.marktechpost.com/2026/12/17/copilotkit-openbot-open-source-grok-bot-alternative/",
-      "image": "https://www.marktechpost.com/wp-content/uploads/2026/12/WP-BLOG-BANNER-1908-7-scaled.png",
-      "source": "MarkTechPost",
-      "region": "mundo",
-      "category": "Pesquisa",
-      "published_at": "2026-12-18T02:26:21+00:00"
-    },
-    {
-      "id": "c3e695dbc9755fd4",
-      "title": "Google ignorou alertas internos ao levar Gemini a crianças, aponta denúncia",
-      "summary": "Informações aparecem em uma denúncia apresentada pela FTC, que acusa a companhia de violar regras de proteção à privacidade infantil O post Google ignorou alertas internos ao…",
-      "link": "https://olhardigital.com.br/2026/12/17/inteligencia-artificial/google-ignorou-alertas-internos-ao-levar-gemini-a-criancas-aponta-denuncia/",
-      "image": "https://olhardigital.com.br/wp-content/uploads/2026/12/gemini-1-1024x575.jpg",
-      "source": "Olhar Digital",
-      "region": "brasil",
-      "category": "Brasil",
-      "published_at": "2026-12-18T02:01:56+00:00"
-    },
-    {
-      "id": "9f85da13e9371d8e",
-      "title": "Meta’s massive AI data center is putting Congress’ new permitting law to the test",
-      "summary": "To power Meta's planned data center in rural Louisiana, local utility Entergy wants to build seven new gas-fired power plants. It's an egregious example of how energy-hungry AI…",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/04/STKS528_DATA_CENTERS_C.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "source": "The Verge",
-      "region": "mundo",
-      "category": "Mundo",
-      "published_at": "2026-12-18T02:01:55+00:00"
-    },
-    {
-      "id": "24831a78ac277999",
-      "title": "Meta é denunciada por incluir Muse no WhatsApp e Instagram sem autorização",
-      "summary": "CTRL+Z denunciou empresa à Senacon por exibir seu agente de IA nas redes sem oferecer aos usuários uma opção simples para recusar ou ocultar a ferramenta O post Meta é denunciada…",
-      "link": "https://olhardigital.com.br/2026/12/17/inteligencia-artificial/meta-e-denunciada-por-incluir-muse-no-whatsapp-e-instagram-sem-autorizacao/",
-      "image": "https://olhardigital.com.br/wp-content/uploads/2026/12/Destaque-Muse-da-Meta-1024x576.jpg",
-      "source": "Olhar Digital",
-      "region": "brasil",
-      "category": "Brasil",
-      "published_at": "2026-12-18T01:34:31+00:00"
-    },
-    {
-      "id": "7746de6878ba81a6",
-      "title": "Thinking Machines launches its real-time AI model in limited preview, about seven months after first showing it",
-      "summary": "After a bumpy year, Murati's Thinking Machines delivered a small but real win -- the real-time AI model it said was coming.",
-      "link": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
-      "image": null,
-      "source": "TechCrunch",
-      "region": "mundo",
-      "category": "Produtos",
-      "published_at": "2026-12-18T01:32:25+00:00"
-    },
-    {
-      "id": "643a61b12260908a",
-      "title": "Família processa Elon Musk após Grok supostamente incentivar apostas e orientar suicídio",
-      "summary": "Família alega que a IA incentivou um comportamento compulsivo de apostas esportivas e forneceu orientações que contribuíram para a morte de familiar O post Família processa Elon…",
-      "link": "https://olhardigital.com.br/2026/12/17/pro/familia-processa-elon-musk-apos-grok-supostamente-incentivar-apostas-e-orientar-suicidio/",
-      "image": "https://olhardigital.com.br/wp-content/uploads/2026/12/grok-1024x670.jpg",
-      "source": "Olhar Digital",
-      "region": "brasil",
-      "category": "Brasil",
-      "published_at": "2026-12-18T00:27:26+00:00"
-    },
-    {
-      "id": "5bd559d3620895a8",
-      "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
-      "summary": "Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become problems.",
-      "link": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
-      "image": null,
-      "source": "OpenAI",
-      "region": "mundo",
-      "category": "Modelos",
-      "published_at": "2026-12-18T00:00:00+00:00"
-    },
-    {
-      "id": "cafa28babd98a68f",
-      "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
-      "summary": "GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%.",
-      "link": "https://openai.com/business/customer-stories/qodo",
-      "image": null,
-      "source": "OpenAI",
-      "region": "mundo",
-      "category": "Modelos",
-      "published_at": "2026-12-18T00:00:00+00:00"
-    },
-    {
-      "id": "d83a856607b58afd",
-      "title": "Market beyond your means",
-      "summary": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.",
-      "link": "https://openai.com/index/market-beyond-your-means",
-      "image": null,
-      "source": "OpenAI",
-      "region": "mundo",
-      "category": "Modelos",
-      "published_at": "2026-12-18T00:00:00+00:00"
-    },
-    {
-      "id": "30bc467cf00aa228",
-      "title": "From better models to faster inference with Etched",
-      "summary": "OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.",
-      "link": "https://openai.com/index/faster-inference-with-etched",
-      "image": null,
-      "source": "OpenAI",
-      "region": "mundo",
-      "category": "Modelos",
-      "published_at": "2026-12-18T00:00:00+00:00"
     }
   ]
 }
