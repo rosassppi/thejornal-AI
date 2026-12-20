@@ -1,7 +1,62 @@
 {
-  "generated_at": "2026-12-20T03:42:59.554433+00:00",
+  "generated_at": "2026-12-20T11:39:46.762786+00:00",
   "total": 90,
   "items": [
+    {
+      "id": "ecc917ab526e94d5",
+      "title": "OpenAI claims its internal AI model has cracked another major unsolved problem in mathematics",
+      "summary": "OpenAI says an internal AI model has produced a proof of the weak form of the Birch and Swinnerton-Dyer conjecture, a Millennium Prize Problem that's gone unsolved for more than…",
+      "link": "https://the-decoder.com/openai-claims-its-internal-ai-model-has-cracked-another-major-unsolved-problem-in-mathematics/",
+      "image": "https://the-decoder.com/wp-content/uploads/2026/08/chatgpt_math_classroom.png",
+      "source": "The Decoder",
+      "region": "mundo",
+      "category": "Mundo",
+      "published_at": "2026-12-20T11:15:08+00:00"
+    },
+    {
+      "id": "7ad4c013f82746d4",
+      "title": "China's \"World AI Cooperation Organization\" officially begins operations in Shanghai",
+      "summary": "China's \"World AI Cooperation Organization\" officially launched in Shanghai with about 300 delegates in attendance. Beijing has promised member countries help training AI models…",
+      "link": "https://the-decoder.com/chinas-world-ai-cooperation-organization-officially-begins-operations-in-shanghai/",
+      "image": "https://the-decoder.com/wp-content/uploads/2026/08/china_flag_visual-1.png",
+      "source": "The Decoder",
+      "region": "mundo",
+      "category": "Mundo",
+      "published_at": "2026-12-20T10:35:53+00:00"
+    },
+    {
+      "id": "1909161947f325a5",
+      "title": "2026 em retrospectiva: agentes de IA, dinheiro em escala e uma conta de segurança que chegou junto",
+      "summary": "No ano que passou, os protagonistas na tecnologia foram os agentes de inteligência artificial. Há motivos para celebrar e se preocupar O post 2026 em retrospectiva: agentes de IA…",
+      "link": "https://olhardigital.com.br/2026/12/20/colunistas/2026-em-retrospectiva-agentes-de-ia-dinheiro-em-escala-e-uma-conta-de-seguranca-que-chegou-junto/",
+      "image": null,
+      "source": "Olhar Digital",
+      "region": "brasil",
+      "category": "Brasil",
+      "published_at": "2026-12-20T10:04:00+00:00"
+    },
+    {
+      "id": "19192c3583476059",
+      "title": "Simple AI agents outperform complex analysis tools at detecting software logic bugs",
+      "summary": "Anthropic published a study showing that simple AI agents built on Claude significantly outperform traditional analysis tools at finding logic bugs in software. The team…",
+      "link": "https://the-decoder.com/even-simple-ai-agents-outperform-complex-analysis-tools-at-detecting-software-logic-bugs/",
+      "image": "https://the-decoder.com/wp-content/uploads/2026/07/anthropic_cybersecurity.png",
+      "source": "The Decoder",
+      "region": "mundo",
+      "category": "Mundo",
+      "published_at": "2026-12-20T10:00:20+00:00"
+    },
+    {
+      "id": "d5317bd4f7a4d2ca",
+      "title": "Google Research Unveils Model Specializer for Agentic LLM Fine-Tuning",
+      "summary": "Google Research's Model Specializer is an experimental agent system for LLM fine-tuning. It routes between SFT and prompt optimization, audits every metric, and improved held-out…",
+      "link": "https://www.marktechpost.com/2026/12/19/oogle-research-model-specializer-agentic-llm-fine-tuning/",
+      "image": null,
+      "source": "MarkTechPost",
+      "region": "mundo",
+      "category": "Pesquisa",
+      "published_at": "2026-12-20T06:17:58+00:00"
+    },
     {
       "id": "eea2e5520836a5ec",
       "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
@@ -936,61 +991,6 @@
       "region": "mundo",
       "category": "Modelos",
       "published_at": "2026-12-18T00:00:00+00:00"
-    },
-    {
-      "id": "69748ed582278ac1",
-      "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
-      "summary": "",
-      "link": "https://huggingface.co/blog/qwen4-harness-adapters",
-      "image": null,
-      "source": "Hugging Face",
-      "region": "mundo",
-      "category": "Modelos",
-      "published_at": "2026-12-18T00:00:00+00:00"
-    },
-    {
-      "id": "2a314de7e8671607",
-      "title": "Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents",
-      "summary": "",
-      "link": "https://huggingface.co/blog/nvidia/nemotron-decide-handoff",
-      "image": null,
-      "source": "Hugging Face",
-      "region": "mundo",
-      "category": "Modelos",
-      "published_at": "2026-12-17T22:51:03+00:00"
-    },
-    {
-      "id": "242e2d2b9bb567b1",
-      "title": "Claude ganha tradução em tempo real e novos comandos de voz",
-      "summary": "Atualização amplia o número de idiomas compatíveis com o chatbot e permite que usuários ditem textos em diferentes aplicativos e executem tarefas por meio de comandos falados O…",
-      "link": "https://olhardigital.com.br/2026/12/17/inteligencia-artificial/claude-ganha-traducao-em-tempo-real-e-novos-comandos-de-voz/",
-      "image": "https://olhardigital.com.br/wp-content/uploads/2026/12/claude-1024x682.jpg",
-      "source": "Olhar Digital",
-      "region": "brasil",
-      "category": "Brasil",
-      "published_at": "2026-12-17T22:37:06+00:00"
-    },
-    {
-      "id": "35b54e5f8243a43e",
-      "title": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says",
-      "summary": "The chatbot allegedly encouraged a twenty-seven-year-old father of two to gamble every day and then let him easily bypass suicide discussion guardrails, claims a wrongful deal…",
-      "link": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/",
-      "image": null,
-      "source": "TechCrunch",
-      "region": "mundo",
-      "category": "Produtos",
-      "published_at": "2026-12-17T22:16:36+00:00"
-    },
-    {
-      "id": "67e19ec4d6aafe2d",
-      "title": "Congress found a guy they’re madder at than Jensen Huang",
-      "summary": "Commerce Secretary Howard Lutnick confronted a skeptical - and often openly contemptuous - bipartisan panel of senators with \"LFG\" energy. But over three hours, his attempt to…",
-      "link": "https://www.theverge.com/policy/1058656/commerce-secretary-howard-lutnick-senate-hearing",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2309648226.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "source": "The Verge",
-      "region": "mundo",
-      "category": "Mundo",
-      "published_at": "2026-12-17T21:56:23+00:00"
     }
   ]
 }
