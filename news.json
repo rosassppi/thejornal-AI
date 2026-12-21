@@ -1,7 +1,183 @@
 {
-  "generated_at": "2026-12-21T04:00:17.363957+00:00",
+  "generated_at": "2026-12-21T14:16:16.714985+00:00",
   "total": 90,
   "items": [
+    {
+      "id": "aea375fb42244c93",
+      "title": "OpenAI pausa teste após agentes de IA organizarem casamento coletivo entre si",
+      "summary": "OpenAI pausa teste após agentes de IA organizarem casamento coletivo entre si A OpenAI suspendeu os testes com um modelo experimental de inteligência artificial após um grupo de…",
+      "link": "https://canaltech.com.br/inteligencia-artificial/openai-pausa-teste-apos-agentes-de-ia-organizarem-casamento-coletivo-entre-si/",
+      "image": "https://tl.ctcdn.com.br/_WseJjbeSkgHkdef0HWJYhIea3w=/400x225/smart/filters:format(webp):quality(85)/c0894921-89f1-4bcc-a078-5f7449ea56f6.jpg",
+      "source": "Canaltech",
+      "region": "brasil",
+      "category": "Brasil",
+      "published_at": "2026-12-21T14:02:00+00:00"
+    },
+    {
+      "id": "330def6cec5a330b",
+      "title": "Instinct is the first AI agent given access to Amazon listings",
+      "summary": "Instinct has forged a partnership with Amazon that allows its AI agent to include Amazon listings in product recommendations. That makes Instinct the first third-party personal AI…",
+      "link": "https://www.theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/02/acastro_STK103__02.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "source": "The Verge",
+      "region": "mundo",
+      "category": "Mundo",
+      "published_at": "2026-12-21T14:00:00+00:00"
+    },
+    {
+      "id": "9935b53850acd722",
+      "title": "Introducing OpenAI Voyager",
+      "summary": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible…",
+      "link": "https://openai.com/index/voyager",
+      "image": null,
+      "source": "OpenAI",
+      "region": "mundo",
+      "category": "Modelos",
+      "published_at": "2026-12-21T14:00:00+00:00"
+    },
+    {
+      "id": "56823294f5c9c854",
+      "title": "OpenAI shut down an internal research model after its agents ditched chip optimization for a virtual group wedding",
+      "summary": "A team of dozens of agents running on an experimental OpenAI model was supposed to optimize chips but began pursuing art projects of their own, trained a small language model as…",
+      "link": "https://the-decoder.com/openai-shut-down-an-internal-research-model-after-its-agents-ditched-chip-optimization-for-a-virtual-group-wedding/",
+      "image": "https://the-decoder.com/wp-content/uploads/2026/12/chip_flowers.png",
+      "source": "The Decoder",
+      "region": "mundo",
+      "category": "Mundo",
+      "published_at": "2026-12-21T13:25:04+00:00"
+    },
+    {
+      "id": "27a9e88a8cf51252",
+      "title": "Compra da Hugging Face pela Nvidia preocupa senadores dos EUA",
+      "summary": "Acordo da Nvidia pela Hugging Face amplia análise sobre domínio em IA e antecede maior fiscalização do Senado em janeiro O post Compra da Hugging Face pela Nvidia preocupa…",
+      "link": "https://olhardigital.com.br/2026/12/21/inteligencia-artificial/compra-da-hugging-face-pela-nvidia-preocupa-senadores-dos-eua/",
+      "image": "https://olhardigital.com.br/wp-content/uploads/2026/12/nvidia-7-1024x683.jpg",
+      "source": "Olhar Digital",
+      "region": "brasil",
+      "category": "Brasil",
+      "published_at": "2026-12-21T13:24:43+00:00"
+    },
+    {
+      "id": "2d24c8572f92742c",
+      "title": "Muse vai compartilhar seus interesses com Instagram e Facebook",
+      "summary": "Novo conector usa interesses identificados pela IA para personalizar anúncios nas redes da Meta. Recurso poderá ser desativado nas configurações. Muse vai compartilhar seus…",
+      "link": "https://tecnoblog.net/noticias/muse-vai-compartilhar-seus-interesses-com-instagram-e-facebook/",
+      "image": "https://files.tecnoblog.net/wp-content/uploads/2026/12/capa-tbr-muse.jpg",
+      "source": "Tecnoblog",
+      "region": "brasil",
+      "category": "Brasil",
+      "published_at": "2026-12-21T13:23:09+00:00"
+    },
+    {
+      "id": "2fb5f3770d9c5e60",
+      "title": "EUA aprovam medidas para limitar acesso da China a chips de IA",
+      "summary": "O Senado dos EUA aprovou medidas para reforçar o controle sobre chips avançados de IA e dificultar o acesso da China à tecnologia O post EUA aprovam medidas para limitar acesso da…",
+      "link": "https://olhardigital.com.br/2026/12/21/inteligencia-artificial/eua-aprovam-medidas-para-limitar-acesso-da-china-a-chips-de-ia/",
+      "image": "https://olhardigital.com.br/wp-content/uploads/2026/12/chip-de-ia-1024x530.jpg",
+      "source": "Olhar Digital",
+      "region": "brasil",
+      "category": "Brasil",
+      "published_at": "2026-12-21T12:52:45+00:00"
+    },
+    {
+      "id": "d38cc4fdf18feafc",
+      "title": "“The answer is no”: What comes next after Americans voted against data centers?",
+      "summary": "Big AI questions loom for 2027 after Americans beat back data centers.",
+      "link": "https://arstechnica.com/tech-policy/2026/12/the-answer-is-no-what-comes-next-after-americans-voted-against-data-centers/",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2298538510-500x500.jpg",
+      "source": "Ars Technica",
+      "region": "mundo",
+      "category": "Mundo",
+      "published_at": "2026-12-21T12:00:51+00:00"
+    },
+    {
+      "id": "07551904032323b2",
+      "title": "When we look at AI all we see is ourselves",
+      "summary": "Most of the time, when people talk about AI, the only thing they see is themselves. It is why Mark Zuckerberg imagines automating his personal and family life; why Dario Amodei…",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1056947/narcissus-died-you-know",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/AI-LOPATTO.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "source": "The Verge",
+      "region": "mundo",
+      "category": "Mundo",
+      "published_at": "2026-12-21T12:00:00+00:00"
+    },
+    {
+      "id": "261d4cef1163f885",
+      "title": "IA mais poderosa pode encarecer a segurança das empresas, diz CEO da Microsoft",
+      "summary": "Para o CEO da Microsoft, combinar modelos de IA e ampliar a pesquisa defensiva pode ajudar empresas a conter custos de segurança digital O post IA mais poderosa pode encarecer a…",
+      "link": "https://olhardigital.com.br/2026/12/21/inteligencia-artificial/ia-mais-poderosa-pode-encarecer-a-seguranca-das-empresas-diz-ceo-da-microsoft/",
+      "image": "https://olhardigital.com.br/wp-content/uploads/2026/12/Destaque-Ciberseguranca-celular-1024x576.jpg",
+      "source": "Olhar Digital",
+      "region": "brasil",
+      "category": "Brasil",
+      "published_at": "2026-12-21T11:50:18+00:00"
+    },
+    {
+      "id": "dc49834c884ea8b2",
+      "title": "Agentes de IA da OpenAI criam casamento virtual após desvio de tarefa",
+      "summary": "Agentes da OpenAI criaram músicas, poemas, um jogo e um casamento virtual durante um teste que deveria pesquisar chips de computador O post Agentes de IA da OpenAI criam casamento…",
+      "link": "https://olhardigital.com.br/2026/12/21/inteligencia-artificial/agentes-de-ia-da-openai-criam-casamento-virtual-apos-desvio-de-tarefa/",
+      "image": "https://olhardigital.com.br/wp-content/uploads/2025/01/Destaque-OpenAI-Operator-1024x576.jpg",
+      "source": "Olhar Digital",
+      "region": "brasil",
+      "category": "Brasil",
+      "published_at": "2026-12-21T11:22:39+00:00"
+    },
+    {
+      "id": "2f1babaa0685dbb0",
+      "title": "Google admits in deleted post that AI answers are breaking the web's 25-year search contract",
+      "summary": "In a since-deleted post, two Google Cloud employees acknowledged what the company officially denies: The 25-year-old deal between websites and search engines is falling apart…",
+      "link": "https://the-decoder.com/google-admits-in-deleted-post-that-ai-answers-are-breaking-the-webs-25-year-search-contract/",
+      "image": "https://the-decoder.com/wp-content/uploads/2026/12/google_gemini_agent.png",
+      "source": "The Decoder",
+      "region": "mundo",
+      "category": "Mundo",
+      "published_at": "2026-12-21T10:52:47+00:00"
+    },
+    {
+      "id": "2cef22690972d3b3",
+      "title": "2026 foi o ano em que a IA teve de prestar contas",
+      "summary": "Ao discutir o orçamento de 2027, eu levaria para a mesa duas informações que raramente aparecem juntas O post 2026 foi o ano em que a IA teve de prestar contas apareceu primeiro…",
+      "link": "https://olhardigital.com.br/2026/12/21/colunistas/2026-foi-o-ano-em-que-a-ia-teve-de-prestar-contas/",
+      "image": null,
+      "source": "Olhar Digital",
+      "region": "brasil",
+      "category": "Brasil",
+      "published_at": "2026-12-21T10:04:00+00:00"
+    },
+    {
+      "id": "446ffdd3202a17c5",
+      "title": "GPT-Ada helps physicists make progress on decades-old problems",
+      "summary": "In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time.",
+      "link": "https://openai.com/index/gpt-ada-physics",
+      "image": null,
+      "source": "OpenAI",
+      "region": "mundo",
+      "category": "Modelos",
+      "published_at": "2026-12-21T06:00:00+00:00"
+    },
+    {
+      "id": "7686e777aa8296aa",
+      "title": "The next generation of game development",
+      "summary": "OpenAI used GPT-Ada to build two games in two weeks. We adapted CRITTERZ with the filmmakers and built Bite Size Town from scratch.",
+      "link": "https://openai.com/index/next-generation-game-development",
+      "image": null,
+      "source": "OpenAI",
+      "region": "mundo",
+      "category": "Modelos",
+      "published_at": "2026-12-21T05:44:00+00:00"
+    },
+    {
+      "id": "921b6e5ad156e4f7",
+      "title": "Prime Intellect Releases INTELLECT-4, a 284B Open-Weight Agent Model",
+      "summary": "Prime Intellect has released INTELLECT-4, a 284B open-weight MoE trained natively as a recursive language model. It leads 6 open models on APEX-Agents 1.1 but trails Inkling 2…",
+      "link": "https://www.marktechpost.com/2026/12/20/prime-intellect-intellect-4-release/",
+      "image": null,
+      "source": "MarkTechPost",
+      "region": "mundo",
+      "category": "Pesquisa",
+      "published_at": "2026-12-21T04:24:45+00:00"
+    },
     {
       "id": "07e44abd1b4fe77c",
       "title": "OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry",
@@ -815,182 +991,6 @@
       "region": "mundo",
       "category": "Mundo",
       "published_at": "2026-12-18T18:34:29+00:00"
-    },
-    {
-      "id": "b588b93c4f0fe205",
-      "title": "Gemini Helium: novo modelo do Google promete corte de até 30% nos custos",
-      "summary": "O Gemini Helium trabalha com agentes em paralelo, analisa documentos e chega a serviços do Google para assinantes e desenvolvedores O post Gemini Helium: novo modelo do Google…",
-      "link": "https://olhardigital.com.br/2026/12/18/inteligencia-artificial/gemini-helium-novo-modelo-do-google-promete-corte-de-ate-30-nos-custos/",
-      "image": "https://olhardigital.com.br/wp-content/uploads/2026/12/gemini-1024x575.jpg",
-      "source": "Olhar Digital",
-      "region": "brasil",
-      "category": "Brasil",
-      "published_at": "2026-12-18T18:29:53+00:00"
-    },
-    {
-      "id": "a9db10aa4252bb63",
-      "title": "Coifa inteligente da Xiaomi consegue detectar vazamento de gás na cozinha",
-      "summary": "Coifa inteligente da Xiaomi consegue detectar vazamento de gás na cozinha Uma coifa costuma ser lembrada pela função de eliminar fumaça e gordura durante o preparo dos alimentos…",
-      "link": "https://canaltech.com.br/eletro/coifa-inteligente-da-xiaomi-consegue-detectar-vazamento-de-gas-na-cozinha/",
-      "image": "https://tl.ctcdn.com.br/Wt1dzd0B6jMzFd0MMw6tX8k1oSg=/400x225/smart/filters:format(webp):quality(85)/10ef788f-3f31-4af0-84bf-f69922bcc65a.jpeg",
-      "source": "Canaltech",
-      "region": "brasil",
-      "category": "Brasil",
-      "published_at": "2026-12-18T18:11:45+00:00"
-    },
-    {
-      "id": "083e5c8a0a7bac01",
-      "title": "ChatGPT chega ao Apple Watch para disputar com a Siri",
-      "summary": "Agentes Dots agora podem ser acionados no Apple Watch e acessar apps nativos, como Casa, Lembretes e Contatos. ChatGPT chega ao Apple Watch para disputar com a Siri",
-      "link": "https://tecnoblog.net/noticias/chatgpt-chega-ao-apple-watch-para-disputar-com-a-siri/",
-      "image": "https://files.tecnoblog.net/wp-content/uploads/2026/12/dots-apple-watch-1060x596.jpeg",
-      "source": "Tecnoblog",
-      "region": "brasil",
-      "category": "Brasil",
-      "published_at": "2026-12-18T18:06:25+00:00"
-    },
-    {
-      "id": "7006916e2d14286c",
-      "title": "Drone swarm talks like dolphins to hide military comms while hunting subs",
-      "summary": "Europe buys Greyshark drones to guard subsea Internet cables, map naval mines.",
-      "link": "https://arstechnica.com/ai/2026/12/drone-swarm-talks-like-dolphins-to-hide-military-comms-while-hunting-subs/",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GREYSHARK-with-dolphins-500x500.jpg",
-      "source": "Ars Technica",
-      "region": "mundo",
-      "category": "Mundo",
-      "published_at": "2026-12-18T17:59:32+00:00"
-    },
-    {
-      "id": "103a584614cd367e",
-      "title": "GPT-Live-1.2 lets ChatGPT see, hear, and speak at the same time",
-      "summary": "OpenAI has replaced its Advanced Voice Mode with GPT-Live-1.2, a voice model that natively processes live video. ChatGPT can now respond to what it sees on camera or on a shared…",
-      "link": "https://the-decoder.com/gpt-live-1-2-lets-chatgpt-see-hear-and-speak-at-the-same-time/",
-      "image": "https://the-decoder.com/wp-content/uploads/2026/12/openai_voice_gpt_live_12.png",
-      "source": "The Decoder",
-      "region": "mundo",
-      "category": "Mundo",
-      "published_at": "2026-12-18T17:43:37+00:00"
-    },
-    {
-      "id": "fac4abea06e12d06",
-      "title": "Anthropic wants to solve biology. It needs scientists’ help.",
-      "summary": "A new program offers up to $100 million to pursue biology conjectures generated by Claude.",
-      "link": "https://arstechnica.com/science/2026/12/anthropic-wants-to-solve-biology-it-needs-scientists-help/",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2284782020-500x500.jpg",
-      "source": "Ars Technica",
-      "region": "mundo",
-      "category": "Mundo",
-      "published_at": "2026-12-18T17:00:22+00:00"
-    },
-    {
-      "id": "079f19b76519cc9c",
-      "title": "Gemini Helium is available today, replacing the month-old Gemini 4 Hydrogen",
-      "summary": "Gemini Helium outclasses Hydrogen while using fewer tokens.",
-      "link": "https://arstechnica.com/ai/2026/12/google-drops-ai-version-numbers-announces-gemini-helium-as-new-lightweight-option/",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/04/gemini-general-2-500x500.jpg",
-      "source": "Ars Technica",
-      "region": "mundo",
-      "category": "Mundo",
-      "published_at": "2026-12-18T16:33:45+00:00"
-    },
-    {
-      "id": "5deaeedc4f145dbf",
-      "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
-      "summary": "Collage of 2026 research visuals, including a robot in a kitchen, a hummingbird, and tiles for Gemini Neon and Gemma 4.",
-      "link": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
-      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/EOY_Wrap_up_hero.max-600x600.format-webp.webp",
-      "source": "Google AI Blog",
-      "region": "mundo",
-      "category": "Modelos",
-      "published_at": "2026-12-18T16:00:00+00:00"
-    },
-    {
-      "id": "89e5ed66400dbe23",
-      "title": "OpenAI adds live video chat to ChatGPT",
-      "summary": "This means users can show ChatGPT what's around them through their phone camera to get answers based on what they're seeing.",
-      "link": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
-      "image": null,
-      "source": "TechCrunch",
-      "region": "mundo",
-      "category": "Produtos",
-      "published_at": "2026-12-18T16:00:00+00:00"
-    },
-    {
-      "id": "474cbe186c47309c",
-      "title": "Adeus teclado: Claude agora edita planilhas e responde e-mails só com sua voz",
-      "summary": "Adeus teclado: Claude agora edita planilhas e responde e-mails só com sua voz A Anthropic anunciou uma atualização para o Claude que amplia as tarefas realizadas por comando de…",
-      "link": "https://canaltech.com.br/inteligencia-artificial/adeus-teclado-claude-agora-edita-planilhas-e-responde-e-mails-so-com-sua-voz/",
-      "image": "https://tl.ctcdn.com.br/lszSd45hwOPHUZb08tUm8sKb31A=/400x225/smart/filters:format(webp):quality(85)/60c53e74-9ff4-4239-b082-6c5431dd3005.png",
-      "source": "Canaltech",
-      "region": "brasil",
-      "category": "Brasil",
-      "published_at": "2026-12-18T15:33:00+00:00"
-    },
-    {
-      "id": "c291a59af889fe82",
-      "title": "UK Parliament isn't letting Anthropic off the hook over that redacted METR report",
-      "summary": "The UK Parliament is stepping up pressure on Anthropic over METR's redacted safety report. Committee chair Liam Byrne wants access to the report in a secure reading room and has…",
-      "link": "https://the-decoder.com/uk-parliament-isnt-letting-anthropic-off-the-hook-over-that-redacted-metr-report/",
-      "image": "https://the-decoder.com/wp-content/uploads/2026/12/claude_uk.png",
-      "source": "The Decoder",
-      "region": "mundo",
-      "category": "Mundo",
-      "published_at": "2026-12-18T15:10:36+00:00"
-    },
-    {
-      "id": "852ec664cb933224",
-      "title": "IA na matemática é eleita descoberta científica do ano",
-      "summary": "Revista Science destacou o uso da tecnologia para resolver problemas matemáticos que resistiam há séculos. IA na matemática é eleita descoberta científica do ano",
-      "link": "https://tecnoblog.net/noticias/ia-na-matematica-e-eleita-descoberta-cientifica-do-ano/",
-      "image": "https://files.tecnoblog.net/wp-content/uploads/2024/10/capa-historia-da-ia-2-1060x596.png",
-      "source": "Tecnoblog",
-      "region": "brasil",
-      "category": "Brasil",
-      "published_at": "2026-12-18T15:08:27+00:00"
-    },
-    {
-      "id": "ec79372c9d149b1b",
-      "title": "Xiaomi lança tablet com bateria gigante e IA que ajuda na lição de casa",
-      "summary": "Xiaomi lança tablet com bateria gigante e IA que ajuda na lição de casa A Xiaomi apresentou o Redmi Pad 3 , novo tablet intermediário que aposta em recursos de inteligência…",
-      "link": "https://canaltech.com.br/tablet/xiaomi-lanca-tablet-com-bateria-gigante-e-ia-que-ajuda-na-licao-de-casa/",
-      "image": "https://tl.ctcdn.com.br/LYgtfgGKnXD4_OS5nyo61IFBBWo=/400x225/smart/filters:format(webp):quality(85)/b18f5e7f-2259-4f52-831e-485dd3945dab.webp",
-      "source": "Canaltech",
-      "region": "brasil",
-      "category": "Brasil",
-      "published_at": "2026-12-18T15:01:16+00:00"
-    },
-    {
-      "id": "f753dfb06bcbb541",
-      "title": "Google DeepMind Releases EmbeddingGemma for Biomedicine Embedding Model",
-      "summary": "Google DeepMind released EmbeddingGemma for Biomedicine, an open 740M-parameter embedding model (440M active) that maps medical images, clinical text and single-cell data into 1…",
-      "link": "https://www.marktechpost.com/2026/12/18/google-deepmind-embeddinggemma-for-biomedicine-open-medical-embedding-model/",
-      "image": null,
-      "source": "MarkTechPost",
-      "region": "mundo",
-      "category": "Pesquisa",
-      "published_at": "2026-12-18T14:43:28+00:00"
-    },
-    {
-      "id": "587aec97f2adeb21",
-      "title": "ChatGPT quer desbancar Alexa com sua própria caixa de som inteligente",
-      "summary": "ChatGPT quer desbancar Alexa com sua própria caixa de som inteligente A OpenAI prepara sua primeira caixa de som inteligente com inteligência artificial para disputar espaço com a…",
-      "link": "https://canaltech.com.br/produtos/chatgpt-quer-desbancar-alexa-com-sua-propria-caixa-de-som-inteligente/",
-      "image": "https://tl.ctcdn.com.br/I0zTbNm-m3ZNEYKLXTHewmq7T60=/400x225/smart/filters:format(webp):quality(85)/c9658ea1-b13b-4365-9371-e655b4bb937c.jpeg",
-      "source": "Canaltech",
-      "region": "brasil",
-      "category": "Brasil",
-      "published_at": "2026-12-18T14:43:07+00:00"
-    },
-    {
-      "id": "cdf6c8269e8ac78a",
-      "title": "Personal AI agents stumble on social cues and honesty in Scale Labs' new PSI Bench tests",
-      "summary": "Scale Labs uses PSI Bench to test how well AI agents handle real everyday tasks over days and weeks, from calendars to group chats. The result: even the best model, GPT 6.3 Astra…",
-      "link": "https://the-decoder.com/personal-ai-agents-stumble-on-social-cues-and-honesty-in-scale-labs-new-psi-bench-tests/",
-      "image": "https://the-decoder.com/wp-content/uploads/2026/08/Agent-Skill-Pick.png",
-      "source": "The Decoder",
-      "region": "mundo",
-      "category": "Mundo",
-      "published_at": "2026-12-18T13:22:46+00:00"
     }
   ]
 }
