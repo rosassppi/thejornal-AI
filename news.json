@@ -1,7 +1,139 @@
 {
-  "generated_at": "2026-12-22T00:04:28.855700+00:00",
+  "generated_at": "2026-12-22T13:30:28.333348+00:00",
   "total": 90,
   "items": [
+    {
+      "id": "2167129a8f636852",
+      "title": "Google admits AI search is making ‘far fewer people’ visit websites",
+      "summary": "Google has acknowledged that AI search features are actively reducing traffic to the publishers and websites they're sourcing information from. In a now-deleted Google Cloud blog…",
+      "link": "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25842654/STK093_GOOGLE_E.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "source": "The Verge",
+      "region": "mundo",
+      "category": "Mundo",
+      "published_at": "2026-12-22T13:27:18+00:00"
+    },
+    {
+      "id": "a4e5a5cd67c1943f",
+      "title": "Muse agora pode conversar com agentes de IA de outras pessoas",
+      "summary": "Agentes da Meta podem trocar informações e organizar compromissos entre usuários. Recurso também deve chegar ao WhatsApp. Muse agora pode conversar com agentes de IA de outras…",
+      "link": "https://tecnoblog.net/noticias/muse-agora-pode-conversar-com-agentes-de-ia-de-outras-pessoas/",
+      "image": "https://files.tecnoblog.net/wp-content/uploads/2026/12/meta-muse-rede-1060x596.jpeg",
+      "source": "Tecnoblog",
+      "region": "brasil",
+      "category": "Brasil",
+      "published_at": "2026-12-22T12:58:43+00:00"
+    },
+    {
+      "id": "8e11a2a3a7621c06",
+      "title": "Como a IA ajuda a revisar textos e editar imagens no dia a dia",
+      "summary": "Ferramentas online permitem corrigir documentos, analisar conteúdos e remover fundos de imagens, agilizando tarefas de trabalho e estudo. Como a IA ajuda a revisar textos e editar…",
+      "link": "https://tecnoblog.net/publieditoriais/como-a-ia-ajuda-a-revisar-textos-e-editar-imagens-no-dia-a-dia/",
+      "image": "https://files.tecnoblog.net/wp-content/uploads/2026/12/image-20.png",
+      "source": "Tecnoblog",
+      "region": "brasil",
+      "category": "Brasil",
+      "published_at": "2026-12-22T11:55:00+00:00"
+    },
+    {
+      "id": "99f12e42fabcd0c3",
+      "title": "Índia investiga Meta por bloquear agentes rivais de IA no WhatsApp",
+      "summary": "O bloqueio de agentes rivais no WhatsApp é questionado na Índia; a denúncia aponta efeitos para startups e vantagem ao agente Muse, da Meta O post Índia investiga Meta por…",
+      "link": "https://olhardigital.com.br/2026/12/22/inteligencia-artificial/india-investiga-meta-por-bloquear-agentes-rivais-de-ia-no-whatsapp/",
+      "image": "https://olhardigital.com.br/wp-content/uploads/2026/03/logo_meta-1024x678.jpg",
+      "source": "Olhar Digital",
+      "region": "brasil",
+      "category": "Brasil",
+      "published_at": "2026-12-22T11:54:29+00:00"
+    },
+    {
+      "id": "5deacc23af4b30e9",
+      "title": "How to prompt Claude Opus 5.6 according to Anthropic's new guide",
+      "summary": "Anthropic has published a guide to Claude Opus 5.6, which runs more tests than its predecessor and ends up wasting time on small tasks. Rules in CLAUDE.md and time targets can…",
+      "link": "https://the-decoder.com/how-to-prompt-claude-opus-5-6-according-to-anthropics-new-guide/",
+      "image": "https://the-decoder.com/wp-content/uploads/2024/11/Claude-Prompt-Optimization-title-scaled.webp",
+      "source": "The Decoder",
+      "region": "mundo",
+      "category": "Mundo",
+      "published_at": "2026-12-22T11:47:55+00:00"
+    },
+    {
+      "id": "ba1996c5aa3407b8",
+      "title": "Do DevOps ao MLOps: por que a IA corporativa precisa de esteira, não de milagre",
+      "summary": "Do DevOps ao MLOps: por que a IA corporativa precisa de esteira, não de milagre Há uma expectativa recorrente no mercado corporativo de que a IA funcione como uma espécie de…",
+      "link": "https://canaltech.com.br/inteligencia-artificial/do-devops-ao-mlops-por-que-a-ia-corporativa-precisa-de-esteira-nao-de-milagre/",
+      "image": "https://tl.ctcdn.com.br/f4z0ysPSfONMuamlFptlxwcANLE=/400x225/smart/filters:format(webp):quality(85)/0a91427f-ec89-413c-8190-845ee1ccc7d8.png",
+      "source": "Canaltech",
+      "region": "brasil",
+      "category": "Brasil",
+      "published_at": "2026-12-22T11:00:00+00:00"
+    },
+    {
+      "id": "cc1108cc3182595c",
+      "title": "Meta Muses can now talk to each other",
+      "summary": "Meta has given its Muse agents the ability to communicate and collaborate with each other on shared goals. The newly announced Muse Network lets your personal Muse connect with…",
+      "link": "https://www.theverge.com/tech/1060822/meta-muse-agent-network-shared-spaces",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Meta-Muse-Network-hero.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "source": "The Verge",
+      "region": "mundo",
+      "category": "Mundo",
+      "published_at": "2026-12-22T10:41:22+00:00"
+    },
+    {
+      "id": "2889e1671b08483a",
+      "title": "AI in science: 5 existential questions, answered",
+      "summary": "The first robot designed to perform scientific research all on its own was called Adam. Not exactly an android with a fig leaf, it had three mechanical arms, a centrifuge, and an…",
+      "link": "https://www.technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered/",
+      "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/rosenfeld.png",
+      "source": "MIT Tech Review",
+      "region": "mundo",
+      "category": "Pesquisa",
+      "published_at": "2026-12-22T10:00:00+00:00"
+    },
+    {
+      "id": "0e0029946546b428",
+      "title": "Claude Code creator Boris Cherny says the \"software singularity\" has arrived",
+      "summary": "AI now writes nearly 100% of the code at Anthropic, and the company has scrapped long-term product roadmaps. Claude Code creator Boris Cherny says we've reached the \"software…",
+      "link": "https://the-decoder.com/claude-code-creator-boris-cherny-says-the-software-singularity-has-arrived/",
+      "image": "https://the-decoder.com/wp-content/uploads/2026/12/cherny_anthropc_head.png",
+      "source": "The Decoder",
+      "region": "mundo",
+      "category": "Mundo",
+      "published_at": "2026-12-22T09:40:04+00:00"
+    },
+    {
+      "id": "62b4955a6521d9c8",
+      "title": "Around 9,100 malicious skills trick AI agents into installing malware",
+      "summary": "A large-scale malware campaign has infiltrated skills.sh, a directory of skills for AI agents. According to JFrog, attackers have planted around 9,100 malicious skills and used…",
+      "link": "https://the-decoder.com/around-9100-malicious-skills-trick-ai-agents-into-installing-malware/",
+      "image": "https://the-decoder.com/wp-content/uploads/2026/11/cybersecurity_data_leak.png",
+      "source": "The Decoder",
+      "region": "mundo",
+      "category": "Mundo",
+      "published_at": "2026-12-22T08:32:23+00:00"
+    },
+    {
+      "id": "03dbfe890bc660fb",
+      "title": "Your Meta Muse AI agent can now talk directly to your friends' agents to sort out plans",
+      "summary": "Meta's new Muse Network connects its Muse AI agent with other users' agents for tasks like coordinating schedules and planning trips. A second model checks every outgoing message…",
+      "link": "https://the-decoder.com/your-meta-muse-ai-agent-can-now-talk-directly-to-your-friends-agents-to-sort-out-plans/",
+      "image": "https://the-decoder.com/wp-content/uploads/2026/12/muse-network-02-agent-dialogue.jpg",
+      "source": "The Decoder",
+      "region": "mundo",
+      "category": "Mundo",
+      "published_at": "2026-12-22T08:25:09+00:00"
+    },
+    {
+      "id": "646962c25f8c424a",
+      "title": "Entre avanços e tropeços: o que mudou na IA em 2026",
+      "summary": "Para entender onde a tecnologia avançou e por que ainda tropeça, o Olhar Digital mergulhou em pesquisas e conversou com especialista O post Entre avanços e tropeços: o que mudou…",
+      "link": "https://olhardigital.com.br/2026/12/22/inteligencia-artificial/entre-avancos-e-tropecos-o-que-mudou-na-ia-em-2026/",
+      "image": "https://olhardigital.com.br/wp-content/uploads/2026/12/Fluxo-de-trabalho-com-IA-e-pessoas-1024x576.jpg",
+      "source": "Olhar Digital",
+      "region": "brasil",
+      "category": "Brasil",
+      "published_at": "2026-12-22T07:02:00+00:00"
+    },
     {
       "id": "21a4dda553edb84b",
       "title": "OpenAI vende acesso antecipado a modelos de IA por centenas de milhões, diz site",
@@ -102,6 +234,17 @@
       "published_at": "2026-12-21T21:08:03+00:00"
     },
     {
+      "id": "249b5bcc941b1d1a",
+      "title": "Anthropic launches Claude Opus 5.6 and Sonnet 5.6 with improved computer use and spatial reasoning",
+      "summary": "Anthropic is rolling out Claude Opus 5.6 and Sonnet 5.6 at the same per-token prices as their predecessors, with Sonnet 5.6 now the default for free users. The new models pull…",
+      "link": "https://the-decoder.com/anthropic-launches-claude-opus-5-6-and-sonnet-5-6-with-improved-computer-use-and-spatial-reasoning/",
+      "image": "https://the-decoder.com/wp-content/uploads/2026/12/opus_sonnet_56.png",
+      "source": "The Decoder",
+      "region": "mundo",
+      "category": "Mundo",
+      "published_at": "2026-12-21T21:06:47+00:00"
+    },
+    {
       "id": "a46a10284b198728",
       "title": "Anthropic lança Claude Opus 5.6 e Sonnet 5.6 com IA 3D",
       "summary": "A atualização traz avanços em programação, análise de documentos e percepção espacial, além de uma ferramenta que permite criar, editar e exportar modelos tridimensionais a partir…",
@@ -168,6 +311,17 @@
       "published_at": "2026-12-21T19:30:00+00:00"
     },
     {
+      "id": "d1beb4cdf80403af",
+      "title": "OpenAI and Anthropic reportedly float nine-figure deals for exclusive access to unreleased AI models",
+      "summary": "OpenAI and Anthropic are reportedly in talks with select partners about exclusive access to unreleased frontier AI models, with some potential deals worth nine figures, according…",
+      "link": "https://the-decoder.com/openai-and-anthropic-reportedly-float-nine-figure-deals-for-exclusive-access-to-unreleased-ai-models/",
+      "image": "https://the-decoder.com/wp-content/uploads/2026/12/rich_dystopia-2.png",
+      "source": "The Decoder",
+      "region": "mundo",
+      "category": "Mundo",
+      "published_at": "2026-12-21T19:28:37+00:00"
+    },
+    {
       "id": "9ac25fc99c044337",
       "title": "Why biologists sense an AI reckoning ahead",
       "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. Last Thursday, Anthropic released more…",
@@ -188,6 +342,17 @@
       "region": "mundo",
       "category": "Mundo",
       "published_at": "2026-12-21T19:00:00+00:00"
+    },
+    {
+      "id": "0a9df7a7916f0fca",
+      "title": "OpenAI's GPT-Ada solves a research problem that stumped an expert for years",
+      "summary": "OpenAI's GPT-Ada built a poker bot on its own in 48 hours, and OpenAI reasoning researcher Noam Brown says it's the strongest yet for heads-up no-limit hold'em. Along the way, the…",
+      "link": "https://the-decoder.com/openais-gpt-ada-solves-a-research-problem-that-stumped-an-expert-for-years/",
+      "image": "https://the-decoder.com/wp-content/uploads/2026/12/poker_ai.png",
+      "source": "The Decoder",
+      "region": "mundo",
+      "category": "Mundo",
+      "published_at": "2026-12-21T18:55:59+00:00"
     },
     {
       "id": "55f9d0fcd2000b55",
@@ -254,6 +419,17 @@
       "region": "brasil",
       "category": "Brasil",
       "published_at": "2026-12-21T17:56:17+00:00"
+    },
+    {
+      "id": "dcecbb40aacc2e77",
+      "title": "AI chatbot companies are blocking independent tests for mental health risks, study finds",
+      "summary": "All 12 AI chatbot services Transluce examined put up legal and technical barriers to independent safety testing. Together, they serve more than a billion daily users. In some…",
+      "link": "https://the-decoder.com/ai-chatbot-companies-are-blocking-independent-tests-for-mental-health-risks-study-finds/",
+      "image": "https://the-decoder.com/wp-content/uploads/2026/10/chatgpt_safety_fail.png",
+      "source": "The Decoder",
+      "region": "mundo",
+      "category": "Mundo",
+      "published_at": "2026-12-21T17:47:33+00:00"
     },
     {
       "id": "44145d9c26ab8eca",
@@ -553,6 +729,17 @@
       "published_at": "2026-12-21T00:28:58+00:00"
     },
     {
+      "id": "8d12fe1fc95325c9",
+      "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
+      "summary": "With GPT-6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean.",
+      "link": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
+      "image": null,
+      "source": "OpenAI",
+      "region": "mundo",
+      "category": "Modelos",
+      "published_at": "2026-12-21T00:00:00+00:00"
+    },
+    {
       "id": "7bcfd617ed679f32",
       "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
       "summary": "Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.",
@@ -804,193 +991,6 @@
       "region": "mundo",
       "category": "Mundo",
       "published_at": "2026-12-20T11:15:08+00:00"
-    },
-    {
-      "id": "7ad4c013f82746d4",
-      "title": "China's \"World AI Cooperation Organization\" officially begins operations in Shanghai",
-      "summary": "China's \"World AI Cooperation Organization\" officially launched in Shanghai with about 300 delegates in attendance. Beijing has promised member countries help training AI models…",
-      "link": "https://the-decoder.com/chinas-world-ai-cooperation-organization-officially-begins-operations-in-shanghai/",
-      "image": "https://the-decoder.com/wp-content/uploads/2026/08/china_flag_visual-1.png",
-      "source": "The Decoder",
-      "region": "mundo",
-      "category": "Mundo",
-      "published_at": "2026-12-20T10:35:53+00:00"
-    },
-    {
-      "id": "1909161947f325a5",
-      "title": "2026 em retrospectiva: agentes de IA, dinheiro em escala e uma conta de segurança que chegou junto",
-      "summary": "No ano que passou, os protagonistas na tecnologia foram os agentes de inteligência artificial. Há motivos para celebrar e se preocupar O post 2026 em retrospectiva: agentes de IA…",
-      "link": "https://olhardigital.com.br/2026/12/20/colunistas/2026-em-retrospectiva-agentes-de-ia-dinheiro-em-escala-e-uma-conta-de-seguranca-que-chegou-junto/",
-      "image": null,
-      "source": "Olhar Digital",
-      "region": "brasil",
-      "category": "Brasil",
-      "published_at": "2026-12-20T10:04:00+00:00"
-    },
-    {
-      "id": "19192c3583476059",
-      "title": "Simple AI agents outperform complex analysis tools at detecting software logic bugs",
-      "summary": "Anthropic published a study showing that simple AI agents built on Claude significantly outperform traditional analysis tools at finding logic bugs in software. The team…",
-      "link": "https://the-decoder.com/even-simple-ai-agents-outperform-complex-analysis-tools-at-detecting-software-logic-bugs/",
-      "image": "https://the-decoder.com/wp-content/uploads/2026/07/anthropic_cybersecurity.png",
-      "source": "The Decoder",
-      "region": "mundo",
-      "category": "Mundo",
-      "published_at": "2026-12-20T10:00:20+00:00"
-    },
-    {
-      "id": "d5317bd4f7a4d2ca",
-      "title": "Google Research Unveils Model Specializer for Agentic LLM Fine-Tuning",
-      "summary": "Google Research's Model Specializer is an experimental agent system for LLM fine-tuning. It routes between SFT and prompt optimization, audits every metric, and improved held-out…",
-      "link": "https://www.marktechpost.com/2026/12/19/oogle-research-model-specializer-agentic-llm-fine-tuning/",
-      "image": null,
-      "source": "MarkTechPost",
-      "region": "mundo",
-      "category": "Pesquisa",
-      "published_at": "2026-12-20T06:17:58+00:00"
-    },
-    {
-      "id": "eea2e5520836a5ec",
-      "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
-      "summary": "An air traffic controller with the Federal Aviation Administration said the “hasty integration” of an AI tool called the SMART system has left his colleagues “confused and…",
-      "link": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
-      "image": null,
-      "source": "TechCrunch",
-      "region": "mundo",
-      "category": "Produtos",
-      "published_at": "2026-12-19T20:43:28+00:00"
-    },
-    {
-      "id": "dee0a60b25195ed2",
-      "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
-      "summary": "Anthropic said, \"We expect this approach to be unpopular.\"",
-      "link": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
-      "image": null,
-      "source": "TechCrunch",
-      "region": "mundo",
-      "category": "Produtos",
-      "published_at": "2026-12-19T20:05:57+00:00"
-    },
-    {
-      "id": "a110653bf161a67b",
-      "title": "ChatGPT: como desativar a troca automática de modelos e monitorar seu limite de uso",
-      "summary": "ChatGPT: como desativar a troca automática de modelos e monitorar seu limite de uso O ChatGPT passou a selecionar automaticamente níveis mais avançados de raciocínio para…",
-      "link": "https://canaltech.com.br/inteligencia-artificial/chatgpt-como-desativar-troca-automatica-de-modelos-monitorar-limite-uso/",
-      "image": "https://tl.ctcdn.com.br/WFnnUmQ69nxUfI402W1ZuNIbeS4=/400x225/smart/filters:format(webp):quality(85)/18446ab6-fd96-4ef4-ad57-251e00fc4358.png",
-      "source": "Canaltech",
-      "region": "brasil",
-      "category": "Brasil",
-      "published_at": "2026-12-19T19:30:00+00:00"
-    },
-    {
-      "id": "657564c090921019",
-      "title": "Mixture of Experts Explained: Why a 1.1T Model Only Uses 55B Parameters",
-      "summary": "A complete guide to mixture of experts (MoE). Learn how routers, shared experts and load balancing let Amazon Ergo run 55B of its 1.1T parameters per token, and why memory still…",
-      "link": "https://www.marktechpost.com/2026/12/19/mixture-of-experts-explained/",
-      "image": "https://www.marktechpost.com/wp-content/uploads/2026/12/image-89d8fbd6-150x150.png",
-      "source": "MarkTechPost",
-      "region": "mundo",
-      "category": "Pesquisa",
-      "published_at": "2026-12-19T19:11:05+00:00"
-    },
-    {
-      "id": "f28af48889bffb4b",
-      "title": "OpenAI's AI agents took on more research decisions while humans lost track",
-      "summary": "OpenAI's AI system Codex made 16 times as many research design decisions in November as it did in April. It disclosed just under half of the more consequential decisions. In tests…",
-      "link": "https://the-decoder.com/openais-ai-agents-took-on-more-research-decisions-while-humans-lost-track/",
-      "image": "https://the-decoder.com/wp-content/uploads/2026/12/openai_logo_code.png",
-      "source": "The Decoder",
-      "region": "mundo",
-      "category": "Mundo",
-      "published_at": "2026-12-19T18:46:58+00:00"
-    },
-    {
-      "id": "0893c712454e8f42",
-      "title": "Inworld AI Releases Realtime STT-1.5: 58 ms Speech-to-Text at $0.10 an Hour",
-      "summary": "Inworld AI released Realtime STT-1.5, a streaming speech-to-text model for voice agents. It cuts conversational English errors 34%, adds SAVA turn detection, and costs $0.10 per…",
-      "link": "https://www.marktechpost.com/2026/12/19/inworld-realtime-stt-1-5-speech-to-text/",
-      "image": "https://s.w.org/images/core/emoji/17.0.2/72x72/25b6.png",
-      "source": "MarkTechPost",
-      "region": "mundo",
-      "category": "Pesquisa",
-      "published_at": "2026-12-19T18:34:00+00:00"
-    },
-    {
-      "id": "963fda2284e97c83",
-      "title": "Pesquisador do Google deixa empresa e alerta para risco de um “Chernobyl da IA”",
-      "summary": "Pesquisador que deixou o Google alerta para os perigos de agentes autônomos de IA e defende mais investimentos em segurança e fiscalização O post Pesquisador do Google deixa…",
-      "link": "https://olhardigital.com.br/2026/12/19/inteligencia-artificial/pesquisador-do-google-deixa-empresa-e-alerta-para-risco-de-um-chernobyl-da-ia/",
-      "image": "https://olhardigital.com.br/wp-content/uploads/2026/12/neel-nanda-1024x683.jpg",
-      "source": "Olhar Digital",
-      "region": "brasil",
-      "category": "Brasil",
-      "published_at": "2026-12-19T15:39:52+00:00"
-    },
-    {
-      "id": "a077186f78fc98de",
-      "title": "The year AI got better, and the backlash got worse",
-      "summary": "Today, Verge senior AI reporter Hayden Field is back for our end-of-year AI review, where we dig into your questions about AI and how we cover it. And we had a lot to cover. This…",
-      "link": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/268921_Decoder_Lead_Art_for_12_19_EOY_AI_wrapup_CVirginia.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "source": "The Verge",
-      "region": "mundo",
-      "category": "Mundo",
-      "published_at": "2026-12-19T15:00:00+00:00"
-    },
-    {
-      "id": "9a0eb39421d627a7",
-      "title": "Motorola em destaque: veja uma seleção de smartphones com câmera de 50MP e IA em promoção",
-      "summary": "A Motorola continua sendo uma das marcas mais populares quando o assunto é custo-benefício no universo dos smartphones. Reunimos três opções da linha Moto G que combinam câmera de…",
-      "link": "https://olhardigital.com.br/2026/12/19/reviews/motorola-em-destaque-veja-uma-selecao-de-smartphones-com-camera-de-50mp-e-ia-em-promocao/",
-      "image": "https://m.media-amazon.com/images/I/41o7vjpasKL._SL500_.jpg",
-      "source": "Olhar Digital",
-      "region": "brasil",
-      "category": "Brasil",
-      "published_at": "2026-12-19T14:30:47+00:00"
-    },
-    {
-      "id": "eee760f0b9e53e34",
-      "title": "OpenAI launches Skydive to let ChatGPT control computers via live video",
-      "summary": "With Skydive, OpenAI is bringing much faster computer control to the ChatGPT macOS and Windows apps. Instead of working from individual screenshots, the AI now processes a live…",
-      "link": "https://the-decoder.com/openai-launches-skydive-to-let-chatgpt-control-computers-via-live-video/",
-      "image": "https://the-decoder.com/wp-content/uploads/2026/12/openai_skydive.png",
-      "source": "The Decoder",
-      "region": "mundo",
-      "category": "Mundo",
-      "published_at": "2026-12-19T14:30:32+00:00"
-    },
-    {
-      "id": "02d6082623b157e4",
-      "title": "Anthropic built Rattle, a Rust-inspired language that formally verifies code down to machine level",
-      "summary": "Anthropic has released Rattle, a Rust-inspired programming language designed to formally verify correctness all the way down to machine code. The research project targets a future…",
-      "link": "https://the-decoder.com/anthropic-built-rattle-a-rust-inspired-language-that-formally-verifies-code-down-to-machine-level/",
-      "image": "https://the-decoder.com/wp-content/uploads/2026/07/anthropic_logoreihe.png",
-      "source": "The Decoder",
-      "region": "mundo",
-      "category": "Mundo",
-      "published_at": "2026-12-19T14:17:14+00:00"
-    },
-    {
-      "id": "b17f2fbfd07a386d",
-      "title": "Of course AI can’t make GTA VI",
-      "summary": "The biggest and most influential piece of culture from this year is notable in large part because it was made by people. Grand Theft Auto VI, which had the biggest launch of any…",
-      "link": "https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/GTAVI-18-copy.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "source": "The Verge",
-      "region": "mundo",
-      "category": "Mundo",
-      "published_at": "2026-12-19T14:00:00+00:00"
-    },
-    {
-      "id": "7dfaa8e2658986ad",
-      "title": "Como usar o Muse para as compras da Ceia de Natal e Ano Novo",
-      "summary": "Como usar o Muse para as compras da Ceia de Natal e Ano Novo O Canaltech criou uma calculadora no Muse, agente pessoal de inteligência artificial (IA) da Meta, para estimar quanto…",
-      "link": "https://canaltech.com.br/apps/como-usar-o-muse-para-as-compras-da-ceia-de-natal-e-ano-novo/",
-      "image": "https://tl.ctcdn.com.br/Kb9rWmlhCFR5MrfQ5qG8J65SYRw=/400x225/smart/filters:format(webp):quality(85)/7cc6b7c4-c8f3-4dcd-adc4-e9c87aaecbc4.png",
-      "source": "Canaltech",
-      "region": "brasil",
-      "category": "Brasil",
-      "published_at": "2026-12-19T14:00:00+00:00"
     }
   ]
 }
