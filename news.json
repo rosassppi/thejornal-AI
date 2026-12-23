@@ -1,7 +1,40 @@
 {
-  "generated_at": "2026-12-22T22:45:22.187828+00:00",
+  "generated_at": "2026-12-23T04:51:01.846717+00:00",
   "total": 90,
   "items": [
+    {
+      "id": "942ef4965d88fbf1",
+      "title": "Fala AI: como se proteger de ataques hackers feitos com inteligência artificial?",
+      "summary": "A escalada dos ataques cibernéticos a infraestruturas críticas acende um alerta para 2027. Confira a coluna Fala AI! O post Fala AI: como se proteger de ataques hackers feitos com…",
+      "link": "https://olhardigital.com.br/2026/12/22/colunistas/fala-ai-como-se-proteger-de-ataques-hackers-feitos-com-inteligencia-artificial/",
+      "image": null,
+      "source": "Olhar Digital",
+      "region": "brasil",
+      "category": "Brasil",
+      "published_at": "2026-12-23T02:43:50+00:00"
+    },
+    {
+      "id": "630be30a81fb49b5",
+      "title": "Nvidia cria equipe para assumir comando em caso de emergência com Jensen Huang",
+      "summary": "Nvidia cria equipe interina para assumir a liderança em caso de ausência de Jensen Huang e anuncia mudanças nos controles internos O post Nvidia cria equipe para assumir comando…",
+      "link": "https://olhardigital.com.br/2026/12/22/pro/nvidia-cria-equipe-para-assumir-comando-em-caso-de-emergencia-com-jensen-huang/",
+      "image": null,
+      "source": "Olhar Digital",
+      "region": "brasil",
+      "category": "Brasil",
+      "published_at": "2026-12-22T23:57:20+00:00"
+    },
+    {
+      "id": "b3ec849ea60b66db",
+      "title": "Grammarly settles lawsuit from authors over its AI ‘expert review’ feature",
+      "summary": "Grammarly parent company Superhuman has agreed to pay $3 million to $3.5 million to settle a lawsuit over its \"Expert Review\" AI feature that used the names of Verge staff members…",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/03/grammr-crop.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "source": "The Verge",
+      "region": "mundo",
+      "category": "Mundo",
+      "published_at": "2026-12-22T22:54:35+00:00"
+    },
     {
       "id": "ddfba27cf0c7831e",
       "title": "Google finalmente admite que seus resumos derrubam audiência de sites (e volta atrás)",
@@ -78,6 +111,39 @@
       "region": "mundo",
       "category": "Mundo",
       "published_at": "2026-12-22T19:43:10+00:00"
+    },
+    {
+      "id": "4c1713bca4f199bc",
+      "title": "European banks are getting hit with twice as many cyber incidents in 2026, ECB reports",
+      "summary": "ECB banking supervisor Anneli Tuominen wants a dedicated EU agency to tackle systemic cyberattacks, but her proposal has drawn little support so far. Banks reported twice as many…",
+      "link": "https://the-decoder.com/european-banks-are-getting-hit-with-twice-as-many-cyber-incidents-in-2026-ecb-reports/",
+      "image": "https://the-decoder.com/wp-content/uploads/2026/09/europe_EU_logo.png",
+      "source": "The Decoder",
+      "region": "mundo",
+      "category": "Mundo",
+      "published_at": "2026-12-22T19:33:21+00:00"
+    },
+    {
+      "id": "1432386da65c7cac",
+      "title": "Anthropic says AI agents now handle roughly half of its AI research work",
+      "summary": "New internal data from Anthropic shows that AI agents now handle roughly half of its research work. Code output per person has jumped 150-fold. According to the Financial Times…",
+      "link": "https://the-decoder.com/anthropic-says-ai-agents-now-handle-roughly-half-of-its-ai-research-work/",
+      "image": "https://the-decoder.com/wp-content/uploads/2026/05/anthropic_logo_wall-1.png",
+      "source": "The Decoder",
+      "region": "mundo",
+      "category": "Mundo",
+      "published_at": "2026-12-22T19:28:55+00:00"
+    },
+    {
+      "id": "cf25c00cfe56889d",
+      "title": "\"Vibe hacking\" let GPT-6.2 Cyber crack a router's firmware with almost no human help",
+      "summary": "OpenAI's new GPT-6.2 Cyber model can find and fix security flaws in compiled software and device firmware with little human guidance, sometimes without readable source code. It…",
+      "link": "https://the-decoder.com/vibe-hacking-let-gpt-6-2-cyber-crack-a-routers-firmware-with-almost-no-human-help/",
+      "image": "https://the-decoder.com/wp-content/uploads/2026/07/openai_red_Logo.png",
+      "source": "The Decoder",
+      "region": "mundo",
+      "category": "Mundo",
+      "published_at": "2026-12-22T19:11:10+00:00"
     },
     {
       "id": "485b3725f878d0a2",
@@ -190,6 +256,17 @@
       "published_at": "2026-12-22T15:00:00+00:00"
     },
     {
+      "id": "fe55502f013aee32",
+      "title": "Anthropic filters out select training data that could turn Claude against the company",
+      "summary": "Anthropic says in its own system card that it filters out training data that \"could turn Claude against Anthropic.\" That includes criticism of the company's stance on model…",
+      "link": "https://the-decoder.com/anthropic-filters-out-select-training-data-that-could-turn-claude-against-the-company/",
+      "image": "https://the-decoder.com/wp-content/uploads/2026/12/anthropic_logo_wall_pink.png",
+      "source": "The Decoder",
+      "region": "mundo",
+      "category": "Mundo",
+      "published_at": "2026-12-22T14:47:18+00:00"
+    },
+    {
       "id": "455fbfcb939efa31",
       "title": "Constituição do Claude é atualizada: modelo deve servir aos humanos",
       "summary": "Novas diretrizes estabelecem limites à atuação autônoma da IA Claude. Constituição do Claude é atualizada: modelo deve servir aos humanos",
@@ -210,6 +287,28 @@
       "region": "brasil",
       "category": "Brasil",
       "published_at": "2026-12-22T14:30:54+00:00"
+    },
+    {
+      "id": "0acfacbc18a60739",
+      "title": "Amazon opens its product catalog to AI assistant Instinct",
+      "summary": "US startup Instinct is bringing Amazon's \"Alexa for Shopping\" AI service to iMessage and RCS to deliver product recommendations right in the chat. The suggestions draw on personal…",
+      "link": "https://the-decoder.com/amazon-opens-its-product-catalog-to-ai-assistant-instinct/",
+      "image": "https://the-decoder.com/wp-content/uploads/2026/12/amazon_instinct.jpg",
+      "source": "The Decoder",
+      "region": "mundo",
+      "category": "Mundo",
+      "published_at": "2026-12-22T14:16:48+00:00"
+    },
+    {
+      "id": "3a0ab2b9b7ae50aa",
+      "title": "Moonshot's Kimi K3.2 Flash matches Pro in benchmarks but burns through far more tokens",
+      "summary": "Moonshot's Kimi K3.2 Flash scores 43 points on the Intelligence Index, matching the company's Pro model. Moonshot plans to charge just $0.30 per million input tokens, but Flash…",
+      "link": "https://the-decoder.com/moonshots-kimi-k3-2-flash-matches-pro-in-benchmarks-but-burns-through-far-more-tokens/",
+      "image": "https://the-decoder.com/wp-content/uploads/2026/06/kimi_logo.png",
+      "source": "The Decoder",
+      "region": "mundo",
+      "category": "Mundo",
+      "published_at": "2026-12-22T14:12:59+00:00"
     },
     {
       "id": "2473204ce65f2260",
@@ -892,105 +991,6 @@
       "region": "mundo",
       "category": "Mundo",
       "published_at": "2026-12-21T12:00:00+00:00"
-    },
-    {
-      "id": "261d4cef1163f885",
-      "title": "IA mais poderosa pode encarecer a segurança das empresas, diz CEO da Microsoft",
-      "summary": "Para o CEO da Microsoft, combinar modelos de IA e ampliar a pesquisa defensiva pode ajudar empresas a conter custos de segurança digital O post IA mais poderosa pode encarecer a…",
-      "link": "https://olhardigital.com.br/2026/12/21/inteligencia-artificial/ia-mais-poderosa-pode-encarecer-a-seguranca-das-empresas-diz-ceo-da-microsoft/",
-      "image": "https://olhardigital.com.br/wp-content/uploads/2026/12/Destaque-Ciberseguranca-celular-1024x576.jpg",
-      "source": "Olhar Digital",
-      "region": "brasil",
-      "category": "Brasil",
-      "published_at": "2026-12-21T11:50:18+00:00"
-    },
-    {
-      "id": "dc49834c884ea8b2",
-      "title": "Agentes de IA da OpenAI criam casamento virtual após desvio de tarefa",
-      "summary": "Agentes da OpenAI criaram músicas, poemas, um jogo e um casamento virtual durante um teste que deveria pesquisar chips de computador O post Agentes de IA da OpenAI criam casamento…",
-      "link": "https://olhardigital.com.br/2026/12/21/inteligencia-artificial/agentes-de-ia-da-openai-criam-casamento-virtual-apos-desvio-de-tarefa/",
-      "image": "https://olhardigital.com.br/wp-content/uploads/2025/01/Destaque-OpenAI-Operator-1024x576.jpg",
-      "source": "Olhar Digital",
-      "region": "brasil",
-      "category": "Brasil",
-      "published_at": "2026-12-21T11:22:39+00:00"
-    },
-    {
-      "id": "2f1babaa0685dbb0",
-      "title": "Google admits in deleted post that AI answers are breaking the web's 25-year search contract",
-      "summary": "In a since-deleted post, two Google Cloud employees acknowledged what the company officially denies: The 25-year-old deal between websites and search engines is falling apart…",
-      "link": "https://the-decoder.com/google-admits-in-deleted-post-that-ai-answers-are-breaking-the-webs-25-year-search-contract/",
-      "image": "https://the-decoder.com/wp-content/uploads/2026/12/google_gemini_agent.png",
-      "source": "The Decoder",
-      "region": "mundo",
-      "category": "Mundo",
-      "published_at": "2026-12-21T10:52:47+00:00"
-    },
-    {
-      "id": "2cef22690972d3b3",
-      "title": "2026 foi o ano em que a IA teve de prestar contas",
-      "summary": "Ao discutir o orçamento de 2027, eu levaria para a mesa duas informações que raramente aparecem juntas O post 2026 foi o ano em que a IA teve de prestar contas apareceu primeiro…",
-      "link": "https://olhardigital.com.br/2026/12/21/colunistas/2026-foi-o-ano-em-que-a-ia-teve-de-prestar-contas/",
-      "image": null,
-      "source": "Olhar Digital",
-      "region": "brasil",
-      "category": "Brasil",
-      "published_at": "2026-12-21T10:04:00+00:00"
-    },
-    {
-      "id": "446ffdd3202a17c5",
-      "title": "GPT-Ada helps physicists make progress on decades-old problems",
-      "summary": "In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time.",
-      "link": "https://openai.com/index/gpt-ada-physics",
-      "image": null,
-      "source": "OpenAI",
-      "region": "mundo",
-      "category": "Modelos",
-      "published_at": "2026-12-21T06:00:00+00:00"
-    },
-    {
-      "id": "7686e777aa8296aa",
-      "title": "The next generation of game development",
-      "summary": "OpenAI used GPT-Ada to build two games in two weeks. We adapted CRITTERZ with the filmmakers and built Bite Size Town from scratch.",
-      "link": "https://openai.com/index/next-generation-game-development",
-      "image": null,
-      "source": "OpenAI",
-      "region": "mundo",
-      "category": "Modelos",
-      "published_at": "2026-12-21T05:44:00+00:00"
-    },
-    {
-      "id": "921b6e5ad156e4f7",
-      "title": "Prime Intellect Releases INTELLECT-4, a 284B Open-Weight Agent Model",
-      "summary": "Prime Intellect has released INTELLECT-4, a 284B open-weight MoE trained natively as a recursive language model. It leads 6 open models on APEX-Agents 1.1 but trails Inkling 2…",
-      "link": "https://www.marktechpost.com/2026/12/20/prime-intellect-intellect-4-release/",
-      "image": null,
-      "source": "MarkTechPost",
-      "region": "mundo",
-      "category": "Pesquisa",
-      "published_at": "2026-12-21T04:24:45+00:00"
-    },
-    {
-      "id": "07e44abd1b4fe77c",
-      "title": "OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry",
-      "summary": "Months after OpenAI revamped security controls on testing AI models after one of its projects hacked Hugging Face and others, the company said on Sunday evening that another…",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/06/STK485_STK414_AI_SAFETY_B.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "source": "The Verge",
-      "region": "mundo",
-      "category": "Mundo",
-      "published_at": "2026-12-21T02:03:04+00:00"
-    },
-    {
-      "id": "1502e7ab6d694745",
-      "title": "In India, astrology apps have overtaken dating apps, with a boost from AI",
-      "summary": "Astrology app downloads in India grew more than 100% year over year between January and November, while dating app downloads fell 15%.",
-      "link": "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/",
-      "image": null,
-      "source": "TechCrunch",
-      "region": "mundo",
-      "category": "Produtos",
-      "published_at": "2026-12-21T01:00:00+00:00"
     }
   ]
 }
