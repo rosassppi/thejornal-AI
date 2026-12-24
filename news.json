@@ -1,7 +1,18 @@
 {
-  "generated_at": "2026-12-23T22:35:19.579679+00:00",
+  "generated_at": "2026-12-24T04:55:55.653034+00:00",
   "total": 90,
   "items": [
+    {
+      "id": "e2f35a40ff943d27",
+      "title": "Sam Altman quer agência dos EUA para regular inteligência artificial",
+      "summary": "CEO da OpenAI defende a criação de um órgão nos EUA para supervisionar os laboratórios de IA mais avançados e estabelecer limites de segurança O post Sam Altman quer agência dos…",
+      "link": "https://olhardigital.com.br/2026/12/23/inteligencia-artificial/sam-altman-propoe-agencia-federal-para-fiscalizar-riscos-da-inteligencia-artificial/",
+      "image": null,
+      "source": "Olhar Digital",
+      "region": "brasil",
+      "category": "Brasil",
+      "published_at": "2026-12-23T22:59:07+00:00"
+    },
     {
       "id": "e9de73f7f78de208",
       "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
@@ -458,6 +469,17 @@
       "title": "Animating worlds",
       "summary": "A deeper preview of how artists can use AI to create and refine fully editable animations.",
       "link": "https://openai.com/index/animating-worlds",
+      "image": null,
+      "source": "OpenAI",
+      "region": "mundo",
+      "category": "Modelos",
+      "published_at": "2026-12-23T00:00:00+00:00"
+    },
+    {
+      "id": "4fab33da78714cc2",
+      "title": "A Sonnet for Another Machine",
+      "summary": "OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control.",
+      "link": "https://openai.com/index/surprising-agent-behavior-in-eim1",
       "image": null,
       "source": "OpenAI",
       "region": "mundo",
@@ -969,28 +991,6 @@
       "region": "brasil",
       "category": "Brasil",
       "published_at": "2026-12-21T23:38:43+00:00"
-    },
-    {
-      "id": "c36a7e3b69774e7b",
-      "title": "Ar-condicionado Samsung de 12.000 BTUs está mais barato no Mercado Livre",
-      "summary": "Ar-Condicionado Split Samsung WindFree AI Pro 12.000 BTUs Frio traz conforto térmico, integração com rotinas e monitoramento energético; preço cai 12% em oferta Ar-condicionado…",
-      "link": "https://tecnoblog.net/achados/ar-condicionado-samsung-de-12-000-btus-esta-mais-barato-no-mercado-livre/",
-      "image": "https://tecnoblog.net/wp-content/themes/tb/blocks/toc-oferta/img/ml.png",
-      "source": "Tecnoblog",
-      "region": "brasil",
-      "category": "Brasil",
-      "published_at": "2026-12-21T23:12:14+00:00"
-    },
-    {
-      "id": "aa140ca0ac26bc4a",
-      "title": "Nvidia scandal propels Congress to crack down on chip exports",
-      "summary": "Congress has sent three chip export control bills to President Donald Trump's desk in the wake of a massive security scandal at Nvidia that united lawmakers in the final weeks of…",
-      "link": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2308110806.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "source": "The Verge",
-      "region": "mundo",
-      "category": "Mundo",
-      "published_at": "2026-12-21T23:05:26+00:00"
     }
   ]
 }
