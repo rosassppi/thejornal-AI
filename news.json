@@ -1,7 +1,95 @@
 {
-  "generated_at": "2026-12-24T04:55:55.653034+00:00",
+  "generated_at": "2026-12-24T13:16:16.262299+00:00",
   "total": 90,
   "items": [
+    {
+      "id": "82d3a79dd2bc06d7",
+      "title": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
+      "summary": "An unredacted filing in the copyright lawsuit between Entrepreneur magazine and Meta directly quotes Meta employees discussing the risk their AI models posed to the websites they…",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/10/STK043_VRG_Illo_N_Barclay_4_Meta.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "source": "The Verge",
+      "region": "mundo",
+      "category": "Mundo",
+      "published_at": "2026-12-24T13:08:03+00:00"
+    },
+    {
+      "id": "79e93a124f0f9c64",
+      "title": "Smartwatches em promoção na Amazon: veja uma seleção para aproveitar agora",
+      "summary": "Se você está pensando em adquirir um relógio inteligente, este é um bom momento para pesquisar. A Amazon reúne algumas opções interessantes de smartwatches com funcionalidades…",
+      "link": "https://olhardigital.com.br/2026/12/24/reviews/smartwatches-em-promocao-na-amazon-veja-uma-selecao-para-aproveitar-agora/",
+      "image": "https://m.media-amazon.com/images/I/41NXd7sA45L._SL500_.jpg",
+      "source": "Olhar Digital",
+      "region": "brasil",
+      "category": "Brasil",
+      "published_at": "2026-12-24T12:20:00+00:00"
+    },
+    {
+      "id": "34700f698502ae96",
+      "title": "The night sky is not your server farm",
+      "summary": "Everyone hates data centers. Or at least everyone hates having data centers near them. But we all apparently want more and more compute power, so what's the solution? Why not just…",
+      "link": "https://www.theverge.com/science/1058124/spacex-orbital-data-centers-starmind-astronomy-night-sky",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/03/STKS529_DATA_CENTERS_IN_SPACE_B.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "source": "The Verge",
+      "region": "mundo",
+      "category": "Mundo",
+      "published_at": "2026-12-24T12:00:00+00:00"
+    },
+    {
+      "id": "70b6a6367853d148",
+      "title": "OpenAI resumes testing model that wrote poetry and held a wedding",
+      "summary": "OpenAI says it is once again testing its experimental EIM-1 model \"under more restrictive conditions.\" The model was previously paused after OpenAI discovered that agents had…",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/09/STK155_OPEN_AI_CVirginia_2_A.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "source": "The Verge",
+      "region": "mundo",
+      "category": "Mundo",
+      "published_at": "2026-12-24T10:50:37+00:00"
+    },
+    {
+      "id": "aacc14d8104b77ee",
+      "title": "AI is giving people an extreme case of future shock",
+      "summary": "Last August, Louis Hyman, a professor of history at Johns Hopkins University, was at the beach in Ocean City, Maryland, playing with his son. While Hyman rested and enjoyed some…",
+      "link": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
+      "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/books.doctorow.jpg?w=840",
+      "source": "MIT Tech Review",
+      "region": "mundo",
+      "category": "Pesquisa",
+      "published_at": "2026-12-24T10:00:00+00:00"
+    },
+    {
+      "id": "3128b6066fbbf3b9",
+      "title": "12 presentes feitos em impressora 3D para fugir do óbvio no Natal",
+      "summary": "12 presentes feitos em impressora 3D para fugir do óbvio no Natal Nem todo presente precisa sair de uma loja. Com uma impressora 3D, é possível criar objetos personalizados…",
+      "link": "https://canaltech.com.br/produtos/12-presentes-feitos-em-impressora-3d-para-fugir-do-obvio-no-natal/",
+      "image": "https://tl.ctcdn.com.br/EJBAQUqAPNS8ADT69hSUGT4tzb4=/400x225/smart/filters:format(webp):quality(85)/06350a1e-f345-4929-83e0-a6902920ab8b.jpeg",
+      "source": "Canaltech",
+      "region": "brasil",
+      "category": "Brasil",
+      "published_at": "2026-12-24T09:00:00+00:00"
+    },
+    {
+      "id": "89f515addee1836a",
+      "title": "Google Releases Gemini Helium: 1M Context at $1.50/$7.50",
+      "summary": "Google DeepMind released Gemini Helium, a fast 1M-context model for coding and subagents. It scores 55 on the Artificial Analysis Index and keeps Hydrogen's $1.50/$7.50 pricing…",
+      "link": "https://www.marktechpost.com/2026/12/23/google-gemini-helium-release/",
+      "image": null,
+      "source": "MarkTechPost",
+      "region": "mundo",
+      "category": "Pesquisa",
+      "published_at": "2026-12-24T06:45:15+00:00"
+    },
+    {
+      "id": "02230b62efe8d152",
+      "title": "OpenAI Releases GPT-6.2 Cyber: 82.7% on ExploitBench Plus",
+      "summary": "OpenAI released GPT-6.2 Cyber, a security model that finds exploits, patches binaries and tests its own fixes. It scores 82.7% on ExploitBench Plus, costs $40/$200 per million…",
+      "link": "https://www.marktechpost.com/2026/12/23/openai-gpt-6-2-cyber-release/",
+      "image": null,
+      "source": "MarkTechPost",
+      "region": "mundo",
+      "category": "Pesquisa",
+      "published_at": "2026-12-24T06:13:54+00:00"
+    },
     {
       "id": "e2f35a40ff943d27",
       "title": "Sam Altman quer agência dos EUA para regular inteligência artificial",
@@ -903,94 +991,6 @@
       "region": "brasil",
       "category": "Brasil",
       "published_at": "2026-12-22T11:00:00+00:00"
-    },
-    {
-      "id": "cc1108cc3182595c",
-      "title": "Meta Muses can now talk to each other",
-      "summary": "Meta has given its Muse agents the ability to communicate and collaborate with each other on shared goals. The newly announced Muse Network lets your personal Muse connect with…",
-      "link": "https://www.theverge.com/tech/1060822/meta-muse-agent-network-shared-spaces",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Meta-Muse-Network-hero.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "source": "The Verge",
-      "region": "mundo",
-      "category": "Mundo",
-      "published_at": "2026-12-22T10:41:22+00:00"
-    },
-    {
-      "id": "2889e1671b08483a",
-      "title": "AI in science: 5 existential questions, answered",
-      "summary": "The first robot designed to perform scientific research all on its own was called Adam. Not exactly an android with a fig leaf, it had three mechanical arms, a centrifuge, and an…",
-      "link": "https://www.technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered/",
-      "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/rosenfeld.png",
-      "source": "MIT Tech Review",
-      "region": "mundo",
-      "category": "Pesquisa",
-      "published_at": "2026-12-22T10:00:00+00:00"
-    },
-    {
-      "id": "0e0029946546b428",
-      "title": "Claude Code creator Boris Cherny says the \"software singularity\" has arrived",
-      "summary": "AI now writes nearly 100% of the code at Anthropic, and the company has scrapped long-term product roadmaps. Claude Code creator Boris Cherny says we've reached the \"software…",
-      "link": "https://the-decoder.com/claude-code-creator-boris-cherny-says-the-software-singularity-has-arrived/",
-      "image": "https://the-decoder.com/wp-content/uploads/2026/12/cherny_anthropc_head.png",
-      "source": "The Decoder",
-      "region": "mundo",
-      "category": "Mundo",
-      "published_at": "2026-12-22T09:40:04+00:00"
-    },
-    {
-      "id": "62b4955a6521d9c8",
-      "title": "Around 9,100 malicious skills trick AI agents into installing malware",
-      "summary": "A large-scale malware campaign has infiltrated skills.sh, a directory of skills for AI agents. According to JFrog, attackers have planted around 9,100 malicious skills and used…",
-      "link": "https://the-decoder.com/around-9100-malicious-skills-trick-ai-agents-into-installing-malware/",
-      "image": "https://the-decoder.com/wp-content/uploads/2026/11/cybersecurity_data_leak.png",
-      "source": "The Decoder",
-      "region": "mundo",
-      "category": "Mundo",
-      "published_at": "2026-12-22T08:32:23+00:00"
-    },
-    {
-      "id": "03dbfe890bc660fb",
-      "title": "Your Meta Muse AI agent can now talk directly to your friends' agents to sort out plans",
-      "summary": "Meta's new Muse Network connects its Muse AI agent with other users' agents for tasks like coordinating schedules and planning trips. A second model checks every outgoing message…",
-      "link": "https://the-decoder.com/your-meta-muse-ai-agent-can-now-talk-directly-to-your-friends-agents-to-sort-out-plans/",
-      "image": "https://the-decoder.com/wp-content/uploads/2026/12/muse-network-02-agent-dialogue.jpg",
-      "source": "The Decoder",
-      "region": "mundo",
-      "category": "Mundo",
-      "published_at": "2026-12-22T08:25:09+00:00"
-    },
-    {
-      "id": "646962c25f8c424a",
-      "title": "Entre avanços e tropeços: o que mudou na IA em 2026",
-      "summary": "Para entender onde a tecnologia avançou e por que ainda tropeça, o Olhar Digital mergulhou em pesquisas e conversou com especialista O post Entre avanços e tropeços: o que mudou…",
-      "link": "https://olhardigital.com.br/2026/12/22/inteligencia-artificial/entre-avancos-e-tropecos-o-que-mudou-na-ia-em-2026/",
-      "image": "https://olhardigital.com.br/wp-content/uploads/2026/12/Fluxo-de-trabalho-com-IA-e-pessoas-1024x576.jpg",
-      "source": "Olhar Digital",
-      "region": "brasil",
-      "category": "Brasil",
-      "published_at": "2026-12-22T07:02:00+00:00"
-    },
-    {
-      "id": "f0d10c2831494cc6",
-      "title": "Opening an OpenAI Office in Canada",
-      "summary": "OpenAI is opening an office in Toronto and hiring locally. See how Canadian companies use AI to manage inventory and review financial documents.",
-      "link": "https://openai.com/index/opening-an-openai-office-in-canada",
-      "image": null,
-      "source": "OpenAI",
-      "region": "mundo",
-      "category": "Modelos",
-      "published_at": "2026-12-22T00:00:00+00:00"
-    },
-    {
-      "id": "21a4dda553edb84b",
-      "title": "OpenAI vende acesso antecipado a modelos de IA por centenas de milhões, diz site",
-      "summary": "A OpenAI está oferecendo acesso antecipado a modelos de inteligência artificial ainda não lançados por meio de acordos que podem chegar à casa das centenas de milhões de dólares…",
-      "link": "https://olhardigital.com.br/2026/12/21/pro/openai-vende-acesso-antecipado-a-modelos-de-ia-por-centenas-de-milhoes-diz-site/",
-      "image": null,
-      "source": "Olhar Digital",
-      "region": "brasil",
-      "category": "Brasil",
-      "published_at": "2026-12-21T23:38:43+00:00"
     }
   ]
 }
