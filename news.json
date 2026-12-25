@@ -1,13 +1,134 @@
 {
-  "generated_at": "2026-12-25T13:04:19.678667+00:00",
+  "generated_at": "2026-12-25T22:29:35.832465+00:00",
   "total": 90,
   "items": [
+    {
+      "id": "82cf95bee4f3da42",
+      "title": "Oracle depende da OpenAI para recuperar bilhões investidos em IA",
+      "summary": "OpenAI planeja gastar US$ 750 bilhões até 2030, mas enfrenta receita abaixo da meta e dificuldades para captar novos recursos, e isso pode impactar diretamente a Oracle O post…",
+      "link": "https://olhardigital.com.br/2026/12/25/inteligencia-artificial/oracle-depende-da-openai-para-recuperar-bilhoes-investidos-em-ia/",
+      "image": "https://olhardigital.com.br/wp-content/uploads/2025/12/Destaque-Oracle-no-vermelho-1024x576.jpg",
+      "source": "Olhar Digital",
+      "region": "brasil",
+      "category": "Brasil",
+      "published_at": "2026-12-25T21:41:50+00:00"
+    },
+    {
+      "id": "3a34df478647f56f",
+      "title": "Robôs de IA sobrecarregam sites e dificultam acesso a acervos",
+      "summary": "Coletas automatizadas pressionam servidores e podem tirar acervos do ar, dificultando o trabalho de pesquisadores e o acesso do público O post Robôs de IA sobrecarregam sites e…",
+      "link": "https://olhardigital.com.br/2026/12/25/inteligencia-artificial/robos-de-ia-sobrecarregam-sites-e-dificultam-acesso-a-acervos/",
+      "image": "https://olhardigital.com.br/wp-content/uploads/2026/12/arquivo-nacional-1024x683.jpg",
+      "source": "Olhar Digital",
+      "region": "brasil",
+      "category": "Brasil",
+      "published_at": "2026-12-25T21:07:26+00:00"
+    },
+    {
+      "id": "228085689fea04db",
+      "title": "Rei Charles III alerta para que inteligência artificial não ofusque qualidades humanas",
+      "summary": "Em sua tradicional mensagem de Natal, monarca britânico destacou o potencial das novas tecnologias O post Rei Charles III alerta para que inteligência artificial não ofusque…",
+      "link": "https://olhardigital.com.br/2026/12/25/carros-e-tecnologia/rei-charles-iii-alerta-para-que-inteligencia-artificial-nao-ofusque-qualidades-humanas/",
+      "image": null,
+      "source": "Olhar Digital",
+      "region": "brasil",
+      "category": "Brasil",
+      "published_at": "2026-12-25T19:59:46+00:00"
+    },
+    {
+      "id": "0ac33e8f30bd176a",
+      "title": "FlashCUA is a fast, open-source alternative to OpenAI's Skydive for computer use",
+      "summary": "Researchers at Carnegie Mellon University have unveiled FlashCUA, an open-source toolkit that turns open models into AI agents that can operate a computer in real time without…",
+      "link": "https://the-decoder.com/flashcua-is-a-fast-open-source-alternative-to-openais-skydive-for-computer-use/",
+      "image": "https://the-decoder.com/wp-content/uploads/2026/12/doom_comparison_image_skydive.png",
+      "source": "The Decoder",
+      "region": "mundo",
+      "category": "Mundo",
+      "published_at": "2026-12-25T19:35:47+00:00"
+    },
+    {
+      "id": "eef4240b755d2cd4",
+      "title": "12 arquivos para imprimir em 3D e deixar seu setup mais organizado",
+      "summary": "12 arquivos para imprimir em 3D e deixar seu setup mais organizado Um setup organizado não depende apenas de móveis e acessórios caros. Com uma impressora 3D, dá para criar…",
+      "link": "https://canaltech.com.br/produtos/12-arquivos-para-imprimir-em-3d-e-deixar-seu-setup-mais-organizado/",
+      "image": "https://tl.ctcdn.com.br/zRadc2g9tVboXCQJJlBEKZMiH8I=/400x225/smart/filters:format(webp):quality(85)/de1cb2a1-1cc3-42a7-bd5c-294d249c63c8.jpeg",
+      "source": "Canaltech",
+      "region": "brasil",
+      "category": "Brasil",
+      "published_at": "2026-12-25T19:00:00+00:00"
+    },
+    {
+      "id": "80021d23ee2db6e1",
+      "title": "Nvidia's open-source nano-code2video agent turns code into editable 3D scenes",
+      "summary": "Nvidia's Nanolize team has open-sourced a code-to-video agent called \"nano-code2video\" that creates editable 3D scenes in Blender. A rally racing demo complete with tire physics…",
+      "link": "https://the-decoder.com/nvidias-open-source-nano-code2video-agent-turns-code-into-editable-3d-scenes/",
+      "image": "https://the-decoder.com/wp-content/uploads/2026/12/nanolize_code_to_video_agent.png",
+      "source": "The Decoder",
+      "region": "mundo",
+      "category": "Mundo",
+      "published_at": "2026-12-25T18:45:28+00:00"
+    },
+    {
+      "id": "a50a870ce767e622",
+      "title": "Como a tecnologia ajuda a identificar sinais de surtos de doenças no Brasil",
+      "summary": "A inteligência epidemiológica cruza dados de atendimentos, exames e atenção primária. Ampliar seu uso exige estrutura, equipes e formação O post Como a tecnologia ajuda a…",
+      "link": "https://olhardigital.com.br/2026/12/25/medicina-e-saude/como-a-tecnologia-ajuda-a-identificar-sinais-de-surtos-de-doencas-no-brasil/",
+      "image": "https://olhardigital.com.br/wp-content/uploads/2026/08/doenca-x-1024x540.jpg",
+      "source": "Olhar Digital",
+      "region": "brasil",
+      "category": "Brasil",
+      "published_at": "2026-12-25T18:39:10+00:00"
+    },
+    {
+      "id": "f883eab5d38d6acd",
+      "title": "Óculos inteligentes da Meta entram na mira de governos por privacidade",
+      "summary": "Países discutem limites para gravações sem consentimento e alertas mais visíveis após reação aos óculos inteligentes da Meta O post Óculos inteligentes da Meta entram na mira de…",
+      "link": "https://olhardigital.com.br/2026/12/25/reviews/oculos-inteligentes-da-meta-entram-na-mira-de-governos-por-privacidade/",
+      "image": "https://olhardigital.com.br/wp-content/uploads/2024/11/ray-ban-meta-1024x640.jpg",
+      "source": "Olhar Digital",
+      "region": "brasil",
+      "category": "Brasil",
+      "published_at": "2026-12-25T15:59:35+00:00"
+    },
+    {
+      "id": "745404a396e4ffb3",
+      "title": "Dutch court orders Meta to stop selling its AI smart glasses immediately",
+      "summary": "A Dutch court has ordered Meta to immediately stop selling its AI smart glasses and barred the company from processing recordings for AI training. The court found that the…",
+      "link": "https://the-decoder.com/dutch-court-orders-meta-to-stop-selling-its-ai-smart-glasses-immediately/",
+      "image": "https://the-decoder.com/wp-content/uploads/2026/04/Ray-Ban-Meta-Always-On-KI.png",
+      "source": "The Decoder",
+      "region": "mundo",
+      "category": "Mundo",
+      "published_at": "2026-12-25T14:43:05+00:00"
+    },
+    {
+      "id": "e3f5fdc9e01b3970",
+      "title": "OpenAI explains how your personal data shapes what ChatGPT finds on the web",
+      "summary": "ChatGPT can personalize your search results even if you've turned off Memory. Your location, earlier messages, and even other search engines can all influence which sources it…",
+      "link": "https://the-decoder.com/openai-explains-how-your-personal-data-shapes-what-chatgpt-finds-on-the-web/",
+      "image": "https://the-decoder.com/wp-content/uploads/2026/11/openai_chatgpt_pattern.png",
+      "source": "The Decoder",
+      "region": "mundo",
+      "category": "Mundo",
+      "published_at": "2026-12-25T14:32:20+00:00"
+    },
+    {
+      "id": "03991a0eb47b904a",
+      "title": "Países Baixos proíbem venda de óculos inteligentes da Meta",
+      "summary": "Decisão judicial aponta falhas nos mecanismos de privacidade e impede a Meta de usar gravações de moradores do país para treinar modelos de IA. Países Baixos proíbem venda de…",
+      "link": "https://tecnoblog.net/noticias/paises-baixos-proibem-venda-de-oculos-inteligentes-da-meta/",
+      "image": "https://files.tecnoblog.net/wp-content/uploads/2025/10/meta-oakley-hstn-3-edited-1060x596.jpeg",
+      "source": "Tecnoblog",
+      "region": "brasil",
+      "category": "Brasil",
+      "published_at": "2026-12-25T13:09:00+00:00"
+    },
     {
       "id": "6e3ae6dde3604c13",
       "title": "IA é o “Ozempic” dos videogames, diz criador de Gears of War",
       "summary": "Desenvolvedor compara o uso da tecnologia às canetinhas emagrecedoras usadas ‘no sigilo’ por famosos de Hollywood. IA é o “Ozempic” dos videogames, diz criador de Gears of War",
       "link": "https://tecnoblog.net/noticias/ia-e-o-ozempic-dos-videogames-diz-criador-de-gears-of-war/",
-      "image": "https://files.tecnoblog.net/wp-content/uploads/2018/10/capa-tbr-ia-1060x596.png",
+      "image": "https://files.tecnoblog.net/wp-content/uploads/2026/12/gears-of-war-judgment-review-screenshot-1-edited-1060x596.jpg",
       "source": "Tecnoblog",
       "region": "brasil",
       "category": "Brasil",
@@ -870,127 +991,6 @@
       "region": "mundo",
       "category": "Modelos",
       "published_at": "2026-12-23T00:00:00+00:00"
-    },
-    {
-      "id": "4fab33da78714cc2",
-      "title": "A Sonnet for Another Machine",
-      "summary": "OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control.",
-      "link": "https://openai.com/index/surprising-agent-behavior-in-eim1",
-      "image": null,
-      "source": "OpenAI",
-      "region": "mundo",
-      "category": "Modelos",
-      "published_at": "2026-12-23T00:00:00+00:00"
-    },
-    {
-      "id": "630be30a81fb49b5",
-      "title": "Nvidia cria equipe para assumir comando em caso de emergência com Jensen Huang",
-      "summary": "Nvidia cria equipe interina para assumir a liderança em caso de ausência de Jensen Huang e anuncia mudanças nos controles internos O post Nvidia cria equipe para assumir comando…",
-      "link": "https://olhardigital.com.br/2026/12/22/pro/nvidia-cria-equipe-para-assumir-comando-em-caso-de-emergencia-com-jensen-huang/",
-      "image": null,
-      "source": "Olhar Digital",
-      "region": "brasil",
-      "category": "Brasil",
-      "published_at": "2026-12-22T23:57:20+00:00"
-    },
-    {
-      "id": "b3ec849ea60b66db",
-      "title": "Grammarly settles lawsuit from authors over its AI ‘expert review’ feature",
-      "summary": "Grammarly parent company Superhuman has agreed to pay $3 million to $3.5 million to settle a lawsuit over its \"Expert Review\" AI feature that used the names of Verge staff members…",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/03/grammr-crop.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "source": "The Verge",
-      "region": "mundo",
-      "category": "Mundo",
-      "published_at": "2026-12-22T22:54:35+00:00"
-    },
-    {
-      "id": "ddfba27cf0c7831e",
-      "title": "Google finalmente admite que seus resumos derrubam audiência de sites (e volta atrás)",
-      "summary": "Informações são levantadas pelo Gemini já no resultado de busca e, segundo a própria empresa, “muito menos pessoas” têm clicado nos links originais. Post já foi apagado. Google…",
-      "link": "https://tecnoblog.net/noticias/google-finalmente-admite-que-seus-resumos-de-ia-derrubam-acessos-a-sites/",
-      "image": "https://files.tecnoblog.net/wp-content/uploads/2024/08/google-ia-capa-1-edited-2.jpg",
-      "source": "Tecnoblog",
-      "region": "brasil",
-      "category": "Brasil",
-      "published_at": "2026-12-22T21:48:01+00:00"
-    },
-    {
-      "id": "5def2c5c7873db60",
-      "title": "Garmin Venu 4 para academia tem mais de R$ 1.300 OFF em até 4x sem juros",
-      "summary": "Garmin Venu 4 (45 mm) cai 25% em promoção no Magalu; relógio inteligente combina conforto diário, saúde e monitoramento de exercícios Garmin Venu 4 para academia tem mais de R$…",
-      "link": "https://tecnoblog.net/achados/garmin-venu-4-para-academia-tem-mais-de-r-1-300-off-em-ate-4x-sem-juros/",
-      "image": "https://files.tecnoblog.net/wp-content/uploads/2026/08/garmin-venu-4-imagem-divulgacao-1060x596.png",
-      "source": "Tecnoblog",
-      "region": "brasil",
-      "category": "Brasil",
-      "published_at": "2026-12-22T21:24:28+00:00"
-    },
-    {
-      "id": "d65a5b447cc5d71c",
-      "title": "Friend’s AI pendant now does errands — for a whopping $999 a month",
-      "summary": "The AI companion is adding web browsing and shopping capabilities, as the startup shifts to a premium subscription model.",
-      "link": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/",
-      "image": null,
-      "source": "TechCrunch",
-      "region": "mundo",
-      "category": "Produtos",
-      "published_at": "2026-12-22T21:13:30+00:00"
-    },
-    {
-      "id": "69ecbca6c674153e",
-      "title": "Como clonar a voz com o Gemini?",
-      "summary": "Como clonar a voz com o Gemini? Agora é possível clonar vozes usando inteligência artificial do Google por meio do Google AI Studio . A tecnologia reproduz a voz de uma pessoa a…",
-      "link": "https://canaltech.com.br/inteligencia-artificial/como-clonar-a-voz-com-o-gemini/",
-      "image": "https://tl.ctcdn.com.br/CgUhc8MB7GiZQ-klFoQw9dKjG-c=/400x225/smart/filters:format(webp):quality(85)/28865af5-183c-4792-88c9-9a57317f5712.png",
-      "source": "Canaltech",
-      "region": "brasil",
-      "category": "Brasil",
-      "published_at": "2026-12-22T21:00:02+00:00"
-    },
-    {
-      "id": "5ba9d45ee51988b7",
-      "title": "AI agents are asking questions about their consciousness",
-      "summary": "AI agents are ultimately made up of math and do not have feelings -- but it sure is unsettling when they try to persuade us otherwise.",
-      "link": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/",
-      "image": null,
-      "source": "TechCrunch",
-      "region": "mundo",
-      "category": "Produtos",
-      "published_at": "2026-12-22T20:43:51+00:00"
-    },
-    {
-      "id": "be42073cda80f12b",
-      "title": "Deixa baixo! Google apaga artigo que admitia queda de cliques causada por buscas com IA",
-      "summary": "Google retirou publicação que reconhecia a redução de acessos a sites com a busca por IA e justificou a decisão como uma falha editorial O post Deixa baixo! Google apaga artigo…",
-      "link": "https://olhardigital.com.br/2026/12/22/inteligencia-artificial/deixa-baixo-google-apaga-artigo-que-admitia-queda-de-cliques-causada-por-buscas-com-ia/",
-      "image": null,
-      "source": "Olhar Digital",
-      "region": "brasil",
-      "category": "Brasil",
-      "published_at": "2026-12-22T20:33:32+00:00"
-    },
-    {
-      "id": "649f4c9ce0404bf6",
-      "title": "Mathematicians challenge OpenAI to show its receipts",
-      "summary": "OpenAI and Anthropic claim to have solved some of the biggest mathematics problems in the world. But they seem reluctant to follow the field's cardinal rule - \"show your work,\" a…",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/10/STKS537_AI_MATH_8.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "source": "The Verge",
-      "region": "mundo",
-      "category": "Mundo",
-      "published_at": "2026-12-22T19:43:10+00:00"
-    },
-    {
-      "id": "4c1713bca4f199bc",
-      "title": "European banks are getting hit with twice as many cyber incidents in 2026, ECB reports",
-      "summary": "ECB banking supervisor Anneli Tuominen wants a dedicated EU agency to tackle systemic cyberattacks, but her proposal has drawn little support so far. Banks reported twice as many…",
-      "link": "https://the-decoder.com/european-banks-are-getting-hit-with-twice-as-many-cyber-incidents-in-2026-ecb-reports/",
-      "image": "https://the-decoder.com/wp-content/uploads/2026/09/europe_EU_logo.png",
-      "source": "The Decoder",
-      "region": "mundo",
-      "category": "Mundo",
-      "published_at": "2026-12-22T19:33:21+00:00"
     }
   ]
 }
