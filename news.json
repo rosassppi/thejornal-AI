@@ -1,7 +1,18 @@
 {
-  "generated_at": "2026-12-24T22:29:52.212776+00:00",
+  "generated_at": "2026-12-25T04:42:49.194651+00:00",
   "total": 90,
   "items": [
+    {
+      "id": "7e12c791861cb19e",
+      "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
+      "summary": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship…",
+      "link": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
+      "image": null,
+      "source": "TechCrunch",
+      "region": "mundo",
+      "category": "Produtos",
+      "published_at": "2026-12-24T22:32:42+00:00"
+    },
     {
       "id": "ef8386c7db869627",
       "title": "O que é Vision AI Companion?",
@@ -980,17 +991,6 @@
       "region": "brasil",
       "category": "Brasil",
       "published_at": "2026-12-22T17:04:00+00:00"
-    },
-    {
-      "id": "39dd0d0f64d603fb",
-      "title": "Arma secreta da Motorola contra IA de Zuckerberg vaza antes do lançamento",
-      "summary": "Arma secreta da Motorola contra IA de Zuckerberg vaza antes do lançamento A Motorola pode ter encontrado uma forma diferente de disputar espaço com a Meta de Mark Zuckerberg na…",
-      "link": "https://canaltech.com.br/produtos/arma-secreta-da-motorola-contra-ia-de-zuckerberg-vaza-antes-do-lancamento/",
-      "image": "https://tl.ctcdn.com.br/06rGTFIJVSqz26RxAz3c6j3jyIw=/400x225/smart/filters:format(webp):quality(85)/b8c8980c-5d48-4720-8028-8b53de9ca273.jpeg",
-      "source": "Canaltech",
-      "region": "brasil",
-      "category": "Brasil",
-      "published_at": "2026-12-22T16:55:45+00:00"
     }
   ]
 }
