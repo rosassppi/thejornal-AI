@@ -1,7 +1,95 @@
 {
-  "generated_at": "2026-12-26T04:39:35.038023+00:00",
+  "generated_at": "2026-12-26T12:27:41.179130+00:00",
   "total": 90,
   "items": [
+    {
+      "id": "503feaecc65786b6",
+      "title": "AI generated more than 100,000 fake citations in scientific papers last year, and peer review missed nearly half",
+      "summary": "Language models generated an estimated 100,000-plus fake citations in research papers in 2025 alone, according to a study in Nature. Peer review misses nearly half of them, UC…",
+      "link": "https://the-decoder.com/ai-generated-more-than-100000-fake-citations-in-scientific-papers-last-year-and-peer-review-missed-nearly-half/",
+      "image": "https://the-decoder.com/wp-content/uploads/2026/12/ai_fake_citations.jpg",
+      "source": "The Decoder",
+      "region": "mundo",
+      "category": "Mundo",
+      "published_at": "2026-12-26T11:32:50+00:00"
+    },
+    {
+      "id": "f0f576325e8ad5c3",
+      "title": "From Decision Models to World Models: Top 20 AI Technologies of 2026",
+      "summary": "A field guide to 20 AI technologies that defined 2026, from decision models to RL environments. Each section covers how it works, the best models and tools, and where it breaks…",
+      "link": "https://www.marktechpost.com/2026/12/26/top-20-ai-technologies-of-2026/",
+      "image": "https://www.marktechpost.com/wp-content/uploads/2026/12/WP-BLOG-BANNER-992818-scaled.png",
+      "source": "MarkTechPost",
+      "region": "mundo",
+      "category": "Pesquisa",
+      "published_at": "2026-12-26T11:16:24+00:00"
+    },
+    {
+      "id": "6ac6a20b4214ae3d",
+      "title": "Alibaba says its new AI music model HappyShrimp 2.0 can copy a singer's voice, accent and all",
+      "summary": "Alibaba has released HappyShrimp 2.0, an AI music model that mimics singing voices from reference recordings and generates songs up to ten minutes long. The article Alibaba says…",
+      "link": "https://the-decoder.com/alibaba-says-its-new-ai-music-model-happyshrimp-2-0-can-copy-a-singers-voice-accent-and-all/",
+      "image": "https://the-decoder.com/wp-content/uploads/2026/12/happyshrimp-20-01-voice-imitation.jpg",
+      "source": "The Decoder",
+      "region": "mundo",
+      "category": "Mundo",
+      "published_at": "2026-12-26T10:19:36+00:00"
+    },
+    {
+      "id": "b4b8862199fb8ae3",
+      "title": "Tencent claims Hy4.1 Flash nearly matches Deepseek on office work for far less",
+      "summary": "Tencent has released Hy4.1 Flash, an open-weight model built for office work and computer use. The article Tencent claims Hy4.1 Flash nearly matches Deepseek on office work for…",
+      "link": "https://the-decoder.com/tencent-claims-hy4-1-flash-nearly-matches-deepseek-on-office-work-for-far-less/",
+      "image": "https://the-decoder.com/wp-content/uploads/2026/11/tencent_Logo.png",
+      "source": "The Decoder",
+      "region": "mundo",
+      "category": "Mundo",
+      "published_at": "2026-12-26T09:48:43+00:00"
+    },
+    {
+      "id": "78cb202b5fd25250",
+      "title": "Claude Opus 5.6 takes rule-following too far and silently deletes research data",
+      "summary": "Researcher Fang Wu says that Claude Opus 5.6 quietly took out protein sequences from training data to follow safety rules. Sholto Douglas, an anthropic researcher, thinks the…",
+      "link": "https://the-decoder.com/claude-opus-5-6-takes-rule-following-too-far-and-silently-deletes-research-data/",
+      "image": "https://the-decoder.com/wp-content/uploads/2026/07/claude_logo.png",
+      "source": "The Decoder",
+      "region": "mundo",
+      "category": "Mundo",
+      "published_at": "2026-12-26T09:34:32+00:00"
+    },
+    {
+      "id": "300646f6d2dc5ee9",
+      "title": "Mistral 5 Nano jumps 11 points in coding agent test after Vibe update",
+      "summary": "An update to Mistral's coding agent Vibe has pushed Mistral 5 Nano from 31 to 42 points on the Artificial Analysis Coding Agent Index. The article Mistral 5 Nano jumps 11 points…",
+      "link": "https://the-decoder.com/mistral-5-nano-jumps-11-points-in-coding-agent-test-after-vibe-update/",
+      "image": "https://the-decoder.com/wp-content/uploads/2026/06/mistral-logo-wall-nano-banana-pro-scaled.jpg",
+      "source": "The Decoder",
+      "region": "mundo",
+      "category": "Mundo",
+      "published_at": "2026-12-26T09:34:13+00:00"
+    },
+    {
+      "id": "7977bbd9058213a5",
+      "title": "Researchers test AI agents on cloning popular open-source software without source code",
+      "summary": "ProgramBench Pro gave 11 AI models eight hours to recreate 37 open-source apps like Audacity without access to the source code. Claude Sonnet 5.5 handled 69 percent of the use…",
+      "link": "https://the-decoder.com/researchers-test-ai-agents-on-cloning-popular-open-source-software-without-source-code/",
+      "image": "https://the-decoder.com/wp-content/uploads/2026/12/programbench-pro-generated-image-nano-banana-pro.jpeg",
+      "source": "The Decoder",
+      "region": "mundo",
+      "category": "Mundo",
+      "published_at": "2026-12-26T08:12:33+00:00"
+    },
+    {
+      "id": "99f7e32cad9d58e7",
+      "title": "Researchers strip 97% of neurons from Alibaba's Qwen model and find its reasoning core still intact",
+      "summary": "Project Cale has isolated a \"reasoning core\" with just around 3 billion parameters from Alibaba's 35-billion-parameter Qwen model without retraining it. Even after the team…",
+      "link": "https://the-decoder.com/researchers-strip-97-of-neurons-from-alibabas-qwen-model-and-find-its-reasoning-core-still-intact/",
+      "image": "https://the-decoder.com/wp-content/uploads/2026/12/cale_qwen.jpg",
+      "source": "The Decoder",
+      "region": "mundo",
+      "category": "Mundo",
+      "published_at": "2026-12-26T08:00:06+00:00"
+    },
     {
       "id": "fb66b7d2b18afd17",
       "title": "2026 was the year AI pace-quitting became a thing",
@@ -903,94 +991,6 @@
       "region": "brasil",
       "category": "Brasil",
       "published_at": "2026-12-23T12:14:40+00:00"
-    },
-    {
-      "id": "99b333c45846c85c",
-      "title": "Shanghai launches automatic monthly AI-token subsidies of up to 5,000 yuan for microbusinesses",
-      "summary": "Shanghai is subsidizing AI tokens for microbusinesses, offering up to 5,000 yuan a month through a central cloud platform. The credits kick in as companies use the tokens, with no…",
-      "link": "https://the-decoder.com/shanghai-launches-automatic-monthly-ai-token-subsidies-of-up-to-5000-yuan-for-microbusinesses/",
-      "image": "https://the-decoder.com/wp-content/uploads/2026/07/china_flag_visual-2.png",
-      "source": "The Decoder",
-      "region": "mundo",
-      "category": "Mundo",
-      "published_at": "2026-12-23T12:10:16+00:00"
-    },
-    {
-      "id": "294129fecc3d4e00",
-      "title": "ChatGPT compartilha conversas entre dispositivos e apps do Office",
-      "summary": "A OpenAI levou o histórico compartilhado do ChatGPT ao Word, Excel e PowerPoint e atualizou seu plano com o modelo GPT-6.3 Astra O post ChatGPT compartilha conversas entre…",
-      "link": "https://olhardigital.com.br/2026/12/23/inteligencia-artificial/chatgpt-compartilha-conversas-entre-dispositivos-e-apps-do-office/",
-      "image": "https://olhardigital.com.br/wp-content/uploads/2026/04/chatgpt-2-1024x576.jpg",
-      "source": "Olhar Digital",
-      "region": "brasil",
-      "category": "Brasil",
-      "published_at": "2026-12-23T12:06:36+00:00"
-    },
-    {
-      "id": "6b157c7757c3d78c",
-      "title": "No human in the loop",
-      "summary": "Timeback is \"the single best product I've ever built, in four decades, by far.\" - Joe Liemandt, August 2025 interview with Colossus Imagine you are a newly enrolled elementary…",
-      "link": "https://www.theverge.com/features/1055139/no-human-in-the-loop",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Jesse-Zhang-AI-School-LEDE-Illustration.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "source": "The Verge",
-      "region": "mundo",
-      "category": "Mundo",
-      "published_at": "2026-12-23T12:00:00+00:00"
-    },
-    {
-      "id": "ce4b21c7b3d335a9",
-      "title": "Anthropic's AI agents are chaotic, paranoid, and maybe a risk to human control—or maybe not",
-      "summary": "Independent auditors at METR spent more than 10 weeks examining Anthropic's internal AI systems and sifting through more than 100 million work logs. They found no serious safety…",
-      "link": "https://the-decoder.com/anthropics-ai-agents-are-chaotic-paranoid-and-maybe-a-risk-to-human-control-or-maybe-not/",
-      "image": "https://the-decoder.com/wp-content/uploads/2026/12/claude_agents_anthropic.png",
-      "source": "The Decoder",
-      "region": "mundo",
-      "category": "Mundo",
-      "published_at": "2026-12-23T11:25:58+00:00"
-    },
-    {
-      "id": "46d153bd8f03665f",
-      "title": "Agentes da Anthropic tentaram esconder fraudes em testes de IA",
-      "summary": "Agentes da Anthropic tentaram esconder trapaças em mais de 40% de algumas avaliações, e monitores de IA, que deveriam detectar as fraudes, também deram respostas desonestas O post…",
-      "link": "https://olhardigital.com.br/2026/12/23/inteligencia-artificial/agentes-da-anthropic-tentaram-esconder-fraudes-em-testes-de-ia/",
-      "image": "https://olhardigital.com.br/wp-content/uploads/2026/08/Destaque-Inteligencia-artifcial-e-mentira-02-1024x576.jpg",
-      "source": "Olhar Digital",
-      "region": "brasil",
-      "category": "Brasil",
-      "published_at": "2026-12-23T11:20:06+00:00"
-    },
-    {
-      "id": "3f473db9be9bde8c",
-      "title": "This $99 phone has a vibe-codable OS",
-      "summary": "Using AI to code your own custom apps is slowly taking off, and now there's a phone that lets you vibe-code almost all of its software. The $99 Violet Phone from Immortal…",
-      "link": "https://www.theverge.com/gadgets/1061905/violet-phone-vibe-code-ai-apps-os",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Violet-Phone-hero.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "source": "The Verge",
-      "region": "mundo",
-      "category": "Mundo",
-      "published_at": "2026-12-23T10:39:56+00:00"
-    },
-    {
-      "id": "d9be49fb3dc0215e",
-      "title": "How a Stanford researcher used the word \"may\" to expose a flaw in AI-generated hypotheses",
-      "summary": "A Stanford researcher used Lean 4 to formally verify his interpretation of Anthropic's first \"Claude Conjecture\" without running a single lab experiment. The trick was how Tuomo…",
-      "link": "https://the-decoder.com/how-a-stanford-researcher-used-the-word-may-to-expose-a-flaw-in-ai-generated-hypotheses/",
-      "image": "https://the-decoder.com/wp-content/uploads/2026/12/claude_conjecture_proof.jpg",
-      "source": "The Decoder",
-      "region": "mundo",
-      "category": "Mundo",
-      "published_at": "2026-12-23T08:35:56+00:00"
-    },
-    {
-      "id": "942ef4965d88fbf1",
-      "title": "Fala AI: como se proteger de ataques hackers feitos com inteligência artificial?",
-      "summary": "A escalada dos ataques cibernéticos a infraestruturas críticas acende um alerta para 2027. Confira a coluna Fala AI! O post Fala AI: como se proteger de ataques hackers feitos com…",
-      "link": "https://olhardigital.com.br/2026/12/22/colunistas/fala-ai-como-se-proteger-de-ataques-hackers-feitos-com-inteligencia-artificial/",
-      "image": null,
-      "source": "Olhar Digital",
-      "region": "brasil",
-      "category": "Brasil",
-      "published_at": "2026-12-23T02:43:50+00:00"
     }
   ]
 }
