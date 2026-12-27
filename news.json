@@ -1,7 +1,117 @@
 {
-  "generated_at": "2026-12-27T12:41:19.224605+00:00",
+  "generated_at": "2026-12-27T21:53:36.174400+00:00",
   "total": 90,
   "items": [
+    {
+      "id": "e2d72d0412c580e3",
+      "title": "From Full-Duplex Models to Voice Computer Use: Top 12 Voice AI Technologies of 2026",
+      "summary": "A field guide to 12 voice AI technologies that defined 2026, from full-duplex models to deepfake detection. Each section covers how it works, the best tools and where it breaks…",
+      "link": "https://www.marktechpost.com/2026/12/27/top-12-voice-ai-technologies-of-2026/",
+      "image": "https://www.marktechpost.com/wp-content/uploads/2026/12/voice-ai-technologies-2026-01-full-duplex-voice-models-150x150.png",
+      "source": "MarkTechPost",
+      "region": "mundo",
+      "category": "Pesquisa",
+      "published_at": "2026-12-27T21:30:22+00:00"
+    },
+    {
+      "id": "5677e413727ce4aa",
+      "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+      "summary": "It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety.",
+      "link": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
+      "image": null,
+      "source": "TechCrunch",
+      "region": "mundo",
+      "category": "Produtos",
+      "published_at": "2026-12-27T19:32:22+00:00"
+    },
+    {
+      "id": "7822a5ddff5fb024",
+      "title": "Gemini ganha bloqueios contra tentativas de quebrar criptografia",
+      "summary": "Google atualiza regras de uso e implementa barreiras nos modelos Carbon e Neon para impedir aplicações que comprometam sistemas de criptografia O post Gemini ganha bloqueios…",
+      "link": "https://olhardigital.com.br/2026/12/27/inteligencia-artificial/gemini-ganha-bloqueios-contra-tentativas-de-quebrar-criptografia/",
+      "image": null,
+      "source": "Olhar Digital",
+      "region": "brasil",
+      "category": "Brasil",
+      "published_at": "2026-12-27T19:00:18+00:00"
+    },
+    {
+      "id": "7793c1a81ba60c99",
+      "title": "Google Deepmind rolls out new safeguards to stop Gemini from helping break encryption",
+      "summary": "Google Deepmind is rolling out new safeguards for its latest Gemini models, Carbon and Neon, and plans to update its usage policy. The company says AI is increasing the risk of…",
+      "link": "https://the-decoder.com/google-deepmind-rolls-out-new-safeguards-to-stop-gemini-from-helping-break-encryption/",
+      "image": "https://the-decoder.com/wp-content/uploads/2025/05/google_gemini_logo_variations-2.png",
+      "source": "The Decoder",
+      "region": "mundo",
+      "category": "Mundo",
+      "published_at": "2026-12-27T18:35:03+00:00"
+    },
+    {
+      "id": "4c41321d54f5991e",
+      "title": "A Apple adiou dois recursos de IA do Apple Watch por privacidade",
+      "summary": "Entenda o contraste entre a IA individual da Apple e o avanço de agentes corporativos de Google, Microsoft e OpenAI nas empresas O post A Apple adiou dois recursos de IA do Apple…",
+      "link": "https://olhardigital.com.br/2026/12/27/inteligencia-artificial/a-apple-adiou-dois-recursos-de-ia-do-apple-watch-por-privacidade/",
+      "image": "https://olhardigital.com.br/wp-content/uploads/2026/10/siri-ai-1024x683.jpg",
+      "source": "Olhar Digital",
+      "region": "brasil",
+      "category": "Brasil",
+      "published_at": "2026-12-27T17:38:32+00:00"
+    },
+    {
+      "id": "feac6f0f4d6c1a52",
+      "title": "Asia-Pacific ends 2026 on high cyber alert",
+      "summary": "Asia ends 2026 on high cyber alert as a suspected AI-assisted attack hits China’s payment sector and a string of data breaches puts millions of people’s personal information at…",
+      "link": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
+      "image": null,
+      "source": "TechCrunch",
+      "region": "mundo",
+      "category": "Produtos",
+      "published_at": "2026-12-27T17:00:00+00:00"
+    },
+    {
+      "id": "3453d2bbf7a6d217",
+      "title": "Hackers da Coreia do Norte usaram ChatGPT e Gemini em golpes com criptomoedas",
+      "summary": "Investigação identificou como hackers norte-coreanos usaram Gemini, ChatGPT e outras IAs para aplicar golpes e roubar criptomoedas O post Hackers da Coreia do Norte usaram ChatGPT…",
+      "link": "https://olhardigital.com.br/2026/12/27/seguranca/hackers-da-coreia-do-norte-usaram-chatgpt-e-gemini-em-golpes-com-criptomoedas/",
+      "image": "https://olhardigital.com.br/wp-content/uploads/2021/02/David-Carillet.Shutterstock.jpg",
+      "source": "Olhar Digital",
+      "region": "brasil",
+      "category": "Brasil",
+      "published_at": "2026-12-27T16:53:57+00:00"
+    },
+    {
+      "id": "39c77ffcabe2e983",
+      "title": "Smartwatches em promoção: veja uma seleção de relógios inteligentes para não perder",
+      "summary": "Os smartwatches deixaram de ser luxo e viraram companheiros do dia a dia — e o melhor é que existem ótimas opções disponíveis agora mesmo com condições atrativas na Amazon…",
+      "link": "https://olhardigital.com.br/2026/12/27/reviews/smartwatches-em-promocao-veja-uma-selecao-de-relogios-inteligentes-para-nao-perder/",
+      "image": "https://m.media-amazon.com/images/I/31+UUSyz9uL._SL500_.jpg",
+      "source": "Olhar Digital",
+      "region": "brasil",
+      "category": "Brasil",
+      "published_at": "2026-12-27T15:40:00+00:00"
+    },
+    {
+      "id": "0423897a2e9de5e0",
+      "title": "AI models think GPT-6.2 Astra is hilarious, humans don't",
+      "summary": "In a Mercor study, GPT-6.2 Astra lost to human finalists in The New Yorker's cartoon caption contest 74 percent of the time. AI models tended to have the edge in originality and…",
+      "link": "https://the-decoder.com/ai-models-think-gpt-6-2-astra-is-hilarious-humans-dont/",
+      "image": "https://the-decoder.com/wp-content/uploads/2026/12/neural_networks_humor.png",
+      "source": "The Decoder",
+      "region": "mundo",
+      "category": "Mundo",
+      "published_at": "2026-12-27T15:09:44+00:00"
+    },
+    {
+      "id": "29fec0608e70a8bf",
+      "title": "\"Poisonless Poisoning\" lets researchers plant backdoors in AI models with tiny tweaks to training prompts",
+      "summary": "Researchers at Truthful AI and UC Berkeley manipulated language models like Llama-3.1 by making tiny changes to user questions without touching a single answer in the training…",
+      "link": "https://the-decoder.com/poisonless-poisoning-lets-researchers-plant-backdoors-in-ai-models-with-tiny-tweaks-to-training-prompts/",
+      "image": "https://the-decoder.com/wp-content/uploads/2026/12/poisonless_poisoning.jpg",
+      "source": "The Decoder",
+      "region": "mundo",
+      "category": "Mundo",
+      "published_at": "2026-12-27T14:19:17+00:00"
+    },
     {
       "id": "5abeaab08293e404",
       "title": "Meet Superintelligence 1: A 72.9M Reasoning Model",
@@ -881,116 +991,6 @@
       "region": "brasil",
       "category": "Brasil",
       "published_at": "2026-12-23T20:03:00+00:00"
-    },
-    {
-      "id": "b831e0d0c82a09da",
-      "title": "Hora de economizar: impressoras em promoção na Amazon para você aproveitar agora",
-      "summary": "Se você está pensando em renovar a impressora de casa ou do escritório, este é um bom momento para pesquisar. Reunimos cinco opções de impressoras multifuncionais em oferta na…",
-      "link": "https://olhardigital.com.br/2026/12/23/reviews/hora-de-economizar-impressoras-em-promocao-na-amazon-para-voce-aproveitar-agora/",
-      "image": "https://m.media-amazon.com/images/I/31MUkJ9kGrL._SL500_.jpg",
-      "source": "Olhar Digital",
-      "region": "brasil",
-      "category": "Brasil",
-      "published_at": "2026-12-23T19:52:15+00:00"
-    },
-    {
-      "id": "859975a8f79de125",
-      "title": "Restrições dos EUA a chips avançados da Nvidia enfrentam obstáculos",
-      "summary": "Restrições a chips de IA colocam Malásia e Singapura diante do desafio de fiscalizar o acesso da China à tecnologia O post Restrições dos EUA a chips avançados da Nvidia enfrentam…",
-      "link": "https://olhardigital.com.br/2026/12/23/inteligencia-artificial/restricoes-dos-eua-a-chips-avancados-da-nvidia-enfrentam-obstaculos/",
-      "image": "https://olhardigital.com.br/wp-content/uploads/2026/12/nvidia-6-1024x682.jpg",
-      "source": "Olhar Digital",
-      "region": "brasil",
-      "category": "Brasil",
-      "published_at": "2026-12-23T18:56:42+00:00"
-    },
-    {
-      "id": "0b064ee74d93b6c6",
-      "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
-      "summary": "Anthropic, the first publicly traded AI company, is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from…",
-      "link": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
-      "image": null,
-      "source": "TechCrunch",
-      "region": "mundo",
-      "category": "Produtos",
-      "published_at": "2026-12-23T18:51:10+00:00"
-    },
-    {
-      "id": "4f275fc5f44740dd",
-      "title": "Governo lança plataforma gratuita para encontrar editais de pesquisa",
-      "summary": "Ferramenta usa IA para cruzar o perfil acadêmico de pesquisadores com chamadas de financiamento. Governo lança plataforma gratuita para encontrar editais de pesquisa",
-      "link": "https://tecnoblog.net/noticias/governo-lanca-plataforma-gratuita-para-encontrar-editais-de-pesquisa/",
-      "image": "https://files.tecnoblog.net/wp-content/uploads/2025/07/tbr-lgpd-02-1060x596.png",
-      "source": "Tecnoblog",
-      "region": "brasil",
-      "category": "Brasil",
-      "published_at": "2026-12-23T18:36:35+00:00"
-    },
-    {
-      "id": "0c03e5f7c0aca42b",
-      "title": "\"Avoid Americanisms\": Drowning in AI complaints, UK judge suggests better prompts",
-      "summary": "Without good prompts, AI writes too many words too quickly.",
-      "link": "https://arstechnica.com/ai/2026/12/avoid-americanisms-drowning-in-ai-complaints-uk-judge-suggests-better-prompts/",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2307262680-500x500-1798048689.jpg",
-      "source": "Ars Technica",
-      "region": "mundo",
-      "category": "Mundo",
-      "published_at": "2026-12-23T18:30:32+00:00"
-    },
-    {
-      "id": "1cc0345fc45a9f5e",
-      "title": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
-      "summary": "Palo Alto Networks said the purchase will help organizations patch security flaws before AI attackers can exploit them.",
-      "link": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/",
-      "image": null,
-      "source": "TechCrunch",
-      "region": "mundo",
-      "category": "Produtos",
-      "published_at": "2026-12-23T18:12:10+00:00"
-    },
-    {
-      "id": "4c1402b25610c2a5",
-      "title": "Não sabe qual carro comprar? IA gratuita ajuda na escolha",
-      "summary": "Não sabe qual carro comprar? IA gratuita ajuda na escolha Escolher um carro novo ficou mais complicado com tantas marcas, tecnologias e opções de motorização. Para ajudar nessa…",
-      "link": "https://canaltech.com.br/carros/nao-sabe-qual-carro-comprar-ia-gratuita-ajuda-na-escolha/",
-      "image": "https://tl.ctcdn.com.br/IvTQfC_1lxD6p1HfUQGzlUG0jIA=/400x225/smart/filters:format(webp):quality(85)/0902ef40-360f-449f-9fdd-fc2cfeeb9f4c.jpg",
-      "source": "Canaltech",
-      "region": "brasil",
-      "category": "Brasil",
-      "published_at": "2026-12-23T17:57:00+00:00"
-    },
-    {
-      "id": "9513759ff05abd85",
-      "title": "Sony pode usar IA para antecipar comandos no PlayStation",
-      "summary": "Pedido de patente descreve controle capaz de enviar comandos ao console antes de o jogador terminar de apertar um botão. Ideia seria reduzir o tempo de resposta. Sony pode usar IA…",
-      "link": "https://tecnoblog.net/noticias/sony-pode-usar-ia-para-antecipar-comandos-no-playstation/",
-      "image": "https://files.tecnoblog.net/wp-content/uploads/2020/12/comprar-jogos-ps5-1060x596.jpg",
-      "source": "Tecnoblog",
-      "region": "brasil",
-      "category": "Brasil",
-      "published_at": "2026-12-23T17:56:29+00:00"
-    },
-    {
-      "id": "f3dfeb78785951eb",
-      "title": "Chip crunch expected to worsen in 2027 as Trump warns of “large-scale trade war”",
-      "summary": "Feared China crackdown on rare earths could slow chip production globally.",
-      "link": "https://arstechnica.com/tech-policy/2026/12/chip-crunch-expected-to-worsen-in-2027-as-trump-warns-of-large-scale-trade-war/",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2170149237-500x500-1798041046.jpg",
-      "source": "Ars Technica",
-      "region": "mundo",
-      "category": "Mundo",
-      "published_at": "2026-12-23T17:22:03+00:00"
-    },
-    {
-      "id": "a04b944b7d212d5a",
-      "title": "See the data behind our investigation of deaths at the border",
-      "summary": "Our investigation into why people are dying where some of the country’s most advanced surveillance technology watches the US-Mexico border meant we worked with lots of data. Now…",
-      "link": "https://www.technologyreview.com/2026/12/23/1154595/see-the-data-behind-our-investigation-of-deaths-at-the-border/",
-      "image": null,
-      "source": "MIT Tech Review",
-      "region": "mundo",
-      "category": "Pesquisa",
-      "published_at": "2026-12-23T17:00:00+00:00"
     }
   ]
 }
