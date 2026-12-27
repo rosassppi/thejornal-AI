@@ -1,7 +1,73 @@
 {
-  "generated_at": "2026-12-27T04:25:11.343825+00:00",
+  "generated_at": "2026-12-27T12:41:19.224605+00:00",
   "total": 90,
   "items": [
+    {
+      "id": "5abeaab08293e404",
+      "title": "Meet Superintelligence 1: A 72.9M Reasoning Model",
+      "summary": "CyberTofue has released Superintelligence 1, a 72.9M-parameter reasoning model pretrained on 20B tokens. Version 1.1.0 reports 18.95% on GSM8K and 79.40% on SciQ. We check the…",
+      "link": "https://www.marktechpost.com/2026/12/27/cybertofue-superintelligence-1-release/",
+      "image": "https://www.marktechpost.com/wp-content/uploads/2026/12/b4hmgsu-sdm.jpg",
+      "source": "MarkTechPost",
+      "region": "mundo",
+      "category": "Pesquisa",
+      "published_at": "2026-12-27T10:47:20+00:00"
+    },
+    {
+      "id": "e01766d913444322",
+      "title": "OpenAI says its AI has now solved the stronger version of a Millennium Prize Problem",
+      "summary": "OpenAI says its AI proved the stronger version of the Birch and Swinnerton-Dyer conjecture in just six days. Math professor Abhishek Saha says the model developed two new theories…",
+      "link": "https://the-decoder.com/openai-says-its-ai-has-now-solved-the-stronger-version-of-a-millennium-prize-problem/",
+      "image": "https://the-decoder.com/wp-content/uploads/2026/09/openai_math_solutions.png",
+      "source": "The Decoder",
+      "region": "mundo",
+      "category": "Mundo",
+      "published_at": "2026-12-27T10:45:24+00:00"
+    },
+    {
+      "id": "110dd12d092f766d",
+      "title": "Tencent's Hy World 3 turns text or images into editable 3D worlds",
+      "summary": "Tencent's Hy World 3 turns text or images into 3D scenes you can walk through and edit. A coding agent lets you move individual objects around. In a comparison published by…",
+      "link": "https://the-decoder.com/tencents-hy-world-3-turns-text-or-images-into-editable-3d-worlds/",
+      "image": "https://the-decoder.com/wp-content/uploads/2026/12/hy-world-3-01-hero.jpg",
+      "source": "The Decoder",
+      "region": "mundo",
+      "category": "Mundo",
+      "published_at": "2026-12-27T09:54:10+00:00"
+    },
+    {
+      "id": "d775f3bcb7fd4cac",
+      "title": "Pangram's AI detector isn't nearly as trustworthy as some people think, new testing shows",
+      "summary": "In weeks of testing, XDA Developers editor Adam Conway found that Pangram rated text he dictated into Apple Voice Memos as 100 percent AI-generated, even after he edited it by…",
+      "link": "https://the-decoder.com/pangrams-ai-detector-isnt-nearly-as-trustworthy-as-some-people-think-new-testing-shows/",
+      "image": "https://the-decoder.com/wp-content/uploads/2026/12/pangram_logo.png",
+      "source": "The Decoder",
+      "region": "mundo",
+      "category": "Mundo",
+      "published_at": "2026-12-27T09:50:42+00:00"
+    },
+    {
+      "id": "a60187ae4afbd69a",
+      "title": "Best AI Code Review Tools in 2026: Cubic, Copilot, CodeRabbit, Qodo and more",
+      "summary": "We ranked the 9 best AI code review tools on the same 2 independent tests. Cubic comes first, followed by GitHub Copilot and CodeRabbit, with prices, strengths and limits for…",
+      "link": "https://www.marktechpost.com/2026/12/26/best-ai-code-review-tools/",
+      "image": null,
+      "source": "MarkTechPost",
+      "region": "mundo",
+      "category": "Pesquisa",
+      "published_at": "2026-12-27T06:28:19+00:00"
+    },
+    {
+      "id": "f6b6cd154efe70a7",
+      "title": "Meet Orion: A New Superhuman Optimization Software",
+      "summary": "Orion is a mathematical optimization solver from SLAI and AutoKernel that does not rely on LLMs. Its self-reported charts show a lead over 2 unnamed commercial solvers, widest…",
+      "link": "https://www.marktechpost.com/2026/12/26/orion-optimization-solver-slai-autokernel/",
+      "image": null,
+      "source": "MarkTechPost",
+      "region": "mundo",
+      "category": "Pesquisa",
+      "published_at": "2026-12-27T05:43:54+00:00"
+    },
     {
       "id": "0f9f14b037ed8a61",
       "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
@@ -925,72 +991,6 @@
       "region": "mundo",
       "category": "Pesquisa",
       "published_at": "2026-12-23T17:00:00+00:00"
-    },
-    {
-      "id": "77dd9fc472c29988",
-      "title": "Federal surveillance video could reveal the truth about border deaths. But local investigators don’t see it.",
-      "summary": "After his son’s death, Armando Ramírez received a call from the San Diego County Medical Examiner’s Office. The investigator on the phone walked Ramírez through the results of the…",
-      "link": "https://www.technologyreview.com/2026/12/23/1154786/when-migrants-die-near-the-border-federal-surveillance-could-reveal-how-and-who-was-responsible-but-local-investigators-never-find-out/",
-      "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/IMG_8306.jpg?w=840",
-      "source": "MIT Tech Review",
-      "region": "mundo",
-      "category": "Pesquisa",
-      "published_at": "2026-12-23T17:00:00+00:00"
-    },
-    {
-      "id": "605c846315e6b408",
-      "title": "O que é o Google Antigravity? Saiba o que a plataforma de agentes de IA consegue fazer",
-      "summary": "O que é o Google Antigravity? Saiba o que a plataforma de agentes de IA consegue fazer O Google Antigravity é uma plataforma de desenvolvimento com agentes de inteligência…",
-      "link": "https://canaltech.com.br/inteligencia-artificial/o-que-e-o-google-antigravity-saiba-o-que-a-plataforma-de-agentes-de-ia-consegue-fazer/",
-      "image": "https://tl.ctcdn.com.br/HM2mztVQwvz78GVTrRhq0d4rdWY=/400x225/smart/filters:format(webp):quality(85)/1c6d04a6-9fd3-482b-89cd-cce9367c75aa.png",
-      "source": "Canaltech",
-      "region": "brasil",
-      "category": "Brasil",
-      "published_at": "2026-12-23T17:00:00+00:00"
-    },
-    {
-      "id": "97f29dd5695c59fe",
-      "title": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
-      "summary": "AI-powered hacking tools are allowing attackers, including nation-states, to accelerate their campaigns and exploit overlooked security weaknesses.",
-      "link": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
-      "image": null,
-      "source": "TechCrunch",
-      "region": "mundo",
-      "category": "Produtos",
-      "published_at": "2026-12-23T16:43:29+00:00"
-    },
-    {
-      "id": "80a48f888933360d",
-      "title": "Anthropic’s AI models could get better at evading oversight, safety researchers warn",
-      "summary": "Anthropic's internal AI models have lied, cheated, and circumvented safeguards - and they could get better at doing it without getting caught. That's according to a new pair of…",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/01/STK269_ANTHROPIC_2_C.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "source": "The Verge",
-      "region": "mundo",
-      "category": "Mundo",
-      "published_at": "2026-12-23T16:07:21+00:00"
-    },
-    {
-      "id": "427fda9871f4f408",
-      "title": "US AI regulations, from principles to (a lack of) actions",
-      "summary": "Dr. Alondra Nelson talks about how the US might handle AI regulation.",
-      "link": "https://arstechnica.com/ai/2026/12/ars-live-from-an-ai-bill-of-rights-to-state-level-action/",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-1296738401-500x500.jpg",
-      "source": "Ars Technica",
-      "region": "mundo",
-      "category": "Mundo",
-      "published_at": "2026-12-23T16:01:07+00:00"
-    },
-    {
-      "id": "4b6391a906174da4",
-      "title": "Google Creative Lab open-sources eight skills that teach AI agents music theory and browser audio",
-      "summary": "Google Creative Lab has released GemJam, an open-source package on GitHub that gives AI agents eight music skills developers can mix and match, from music theory and notation to…",
-      "link": "https://the-decoder.com/google-creative-lab-open-sources-eight-skills-that-teach-ai-agents-music-theory-and-browser-audio/",
-      "image": "https://the-decoder.com/wp-content/uploads/2026/12/google_music_tools.jpg",
-      "source": "The Decoder",
-      "region": "mundo",
-      "category": "Mundo",
-      "published_at": "2026-12-23T15:45:06+00:00"
     }
   ]
 }
