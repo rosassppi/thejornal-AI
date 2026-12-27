@@ -1,7 +1,18 @@
 {
-  "generated_at": "2026-12-26T21:24:02.004796+00:00",
+  "generated_at": "2026-12-27T04:25:11.343825+00:00",
   "total": 90,
   "items": [
+    {
+      "id": "0f9f14b037ed8a61",
+      "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
+      "summary": "vEen before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five…",
+      "link": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
+      "image": null,
+      "source": "TechCrunch",
+      "region": "mundo",
+      "category": "Produtos",
+      "published_at": "2026-12-26T21:30:32+00:00"
+    },
     {
       "id": "15658ad5c8ee7cea",
       "title": "Como a multitarefa digital está esgotando o cérebro humano",
@@ -59,8 +70,8 @@
     },
     {
       "id": "577505307624db33",
-      "title": "7 coisas acessíveis uma casa comum em inteligente sem reforma",
-      "summary": "7 coisas acessíveis uma casa comum em inteligente sem reforma Transformar uma casa comum em inteligente pode ser mais fácil do que parece. Com alguns aparelhos simples, é possível…",
+      "title": "7 coisas acessíveis para transformar uma casa comum em inteligente sem reforma",
+      "summary": "7 coisas acessíveis para transformar uma casa comum em inteligente sem reforma Transformar uma casa comum em inteligente pode ser mais fácil do que parece. Com alguns aparelhos…",
       "link": "https://canaltech.com.br/casa-conectada/7-coisas-acessiveis-uma-casa-comum-em-inteligente-sem-reforma/",
       "image": "https://tl.ctcdn.com.br/kLUZB6_FlZLWpda8-kfQZNtqAJU=/400x225/smart/filters:format(webp):quality(85)/9a09ca8f-4c76-43c4-9667-9d32ca645f2e.jpeg",
       "source": "Canaltech",
@@ -980,17 +991,6 @@
       "region": "mundo",
       "category": "Mundo",
       "published_at": "2026-12-23T15:45:06+00:00"
-    },
-    {
-      "id": "3f382ff32a869118",
-      "title": "Google admite que IA reduz acessos a sites e depois apaga post",
-      "summary": "Google admite que IA reduz acessos a sites e depois apaga post O Google reconheceu que a I A integrada à busca reduz cliques e acessos aos sites que produziram o conteúdo original…",
-      "link": "https://canaltech.com.br/internet-e-redes-sociais/google-admite-que-ia-reduz-acessos-a-sites-e-depois-apaga-post/",
-      "image": "https://tl.ctcdn.com.br/4zf_iPhQYkPoPIrcn5nHLCnoa24=/400x225/smart/filters:format(webp):quality(85)/fe7ef97f-ed2e-4bb4-ad62-c5c865c3a24f.jpeg",
-      "source": "Canaltech",
-      "region": "brasil",
-      "category": "Brasil",
-      "published_at": "2026-12-23T15:40:00+00:00"
     }
   ]
 }
