@@ -1,7 +1,150 @@
 {
-  "generated_at": "2026-12-29T01:29:44.648872+00:00",
+  "generated_at": "2026-12-29T14:34:24.969031+00:00",
   "total": 90,
   "items": [
+    {
+      "id": "533608dc86fa9615",
+      "title": "Fone que grava e transcreve conversas com IA é homologado no Brasil",
+      "summary": "Nothing Ear (Note) consegue gravar reuniões mesmo sem o celular por perto. Fone que grava e transcreve conversas com IA é homologado no Brasil",
+      "link": "https://tecnoblog.net/noticias/fone-que-grava-e-transcreve-conversas-com-ia-e-homologado-no-brasil/",
+      "image": "https://files.tecnoblog.net/wp-content/uploads/2026/12/377-introducing-ear-note-1-edited-1060x596.jpeg",
+      "source": "Tecnoblog",
+      "region": "brasil",
+      "category": "Brasil",
+      "published_at": "2026-12-29T14:10:24+00:00"
+    },
+    {
+      "id": "4a1edeff793ec7cb",
+      "title": "Anthropic apologizes for secretly collecting Claude users' device data and says it's deleting it",
+      "summary": "After a backlash over a hidden testing module called \"Umber Finch,\" Anthropic is deleting the data it collected. The company says the code it quietly added to Claude Desktop to…",
+      "link": "https://the-decoder.com/anthropic-apologizes-for-secretly-collecting-claude-users-device-data-and-says-its-deleting-it/",
+      "image": "https://the-decoder.com/wp-content/uploads/2026/12/claude_kraken_2.jpeg",
+      "source": "The Decoder",
+      "region": "mundo",
+      "category": "Mundo",
+      "published_at": "2026-12-29T14:02:07+00:00"
+    },
+    {
+      "id": "410813efb31a7a33",
+      "title": "PlayStation has been training AI on your personal data for months",
+      "summary": "Sony may have been using personal data it automatically collects from PlayStation accounts to train its AI systems for the last few months despite informing users of the change…",
+      "link": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/22509875/acastro_210511_1777_psRestock_0006.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "source": "The Verge",
+      "region": "mundo",
+      "category": "Mundo",
+      "published_at": "2026-12-29T13:57:14+00:00"
+    },
+    {
+      "id": "b693adb911cd1e4f",
+      "title": "Claude’s office suite is a logical step toward workplace slopification",
+      "summary": "Claude's version of Google Docs makes perfect sense. If you spend a lot of time with Claude at work, and I know people who do, then why not have a handy place to build shareable…",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Screenshot-2026-12-22-at-11.13.22-AM.png?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "source": "The Verge",
+      "region": "mundo",
+      "category": "Mundo",
+      "published_at": "2026-12-29T13:00:00+00:00"
+    },
+    {
+      "id": "4ba18e54e15e3f2b",
+      "title": "A guide to Congress’ big plans for Big Tech",
+      "summary": "Democrats talked a big game in the 2026 midterm elections about Big Tech and AI regulation. Come January 3rd, they'll get a chance to put those plans into action. The election was…",
+      "link": "https://www.theverge.com/policy/1062287/democrats-congress-tech-policy-ai-data-centers",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/268915_What_will_Democrats_actually_do_about_AI_CVirginia.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "source": "The Verge",
+      "region": "mundo",
+      "category": "Mundo",
+      "published_at": "2026-12-29T13:00:00+00:00"
+    },
+    {
+      "id": "f66299660adcc0d7",
+      "title": "App do Claude tinha ferramenta oculta que coletava dados do PC dos usuários",
+      "summary": "App do Claude tinha ferramenta oculta que coletava dados do PC dos usuários A Anthropic confirmou que o aplicativo do Claude para computadores contava com uma ferramenta oculta…",
+      "link": "https://canaltech.com.br/inteligencia-artificial/app-do-claude-tinha-ferramenta-oculta-que-coletava-dados-do-pc-dos-usuarios/",
+      "image": "https://tl.ctcdn.com.br/muoZYJ5ToErO4w24zGl-bc0T3hc=/400x225/smart/filters:format(webp):quality(85)/631ba3dc-0bf7-4a0b-84f6-a4508917b45e.png",
+      "source": "Canaltech",
+      "region": "brasil",
+      "category": "Brasil",
+      "published_at": "2026-12-29T12:34:00+00:00"
+    },
+    {
+      "id": "5f7be6b405c87c77",
+      "title": "Anthropic removes Claude feature that silently scanned your devices",
+      "summary": "Anthropic has removed an intrusive module from the Claude Desktop app that was used to silently gather information about some users' devices, following backlash that described the…",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/STKB364_CLAUDE_2_C_96d15c-3.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "source": "The Verge",
+      "region": "mundo",
+      "category": "Mundo",
+      "published_at": "2026-12-29T11:11:29+00:00"
+    },
+    {
+      "id": "57147ff016be62ce",
+      "title": "OpenAI prioritizes revenue and efficiency over user growth ahead of its planned IPO",
+      "summary": "OpenAI is telling employees to prioritize revenue over user growth as it targets an IPO in the first half of 2027, according to the Financial Times. President Greg Brockman is…",
+      "link": "https://the-decoder.com/openai-prioritizes-revenue-and-efficiency-over-user-growth-ahead-of-its-planned-ipo/",
+      "image": "https://the-decoder.com/wp-content/uploads/2026/07/openai_logo_large_right.png",
+      "source": "The Decoder",
+      "region": "mundo",
+      "category": "Mundo",
+      "published_at": "2026-12-29T11:00:10+00:00"
+    },
+    {
+      "id": "5a4cf7bf7c587712",
+      "title": "A IA já prevê o clima extremo?",
+      "summary": "A IA já prevê o clima extremo? A inteligência artificial já faz parte do nosso cotidiano. Ela ajuda a redigir textos, organiza rotinas, acelera descobertas na medicina e redefine…",
+      "link": "https://canaltech.com.br/inteligencia-artificial/a-ia-ja-preve-o-clima-extremo/",
+      "image": "https://tl.ctcdn.com.br/DGSKWi0FRsr_3Xw2g6tAFwNZ2WI=/400x225/smart/filters:format(webp):quality(85)/346aaf96-a2db-4402-88c2-5989a7cc8e09.png",
+      "source": "Canaltech",
+      "region": "brasil",
+      "category": "Brasil",
+      "published_at": "2026-12-29T11:00:03+00:00"
+    },
+    {
+      "id": "15666556da833a73",
+      "title": "AI coding agents work better and cheaper when you fire their boss, Microsoft tests suggest",
+      "summary": "Microsoft researchers let AI agents code without a boss. With an approach called SMAT, any agent can recruit a teammate as soon as it spots a gap. Using GPT-6.2 Sol, the flexible…",
+      "link": "https://the-decoder.com/ai-coding-agents-work-better-and-cheaper-when-you-fire-their-boss-microsoft-tests-suggest/",
+      "image": "https://the-decoder.com/wp-content/uploads/2026/12/smat-01-hero.jpg",
+      "source": "The Decoder",
+      "region": "mundo",
+      "category": "Mundo",
+      "published_at": "2026-12-29T10:16:13+00:00"
+    },
+    {
+      "id": "0f41ec751af48f74",
+      "title": "Amazon's Health AI points out potential security flaws in its own code",
+      "summary": "Rein Security says it used plain English to get Amazon's health assistant to describe its code and flag a potential risk to patient data. Amazon says the researchers overstated…",
+      "link": "https://the-decoder.com/amazons-health-ai-points-out-potential-security-flaws-in-its-own-code/",
+      "image": "https://the-decoder.com/wp-content/uploads/2026/07/amazon_logo.png",
+      "source": "The Decoder",
+      "region": "mundo",
+      "category": "Mundo",
+      "published_at": "2026-12-29T10:01:39+00:00"
+    },
+    {
+      "id": "bfa1780dde5e79b4",
+      "title": "OpenAI's Codex Cloud brings live previews of iPhone and iPad apps to your browser",
+      "summary": "You can now develop and test iPhone and iPad apps in your browser with Codex Cloud. Interactive previews work on desktop and iPhone with ChatGPT Plus, Pro, and Business, no Xcode…",
+      "link": "https://the-decoder.com/openais-codex-cloud-brings-live-previews-of-iphone-and-ipad-apps-to-your-browser/",
+      "image": "https://the-decoder.com/wp-content/uploads/2026/12/openai_ios_dev.png",
+      "source": "The Decoder",
+      "region": "mundo",
+      "category": "Mundo",
+      "published_at": "2026-12-29T09:35:14+00:00"
+    },
+    {
+      "id": "7793215b11538b3b",
+      "title": "Google DeepMind Adds Cryptanalysis Safeguards to Gemini Carbon and Neon",
+      "summary": "Google DeepMind is rolling out Gemini cryptanalysis safeguards on Carbon and Neon to stop help with breaking widely used cryptography. Post-quantum migration, security reviews and…",
+      "link": "https://www.marktechpost.com/2026/12/28/google-deepmind-gemini-cryptanalysis-safeguards/",
+      "image": null,
+      "source": "MarkTechPost",
+      "region": "mundo",
+      "category": "Pesquisa",
+      "published_at": "2026-12-29T03:48:13+00:00"
+    },
     {
       "id": "3806b5b6e175fe65",
       "title": "EUA ampliam controle sobre chips e equipamentos enviados à China",
@@ -848,149 +991,6 @@
       "region": "mundo",
       "category": "Mundo",
       "published_at": "2026-12-25T14:43:05+00:00"
-    },
-    {
-      "id": "e3f5fdc9e01b3970",
-      "title": "OpenAI explains how your personal data shapes what ChatGPT finds on the web",
-      "summary": "ChatGPT can personalize your search results even if you've turned off Memory. Your location, earlier messages, and even other search engines can all influence which sources it…",
-      "link": "https://the-decoder.com/openai-explains-how-your-personal-data-shapes-what-chatgpt-finds-on-the-web/",
-      "image": "https://the-decoder.com/wp-content/uploads/2026/11/openai_chatgpt_pattern.png",
-      "source": "The Decoder",
-      "region": "mundo",
-      "category": "Mundo",
-      "published_at": "2026-12-25T14:32:20+00:00"
-    },
-    {
-      "id": "03991a0eb47b904a",
-      "title": "Países Baixos proíbem venda de óculos inteligentes da Meta",
-      "summary": "Decisão judicial aponta falhas nos mecanismos de privacidade e impede a Meta de usar gravações de moradores do país para treinar modelos de IA. Países Baixos proíbem venda de…",
-      "link": "https://tecnoblog.net/noticias/paises-baixos-proibem-venda-de-oculos-inteligentes-da-meta/",
-      "image": "https://files.tecnoblog.net/wp-content/uploads/2025/10/meta-oakley-hstn-3-edited-1060x596.jpeg",
-      "source": "Tecnoblog",
-      "region": "brasil",
-      "category": "Brasil",
-      "published_at": "2026-12-25T13:09:00+00:00"
-    },
-    {
-      "id": "6e3ae6dde3604c13",
-      "title": "IA é o “Ozempic” dos videogames, diz criador de Gears of War",
-      "summary": "Desenvolvedor compara o uso da tecnologia às canetinhas emagrecedoras usadas ‘no sigilo’ por famosos de Hollywood. IA é o “Ozempic” dos videogames, diz criador de Gears of War",
-      "link": "https://tecnoblog.net/noticias/ia-e-o-ozempic-dos-videogames-diz-criador-de-gears-of-war/",
-      "image": "https://files.tecnoblog.net/wp-content/uploads/2026/12/gears-of-war-judgment-review-screenshot-1-edited-1060x596.jpg",
-      "source": "Tecnoblog",
-      "region": "brasil",
-      "category": "Brasil",
-      "published_at": "2026-12-25T12:51:48+00:00"
-    },
-    {
-      "id": "ffe6db58d84e6bd3",
-      "title": "Jensen Huang and the dark side of the founder myth",
-      "summary": "It was such a transparently bad idea to put Jensen Huang back in charge of Nvidia that I was amused that anyone would advocate for it, and surprised the board actually did it. But…",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/JENSEN.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "source": "The Verge",
-      "region": "mundo",
-      "category": "Mundo",
-      "published_at": "2026-12-25T12:00:00+00:00"
-    },
-    {
-      "id": "359d3c734bdcaaf0",
-      "title": "Mais um! Ataque hacker com IA expõe dados de 860 mil pessoas na Coreia do Sul",
-      "summary": "Especialistas alertam que os agentes de inteligência artificial, capazes de executar diferentes etapas de uma ofensiva cibernética com pouca intervenção humana, têm permitido que…",
-      "link": "https://olhardigital.com.br/2026/12/25/seguranca/mais-um-ataque-hacker-com-ia-expoe-dados-de-milhares-de-pessoas-na-coreia-do-sul/",
-      "image": null,
-      "source": "Olhar Digital",
-      "region": "brasil",
-      "category": "Brasil",
-      "published_at": "2026-12-25T11:56:52+00:00"
-    },
-    {
-      "id": "318062de94bfe259",
-      "title": "AI agents still struggle to turn meeting videos into finished file edits, study shows",
-      "summary": "Alibaba researchers used Omni-CoWork to test whether AI agents could watch a meeting and make the changes participants discussed to the files on their own. Even the best models…",
-      "link": "https://the-decoder.com/ai-agents-still-struggle-to-turn-meeting-videos-into-finished-file-edits-study-shows/",
-      "image": "https://the-decoder.com/wp-content/uploads/2026/12/cowork-benchmark-cluttered-desk-generated-image-nano-banana-pro.jpg",
-      "source": "The Decoder",
-      "region": "mundo",
-      "category": "Mundo",
-      "published_at": "2026-12-25T10:15:53+00:00"
-    },
-    {
-      "id": "27227c8445509a3f",
-      "title": "New text models aim to fool AI detectors into thinking a human wrote the text",
-      "summary": "Slashy Labs and EcoGPT are fueling the AI writing arms race with three new models. Two rewrite AI-generated text to make it sound human. The third tries to catch them in the act…",
-      "link": "https://the-decoder.com/new-text-models-aim-to-fool-ai-detectors-into-thinking-a-human-wrote-the-text/",
-      "image": "https://the-decoder.com/wp-content/uploads/2026/12/slashy_ecogpt_humanizers.jpg",
-      "source": "The Decoder",
-      "region": "mundo",
-      "category": "Mundo",
-      "published_at": "2026-12-25T09:20:41+00:00"
-    },
-    {
-      "id": "5971eb1abfadbbb6",
-      "title": "Resumo do OD: robôs avançam em 2026; Trump mira chips de IA e mais!",
-      "summary": "É Natal, mas a tecnologia continua movimentando o noticiário! Nesta quinta-feira (24), o presidente dos Estados Unidos, Donald Trump, confirmou que pretende sancionar uma lei que…",
-      "link": "https://olhardigital.com.br/2026/12/25/pro/resumo-do-od-robos-avancam-em-2026-trump-mira-chips-de-ia-e-mais/",
-      "image": null,
-      "source": "Olhar Digital",
-      "region": "brasil",
-      "category": "Brasil",
-      "published_at": "2026-12-25T08:15:00+00:00"
-    },
-    {
-      "id": "8431ee4bbffa871e",
-      "title": "Even top AI agents still miss nearly a third of everyday tasks, new Google Deepmind benchmark finds",
-      "summary": "Google Deepmind's new MultiVerse benchmark tests 12 AI models on everyday tasks in replicas of Gmail, Slack, and 33 other services. GPT-6 Astra leads with a success rate of about…",
-      "link": "https://the-decoder.com/even-top-ai-agents-still-miss-nearly-a-third-of-everyday-tasks-new-google-deepmind-benchmark-finds/",
-      "image": "https://the-decoder.com/wp-content/uploads/2026/12/multiverse-benchmark-google-deepmind-virtual-work-gpt-image.jpg",
-      "source": "The Decoder",
-      "region": "mundo",
-      "category": "Mundo",
-      "published_at": "2026-12-25T08:00:10+00:00"
-    },
-    {
-      "id": "7e12c791861cb19e",
-      "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
-      "summary": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship…",
-      "link": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
-      "image": null,
-      "source": "TechCrunch",
-      "region": "mundo",
-      "category": "Produtos",
-      "published_at": "2026-12-24T22:32:42+00:00"
-    },
-    {
-      "id": "ef8386c7db869627",
-      "title": "O que é Vision AI Companion?",
-      "summary": "O que é Vision AI Companion? O Vision AI Companion (VAC) é uma ferramenta de inteligência artificial (IA) generativa e conversacional presente nas smart TVs da Samsung. A…",
-      "link": "https://canaltech.com.br/inteligencia-artificial/o-que-e-vision-ai-companion/",
-      "image": "https://tl.ctcdn.com.br/3Ci0q9KzuxjrM6M6DARf5Clg_Fk=/400x225/smart/filters:format(webp):quality(85)/2dfc8b1d-3d87-4342-89e1-43f111e9f8ff.png",
-      "source": "Canaltech",
-      "region": "brasil",
-      "category": "Brasil",
-      "published_at": "2026-12-24T21:00:03+00:00"
-    },
-    {
-      "id": "eb2e8e79aae2c7dd",
-      "title": "Trump vai sancionar lei que restringe exportação de chips de IA para China",
-      "summary": "Trump promete sancionar lei que amplia controles sobre chips de IA exportados à China, que ameaça retaliar contra os EUA O post Trump vai sancionar lei que restringe exportação de…",
-      "link": "https://olhardigital.com.br/2026/12/24/pro/trump-vai-sancionar-lei-que-restringe-exportacao-de-chips-de-ia-para-china/",
-      "image": null,
-      "source": "Olhar Digital",
-      "region": "brasil",
-      "category": "Brasil",
-      "published_at": "2026-12-24T19:32:19+00:00"
-    },
-    {
-      "id": "4c1d699b8247f971",
-      "title": "Óculos da Meta são proibidos na Holanda por risco à privacidade",
-      "summary": "Justiça da Holanda suspende a venda dos óculos inteligentes da Meta por riscos à privacidade e prevê multas de até 10 milhões de euros O post Óculos da Meta são proibidos na…",
-      "link": "https://olhardigital.com.br/2026/12/24/seguranca/oculos-da-meta-sao-proibidos-na-holanda-por-risco-a-privacidade/",
-      "image": "https://olhardigital.com.br/wp-content/uploads/2026/09/mark-zuckerberg-ray-bans-1024x557.jpg",
-      "source": "Olhar Digital",
-      "region": "brasil",
-      "category": "Brasil",
-      "published_at": "2026-12-24T19:06:43+00:00"
     }
   ]
 }
