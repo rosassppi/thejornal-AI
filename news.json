@@ -1,7 +1,62 @@
 {
-  "generated_at": "2026-12-29T23:05:59.182980+00:00",
+  "generated_at": "2026-12-30T04:59:38.520860+00:00",
   "total": 90,
   "items": [
+    {
+      "id": "6786eb116754e9ca",
+      "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
+      "summary": "If you think anything is private anymore, ask Alexandr Wang how his day is going.",
+      "link": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
+      "image": null,
+      "source": "TechCrunch",
+      "region": "mundo",
+      "category": "Produtos",
+      "published_at": "2026-12-30T00:02:26+00:00"
+    },
+    {
+      "id": "145926371deab5b0",
+      "title": "Chefe de IA da Meta diz que tecnologia vai tornar humanos obsoletos",
+      "summary": "Durante encontro privado, Alexandr Wang fez declarações provocativas sobre o futuro da economia e o papel das pessoas em uma sociedade dominada pela tecnologia O post Chefe de IA…",
+      "link": "https://olhardigital.com.br/2026/12/29/inteligencia-artificial/chefe-de-ia-da-meta-diz-que-tecnologia-vai-tornar-humanos-obsoletos/",
+      "image": "https://olhardigital.com.br/wp-content/uploads/2025/08/Alexandr-Wang-1024x576.jpg",
+      "source": "Olhar Digital",
+      "region": "brasil",
+      "category": "Brasil",
+      "published_at": "2026-12-29T23:28:59+00:00"
+    },
+    {
+      "id": "2db4cf3b9fa8c837",
+      "title": "We dug, we pestered, we published: our favorite scoops of 2026",
+      "summary": "Below is a list of some of our favorites that covered cybersecurity and defense, AI, EVs and autonomous vehicles, venture capital, and climate tech.",
+      "link": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/",
+      "image": null,
+      "source": "TechCrunch",
+      "region": "mundo",
+      "category": "Produtos",
+      "published_at": "2026-12-29T23:23:56+00:00"
+    },
+    {
+      "id": "df05d7d3e46e30f8",
+      "title": "Laboratórios da China adotam “No Claude” e se posicionam contra Anthropic",
+      "summary": "Desenvolvedores de IA no país optam por limitar acesso de modelos proprietários à tecnologia da empresa estadunidense. Laboratórios da China adotam “No Claude” e se posicionam…",
+      "link": "https://tecnoblog.net/noticias/laboratorios-da-china-adotam-no-claude-e-se-posicionam-contra-anthropic/",
+      "image": "https://files.tecnoblog.net/wp-content/uploads/2026/07/capas_anthropic-claude-3-1060x596.jpg",
+      "source": "Tecnoblog",
+      "region": "brasil",
+      "category": "Brasil",
+      "published_at": "2026-12-29T23:07:46+00:00"
+    },
+    {
+      "id": "19e45b7d820c0c7c",
+      "title": "Nvidia enfrenta concorrência maior e vê clientes buscarem alternativas aos seus chips de IA",
+      "summary": "Grandes compradores de chips estão mais dispostos a considerar alternativas aos produtos da empresa, enquanto concorrentes ampliam esforços para conquistar espaço O post Nvidia…",
+      "link": "https://olhardigital.com.br/2026/12/29/pro/nvidia-enfrenta-concorrencia-maior-e-ve-clientes-buscarem-alternativas-aos-seus-chips-de-ia/",
+      "image": "https://olhardigital.com.br/wp-content/uploads/2026/12/jensen_huang_depoe-1024x682.jpg",
+      "source": "Olhar Digital",
+      "region": "brasil",
+      "category": "Brasil",
+      "published_at": "2026-12-29T23:02:15+00:00"
+    },
     {
       "id": "1e753c59111cefed",
       "title": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
@@ -936,61 +991,6 @@
       "region": "brasil",
       "category": "Brasil",
       "published_at": "2026-12-26T18:00:00+00:00"
-    },
-    {
-      "id": "13e55b322591b996",
-      "title": "13 lançamentos mais marcantes de IA em 2026",
-      "summary": "13 lançamentos mais marcantes de IA em 2026 Se 2025 foi marcado pela popularização da inteligência artificial, 2026 ficou conhecido pelo avanço dos agentes de IA . Em vez de…",
-      "link": "https://canaltech.com.br/inteligencia-artificial/lancamentos-mais-marcantes-ia-em-2026/",
-      "image": "https://tl.ctcdn.com.br/UsVRG2aF5BOPIAnDnQsvealbKoc=/400x225/smart/filters:format(webp):quality(85)/4756f8ae-246a-4398-8335-c0fdf6aa45c3.png",
-      "source": "Canaltech",
-      "region": "brasil",
-      "category": "Brasil",
-      "published_at": "2026-12-26T17:00:05+00:00"
-    },
-    {
-      "id": "5a5fcce2e710aac8",
-      "title": "Quanto custa imprimir uma peça em 3D? Fizemos as contas",
-      "summary": "Quanto custa imprimir uma peça em 3D? Fizemos as contas O preço de uma peça feita em impressora 3D vai muito além do filamento. Para estimar o custo real, também é preciso…",
-      "link": "https://canaltech.com.br/produtos/quanto-custa-imprimir-uma-peca-em-3d-fizemos-as-contas/",
-      "image": "https://tl.ctcdn.com.br/vUffzfexZgOqTctL8Uwi0-TKxD0=/400x225/smart/filters:format(webp):quality(85)/63dc3f1d-92f5-416d-b510-c4552e2e26bd.jpg",
-      "source": "Canaltech",
-      "region": "brasil",
-      "category": "Brasil",
-      "published_at": "2026-12-26T16:00:00+00:00"
-    },
-    {
-      "id": "c6c8fe93d2f828c4",
-      "title": "Don't push ChatGPT and other chatbots too hard on medical advice, study warns",
-      "summary": "GPT-5.5, Gemini 3.1 Pro, and Claude Opus 4.7 almost always give safe medical advice on the first try. But they're quick to back down when patients push back. A study in Science…",
-      "link": "https://the-decoder.com/dont-push-chatgpt-and-other-chatbots-too-hard-on-medical-advice-study-warns/",
-      "image": "https://the-decoder.com/wp-content/uploads/2026/12/red_cross.png",
-      "source": "The Decoder",
-      "region": "mundo",
-      "category": "Mundo",
-      "published_at": "2026-12-26T13:36:24+00:00"
-    },
-    {
-      "id": "02f2a0c1bef72793",
-      "title": "Como tirar o Muse do Instagram e do WhatsApp?",
-      "summary": "Como tirar o Muse do Instagram e do WhatsApp? O Muse é o agente de inteligência artificial da Meta que consegue realizar tarefas em nome dos usuários . Além de responder a…",
-      "link": "https://canaltech.com.br/inteligencia-artificial/como-tirar-muse-do-instagram-whatsapp/",
-      "image": "https://tl.ctcdn.com.br/9BDN2mJD4-CJdhfcJOlLckoPb1A=/400x225/smart/filters:format(webp):quality(85)/ef6bd46e-32b3-4deb-beeb-b5134ba4b0e1.png",
-      "source": "Canaltech",
-      "region": "brasil",
-      "category": "Brasil",
-      "published_at": "2026-12-26T13:00:00+00:00"
-    },
-    {
-      "id": "503feaecc65786b6",
-      "title": "AI generated more than 100,000 fake citations in scientific papers last year, and peer review missed nearly half",
-      "summary": "Language models generated an estimated 100,000-plus fake citations in research papers in 2025 alone, according to a study in Nature. Peer review misses nearly half of them, UC…",
-      "link": "https://the-decoder.com/ai-generated-more-than-100000-fake-citations-in-scientific-papers-last-year-and-peer-review-missed-nearly-half/",
-      "image": "https://the-decoder.com/wp-content/uploads/2026/12/ai_fake_citations.jpg",
-      "source": "The Decoder",
-      "region": "mundo",
-      "category": "Mundo",
-      "published_at": "2026-12-26T11:32:50+00:00"
     }
   ]
 }
