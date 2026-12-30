@@ -1,7 +1,183 @@
 {
-  "generated_at": "2026-12-30T13:41:21.446539+00:00",
+  "generated_at": "2026-12-30T23:50:16.298664+00:00",
   "total": 90,
   "items": [
+    {
+      "id": "a6dac86b8ae07df5",
+      "title": "15 Best Agent Harnesses Compared: Same Model, Different Bill",
+      "summary": "We ranked 15 agent harnesses on cost per solved task, permissions, model choice, license and prompt size. With the same model, one harness can cost 4 times more than another…",
+      "link": "https://www.marktechpost.com/2026/12/30/best-agent-harnesses-compared/",
+      "image": "https://www.marktechpost.com/wp-content/uploads/2026/12/best-agent-harnesses-01-ranking-150x150.png",
+      "source": "MarkTechPost",
+      "region": "mundo",
+      "category": "Pesquisa",
+      "published_at": "2026-12-30T22:40:23+00:00"
+    },
+    {
+      "id": "5bca7bdb60ff3c97",
+      "title": "Após ataque ao Google, Anthropic barra tentativas de invasão",
+      "summary": "Segundo uma fonte ouvida pela Reuters, a empresa não encontrou evidências de que informações ou tecnologias tenham sido comprometidas O post Após ataque ao Google, Anthropic barra…",
+      "link": "https://olhardigital.com.br/2026/12/30/seguranca/apos-ataque-ao-google-anthropic-barra-tentativas-de-invasao/",
+      "image": "https://olhardigital.com.br/wp-content/uploads/2026/12/anthropic-1-1024x680.jpg",
+      "source": "Olhar Digital",
+      "region": "brasil",
+      "category": "Brasil",
+      "published_at": "2026-12-30T21:39:05+00:00"
+    },
+    {
+      "id": "5e3c1205f9c896c0",
+      "title": "Histórico: Smart TV LG QNED com Mini LED 85” atinge 47% OFF",
+      "summary": "Televisão LG QNED70 de 85 polegadas com iluminação MiniLED e inteligência artificial atinge o menor preço histórico em promoção no Mercado Livre Histórico: Smart TV LG QNED com…",
+      "link": "https://tecnoblog.net/achados/historico-smart-tv-lg-qned-com-mini-led-85-atinge-47-off/",
+      "image": "https://tecnoblog.net/wp-content/themes/tb/blocks/toc-oferta/img/ml.png",
+      "source": "Tecnoblog",
+      "region": "brasil",
+      "category": "Brasil",
+      "published_at": "2026-12-30T20:02:39+00:00"
+    },
+    {
+      "id": "7529e4d608e24573",
+      "title": "Medical journal NEJM AI makes AI checks a standard part of peer review",
+      "summary": "Starting in 2027, NEJM AI will require just one outside review instead of two and make AI-assisted editorial checks a standard part of peer review. The change comes as the journal…",
+      "link": "https://the-decoder.com/medical-journal-nejm-ai-makes-ai-checks-a-standard-part-of-peer-review/",
+      "image": "https://the-decoder.com/wp-content/uploads/2026/12/stethoskop_medical.png",
+      "source": "The Decoder",
+      "region": "mundo",
+      "category": "Mundo",
+      "published_at": "2026-12-30T18:17:47+00:00"
+    },
+    {
+      "id": "b79c3cf05b875958",
+      "title": "Google Cloud Open-Sources SpannerCG, a Code Graph for Coding Agents",
+      "summary": "SpannerCG is an open-source code graph from Google Cloud that AI coding agents query over MCP instead of searching files. Google claims up to 50% fewer tokens, but outside tests…",
+      "link": "https://www.marktechpost.com/2026/12/30/google-cloud-spannercg-code-graph-ai-coding-agents/",
+      "image": null,
+      "source": "MarkTechPost",
+      "region": "mundo",
+      "category": "Pesquisa",
+      "published_at": "2026-12-30T18:15:29+00:00"
+    },
+    {
+      "id": "428b6eb20c02c4c4",
+      "title": "Elon Musk's SpaceXSI reportedly trained Grok on Claude's answers",
+      "summary": "For more than a year, SpaceX secretly used Anthropic's models to train Grok, according to The New York Times. When Anthropic cut off access, SpaceX engineers turned to personal…",
+      "link": "https://the-decoder.com/elon-musks-spacexsi-reportedly-trained-grok-on-claudes-answers/",
+      "image": "https://the-decoder.com/wp-content/uploads/2026/06/xai_logo_wall-2.png",
+      "source": "The Decoder",
+      "region": "mundo",
+      "category": "Mundo",
+      "published_at": "2026-12-30T17:35:15+00:00"
+    },
+    {
+      "id": "1cbfe460948c479d",
+      "title": "Elon Musk teria usado IA da Anthropic para treinar o Grok sem autorização",
+      "summary": "A prática envolvia copiar respostas do Claude para treinar o sistema concorrente, em um processo conhecido como destilação O post Elon Musk teria usado IA da Anthropic para…",
+      "link": "https://olhardigital.com.br/2026/12/30/inteligencia-artificial/elon-musk-teria-usado-ia-da-anthropic-para-treinar-o-grok-sem-autorizacao/",
+      "image": "https://olhardigital.com.br/wp-content/uploads/2026/12/anthropic-1024x681.jpg",
+      "source": "Olhar Digital",
+      "region": "brasil",
+      "category": "Brasil",
+      "published_at": "2026-12-30T17:33:06+00:00"
+    },
+    {
+      "id": "f69eeae1ad0b90df",
+      "title": "FBI investiga roubo de código de dois modelos de IA do Google, diz site",
+      "summary": "O órgão estadunidense, por sua vez, não confirmou nem negou a existência de uma investigação O post FBI investiga roubo de código de dois modelos de IA do Google, diz site…",
+      "link": "https://olhardigital.com.br/2026/12/30/seguranca/fbi-investiga-roubo-de-codigo-de-dois-modelos-de-ia-do-google-diz-site/",
+      "image": "https://olhardigital.com.br/wp-content/uploads/2026/12/gemini-1-1024x575.jpg",
+      "source": "Olhar Digital",
+      "region": "brasil",
+      "category": "Brasil",
+      "published_at": "2026-12-30T17:06:45+00:00"
+    },
+    {
+      "id": "8ee8714c0359fc2a",
+      "title": "When AI agents call, South Korea says it's OK to hang up",
+      "summary": "South Korea has issued emergency guidelines giving government employees discretion to hang up on AI agents. In less than two months, the number of people using one such app each…",
+      "link": "https://the-decoder.com/when-ai-agents-call-south-korea-says-its-ok-to-hang-up/",
+      "image": "https://the-decoder.com/wp-content/uploads/2026/12/south_korea_flag_logo.png",
+      "source": "The Decoder",
+      "region": "mundo",
+      "category": "Mundo",
+      "published_at": "2026-12-30T16:38:56+00:00"
+    },
+    {
+      "id": "ff53878a271c845c",
+      "title": "Chefe da Meta chama humanos de “retardados” e diz que IA nos suplantará; depois, pede desculpas",
+      "summary": "Alexandr Wang afirmou, em evento privado, que a inteligência artificial será mais competente que os humanos nos negócios. Chefe da Meta chama humanos de “retardados” e diz que IA…",
+      "link": "https://tecnoblog.net/noticias/chefe-da-meta-chama-humanos-de-retardados-e-diz-que-ia-nos-suplantara-depois-pede-desculpas/",
+      "image": "https://files.tecnoblog.net/wp-content/uploads/2025/10/alexandr-wang-meta-edited-1060x596.jpg",
+      "source": "Tecnoblog",
+      "region": "brasil",
+      "category": "Brasil",
+      "published_at": "2026-12-30T16:21:06+00:00"
+    },
+    {
+      "id": "f9530ac17c0d36a3",
+      "title": "Pelo Retrovisor 2026: Google amplia o Gemini, evita venda de negócio de anúncios e muda comando da DeepMind",
+      "summary": "Empresa fechou parceria com a Apple e concluiu compra de US$ 32 bilhões; Waymo enfrentou recall e restrições na Califórnia O post Pelo Retrovisor 2026: Google amplia o Gemini…",
+      "link": "https://olhardigital.com.br/2026/12/30/pro/retrospectiva-google-2026/",
+      "image": null,
+      "source": "Olhar Digital",
+      "region": "brasil",
+      "category": "Brasil",
+      "published_at": "2026-12-30T15:57:54+00:00"
+    },
+    {
+      "id": "67ec507b17db3e6f",
+      "title": "Linha Live da JBL reúne headphones e fones sem fio: saiba qual modelo escolher",
+      "summary": "Família JBL Live leva áudio de alta resolução, cancelamento de ruído adaptativo e recursos inteligentes para diferentes tipos de fones. Linha Live da JBL reúne headphones e fones…",
+      "link": "https://tecnoblog.net/publieditoriais/linha-live-da-jbl-reune-headphones-e-fones-sem-fio-saiba-qual-modelo-escolher/",
+      "image": "https://files.tecnoblog.net/wp-content/uploads/2026/12/496778-jbl_live_770nc_lifestyle-image_black2-072a0f-original-1692087542-1060x596.jpg",
+      "source": "Tecnoblog",
+      "region": "brasil",
+      "category": "Brasil",
+      "published_at": "2026-12-30T15:31:31+00:00"
+    },
+    {
+      "id": "abdceff32b3e1f27",
+      "title": "How to get the AI pop-ups in your Google Docs to go away",
+      "summary": "Here's what you need to do to get those pesky \"write with Gemini\" pop-ups to go away.",
+      "link": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
+      "image": null,
+      "source": "TechCrunch",
+      "region": "mundo",
+      "category": "Produtos",
+      "published_at": "2026-12-30T15:27:00+00:00"
+    },
+    {
+      "id": "1691735022000d03",
+      "title": "IA em 2026: modelos poderosos, agentes autônomos e muita polêmica",
+      "summary": "Claude Mythos, casamento entre agentes e crise na Nvidia marcaram um ano de avanços e controvérsias no setor. IA em 2026: modelos poderosos, agentes autônomos e muita polêmica",
+      "link": "https://tecnoblog.net/noticias/ia-em-2026-modelos-poderosos-agentes-autonomos-e-muita-polemica/",
+      "image": "https://files.tecnoblog.net/wp-content/uploads/2026/12/heart-of-the-lake-two-kisses-at-once.webp",
+      "source": "Tecnoblog",
+      "region": "brasil",
+      "category": "Brasil",
+      "published_at": "2026-12-30T15:09:22+00:00"
+    },
+    {
+      "id": "cc4522c5b305889f",
+      "title": "Bytedance launches SeedWorld, a \"programmable world model\" for creating interactive 4D worlds",
+      "summary": "ByteDance is launching SeedWorld, a \"programmable world model\" that generates 4D worlds complete with physics, long-term memory, and sound. Users can control cameras, objects, and…",
+      "link": "https://the-decoder.com/bytedance-launches-seedworld-a-programmable-world-model-for-creating-interactive-4d-worlds/",
+      "image": "https://the-decoder.com/wp-content/uploads/2026/12/seedance_table_demo_screenshot-e1798642166843.png",
+      "source": "The Decoder",
+      "region": "mundo",
+      "category": "Mundo",
+      "published_at": "2026-12-30T14:46:24+00:00"
+    },
+    {
+      "id": "8fc32d8966601f43",
+      "title": "Google’s Gemini AI code breach is being investigated by the FBI",
+      "summary": "The FBI is reportedly investigating the cyberattack against Google that enabled hackers to steal code from two recently released Gemini AI models. Citing \"a person familiar with…",
+      "link": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/04/STK255_Google_Gemini_B_474198.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "source": "The Verge",
+      "region": "mundo",
+      "category": "Mundo",
+      "published_at": "2026-12-30T14:28:47+00:00"
+    },
     {
       "id": "2ecef367270f3df7",
       "title": "Alibaba says Qwen-Image-3.5 can preserve image details through hundreds of edits",
@@ -815,182 +991,6 @@
       "region": "brasil",
       "category": "Brasil",
       "published_at": "2026-12-28T13:10:09+00:00"
-    },
-    {
-      "id": "0dedfcf6a7e46499",
-      "title": "2026 was the year that AI changed security forever",
-      "summary": "The good, the bad, and the hype of AI's role in today's security regimens.",
-      "link": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2023/04/getty-security-illustration-500x500.jpg",
-      "source": "Ars Technica",
-      "region": "mundo",
-      "category": "Mundo",
-      "published_at": "2026-12-28T13:00:38+00:00"
-    },
-    {
-      "id": "5a5a3ce35c17703f",
-      "title": "I’m ready to hand my inbox over to AI",
-      "summary": "I never want to look directly into my email inbox ever again. I delete the emails, then they come right back the next day. I unsubscribe from a list, and then somehow I'm signed…",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/STK_414_AI_CHATBOT_R2_CVirginia_C.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "source": "The Verge",
-      "region": "mundo",
-      "category": "Mundo",
-      "published_at": "2026-12-28T13:00:00+00:00"
-    },
-    {
-      "id": "fa016fd9c423b273",
-      "title": "CEO da Microsoft questiona se a IA vai realmente melhorar a vida das pessoas",
-      "summary": "CEO da Microsoft questiona se a IA vai realmente melhorar a vida das pessoas O CEO da Microsoft, Satya Nadella, afirmou neste domingo (27) que, apesar dos avanços da inteligência…",
-      "link": "https://canaltech.com.br/mercado/ceo-da-microsoft-questiona-se-a-ia-vai-realmente-melhorar-a-vida-das-pessoas/",
-      "image": "https://tl.ctcdn.com.br/cmYeUOA0kxBximrGl1X3wb0Ih2I=/400x225/smart/filters:format(webp):quality(85)/abcfacc9-6548-48c7-85e4-92ff0b5af95d.jpeg",
-      "source": "Canaltech",
-      "region": "brasil",
-      "category": "Brasil",
-      "published_at": "2026-12-28T12:35:24+00:00"
-    },
-    {
-      "id": "9cddf240f6998b29",
-      "title": "The year AI broke our faith in the written world",
-      "summary": "AI writing is everywhere: on fanfiction websites and the opinion pages of major newspapers, in small literary journals you've never heard of, and magazines you have. Publishers…",
-      "link": "https://www.theverge.com/tech/1062023/pangram-ai-writing-2026",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/BOOKS.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "source": "The Verge",
-      "region": "mundo",
-      "category": "Mundo",
-      "published_at": "2026-12-28T12:30:00+00:00"
-    },
-    {
-      "id": "7998aa4757501d6d",
-      "title": "The AI race to where?",
-      "summary": "Whatever it is we're trying to achieve with AI, it feels like we're not doing it fast enough. We hear so much about the great AI race - the wonderfully versatile excuse for…",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1061012/ai-race-rush-openai-anthropic-win",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/AI-RACE.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "source": "The Verge",
-      "region": "mundo",
-      "category": "Mundo",
-      "published_at": "2026-12-28T12:00:00+00:00"
-    },
-    {
-      "id": "e6699be788df6697",
-      "title": "Google will ban AI agents from accessing its ad manager platforms starting in January 2027",
-      "summary": "Starting in January 2027, AI agents and autonomous browsers will need Google's permission to access Ad Manager. Google Ads already has similar restrictions, but Google says…",
-      "link": "https://the-decoder.com/google-will-ban-ai-agents-from-accessing-its-ad-platforms-starting-in-january-2027/",
-      "image": "https://the-decoder.com/wp-content/uploads/2026/05/google_logo_wall.png",
-      "source": "The Decoder",
-      "region": "mundo",
-      "category": "Mundo",
-      "published_at": "2026-12-28T11:45:23+00:00"
-    },
-    {
-      "id": "e108dbd0e7447724",
-      "title": "Your job is safe for now only because AI is still terrible at working together, Deepmind researchers say",
-      "summary": "Today's AI models excel at individual tasks but still struggle to work together. A theoretical model from Google Deepmind researchers suggests that gap could explain why AI hasn't…",
-      "link": "https://the-decoder.com/your-job-is-safe-for-now-only-because-ai-is-still-terrible-at-working-together-deepmind-researchers-say/",
-      "image": "https://the-decoder.com/wp-content/uploads/2026/12/neural_net_mosaic_human_intelligence.png",
-      "source": "The Decoder",
-      "region": "mundo",
-      "category": "Mundo",
-      "published_at": "2026-12-28T11:11:06+00:00"
-    },
-    {
-      "id": "ee217b13fb41ea34",
-      "title": "AI agents and AI-assisted peer reviews are standardizing statistical methods across science",
-      "summary": "AI agents are influencing which statistical methods scientists choose, and AI-assisted peer reviews are reinforcing those preferences. An analysis of 1.4 million preprints found…",
-      "link": "https://the-decoder.com/ai-agents-and-ai-assisted-peer-reviews-are-standardizing-statistical-methods-across-science/",
-      "image": "https://the-decoder.com/wp-content/uploads/2026/12/ai_resaerch_impact.jpg",
-      "source": "The Decoder",
-      "region": "mundo",
-      "category": "Mundo",
-      "published_at": "2026-12-28T10:24:36+00:00"
-    },
-    {
-      "id": "89e0a32216e10ac0",
-      "title": "What Is a Decision Model? How It Works, Best Models and Limits",
-      "summary": "A decision model is an AI model that picks from answers you define and returns a probability for each one. This guide explains how decision models work, how they compare with…",
-      "link": "https://www.marktechpost.com/2026/12/28/what-is-a-decision-model/",
-      "image": "https://www.marktechpost.com/wp-content/uploads/2026/12/what-is-a-decision-model-01-meaning-150x150.png",
-      "source": "MarkTechPost",
-      "region": "mundo",
-      "category": "Pesquisa",
-      "published_at": "2026-12-28T09:55:58+00:00"
-    },
-    {
-      "id": "98fe620f98c18c63",
-      "title": "Trump warns tighter US chip export controls could trigger World War III and a Taiwan attack",
-      "summary": "Donald Trump has warned that tighter US chip export controls could trigger World War III, according to Axios. He argues the bill would make a Chinese attack on Taiwan inevitable…",
-      "link": "https://the-decoder.com/trump-warns-tighter-us-chip-export-controls-could-trigger-world-war-iii-and-a-taiwan-attack/",
-      "image": "https://the-decoder.com/wp-content/uploads/2026/09/konkurrenz_usa_china.png",
-      "source": "The Decoder",
-      "region": "mundo",
-      "category": "Mundo",
-      "published_at": "2026-12-28T09:00:37+00:00"
-    },
-    {
-      "id": "e2d72d0412c580e3",
-      "title": "From Full-Duplex Models to Voice Computer Use: Top 12 Voice AI Technologies of 2026",
-      "summary": "A field guide to 12 voice AI technologies that defined 2026, from full-duplex models to deepfake detection. Each section covers how it works, the best tools and where it breaks…",
-      "link": "https://www.marktechpost.com/2026/12/27/top-12-voice-ai-technologies-of-2026/",
-      "image": "https://www.marktechpost.com/wp-content/uploads/2026/12/voice-ai-technologies-2026-01-full-duplex-voice-models-150x150.png",
-      "source": "MarkTechPost",
-      "region": "mundo",
-      "category": "Pesquisa",
-      "published_at": "2026-12-27T21:30:22+00:00"
-    },
-    {
-      "id": "5677e413727ce4aa",
-      "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
-      "summary": "It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety.",
-      "link": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
-      "image": null,
-      "source": "TechCrunch",
-      "region": "mundo",
-      "category": "Produtos",
-      "published_at": "2026-12-27T19:32:22+00:00"
-    },
-    {
-      "id": "7822a5ddff5fb024",
-      "title": "Gemini ganha bloqueios contra tentativas de quebrar criptografia",
-      "summary": "Google atualiza regras de uso e implementa barreiras nos modelos Carbon e Neon para impedir aplicações que comprometam sistemas de criptografia O post Gemini ganha bloqueios…",
-      "link": "https://olhardigital.com.br/2026/12/27/inteligencia-artificial/gemini-ganha-bloqueios-contra-tentativas-de-quebrar-criptografia/",
-      "image": null,
-      "source": "Olhar Digital",
-      "region": "brasil",
-      "category": "Brasil",
-      "published_at": "2026-12-27T19:00:18+00:00"
-    },
-    {
-      "id": "7793c1a81ba60c99",
-      "title": "Google Deepmind rolls out new safeguards to stop Gemini from helping break encryption",
-      "summary": "Google Deepmind is rolling out new safeguards for its latest Gemini models, Carbon and Neon, and plans to update its usage policy. The company says AI is increasing the risk of…",
-      "link": "https://the-decoder.com/google-deepmind-rolls-out-new-safeguards-to-stop-gemini-from-helping-break-encryption/",
-      "image": "https://the-decoder.com/wp-content/uploads/2025/05/google_gemini_logo_variations-2.png",
-      "source": "The Decoder",
-      "region": "mundo",
-      "category": "Mundo",
-      "published_at": "2026-12-27T18:35:03+00:00"
-    },
-    {
-      "id": "4c41321d54f5991e",
-      "title": "A Apple adiou dois recursos de IA do Apple Watch por privacidade",
-      "summary": "Entenda o contraste entre a IA individual da Apple e o avanço de agentes corporativos de Google, Microsoft e OpenAI nas empresas O post A Apple adiou dois recursos de IA do Apple…",
-      "link": "https://olhardigital.com.br/2026/12/27/inteligencia-artificial/a-apple-adiou-dois-recursos-de-ia-do-apple-watch-por-privacidade/",
-      "image": "https://olhardigital.com.br/wp-content/uploads/2026/10/siri-ai-1024x683.jpg",
-      "source": "Olhar Digital",
-      "region": "brasil",
-      "category": "Brasil",
-      "published_at": "2026-12-27T17:38:32+00:00"
-    },
-    {
-      "id": "feac6f0f4d6c1a52",
-      "title": "Asia-Pacific ends 2026 on high cyber alert",
-      "summary": "Asia ends 2026 on high cyber alert as a suspected AI-assisted attack hits China’s payment sector and a string of data breaches puts millions of people’s personal information at…",
-      "link": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
-      "image": null,
-      "source": "TechCrunch",
-      "region": "mundo",
-      "category": "Produtos",
-      "published_at": "2026-12-27T17:00:00+00:00"
     }
   ]
 }
