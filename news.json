@@ -1,7 +1,84 @@
 {
-  "generated_at": "2026-12-31T13:54:50.766202+00:00",
+  "generated_at": "2026-12-31T23:10:07.951740+00:00",
   "total": 90,
   "items": [
+    {
+      "id": "3e567ddae446f2b8",
+      "title": "AI is coming up with math that even experts find strange",
+      "summary": "AI may be coming up with ideas of its own now, including a strange new kind of math.",
+      "link": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
+      "image": null,
+      "source": "TechCrunch",
+      "region": "mundo",
+      "category": "Produtos",
+      "published_at": "2026-12-31T19:27:58+00:00"
+    },
+    {
+      "id": "6d27551caca93306",
+      "title": "The AI graveyard: a running list of projects and startups that didn’t make it",
+      "summary": "From Apple's repeatedly delayed Siri AI to OpenAI's messy \"super app\" launch, here's a look at the AI projects that shut down or missed expectations.",
+      "link": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
+      "image": null,
+      "source": "TechCrunch",
+      "region": "mundo",
+      "category": "Produtos",
+      "published_at": "2026-12-31T18:30:00+00:00"
+    },
+    {
+      "id": "1262d50cca961b38",
+      "title": "CMU’s Latent Space Programming Lifts MiniMax-H3 to 64.9% on Physics-IQ",
+      "summary": "Carnegie Mellon researchers introduce Latent Space Programming, a training-free method where an LLM edits a frozen generative model's latents. The authors report MiniMax-H3 rising…",
+      "link": "https://www.marktechpost.com/2026/12/31/cmu-latent-space-programming-minimax-h3/",
+      "image": "https://www.marktechpost.com/wp-content/uploads/2026/12/kzend4jqkik.jpg",
+      "source": "MarkTechPost",
+      "region": "mundo",
+      "category": "Pesquisa",
+      "published_at": "2026-12-31T17:58:14+00:00"
+    },
+    {
+      "id": "789ba53d43d9107d",
+      "title": "The next wave of fusion power startups promises to do it cheaper and faster",
+      "summary": "AI promises to enable a new wave of fusion startups to make rapid progress on their plans to make commercial power plants.",
+      "link": "https://techcrunch.com/2026/12/31/the-next-wave-of-fusion-power-startups-promise-to-do-it-cheaper-and-faster/",
+      "image": null,
+      "source": "TechCrunch",
+      "region": "mundo",
+      "category": "Produtos",
+      "published_at": "2026-12-31T16:10:00+00:00"
+    },
+    {
+      "id": "0574c65b252db219",
+      "title": "Nearly 190 new unicorns were minted in 2026 — here they are",
+      "summary": "In 2026, AI ignited an investor frenzy, with more startups achieving unicorn status every month. Here's the full list of startups that were minted as unicorns this year.",
+      "link": "https://techcrunch.com/2026/12/31/nearly-190-new-unicorns-were-minted-in-2026-here-they-are/",
+      "image": null,
+      "source": "TechCrunch",
+      "region": "mundo",
+      "category": "Produtos",
+      "published_at": "2026-12-31T16:00:00+00:00"
+    },
+    {
+      "id": "a8c2f6a305b0ef62",
+      "title": "7 motivos para usar o agente de IA Muse",
+      "summary": "7 motivos para usar o agente de IA Muse Imagine ter um assistente que responde às suas perguntas, organiza sua agenda, resolve tarefas pela internet, cuida dos e-mails e até cria…",
+      "link": "https://canaltech.com.br/inteligencia-artificial/motivos-para-usar-muse/",
+      "image": "https://tl.ctcdn.com.br/9oQRMPYqrRZMZkQjRp4KB7noLBk=/400x225/smart/filters:format(webp):quality(85)/1a06d835-5d0d-4637-a37d-4bd1cf76a68c.png",
+      "source": "Canaltech",
+      "region": "brasil",
+      "category": "Brasil",
+      "published_at": "2026-12-31T14:00:05+00:00"
+    },
+    {
+      "id": "ac6987098bcb0c2a",
+      "title": "Frontier Radar #6: Thinking in the age of its technological reproducibility",
+      "summary": "Anthropic mathematician Levent Alpöge proved the Riemann hypothesis with Claude, yet he describes the achievement as \"a loss of a principal guiding light.\" After art and code…",
+      "link": "https://the-decoder.com/thinking-in-the-age-of-its-technological-reproducibility/",
+      "image": "https://the-decoder.com/wp-content/uploads/2026/12/Frontier-Radar-6-Thinking.png",
+      "source": "The Decoder",
+      "region": "mundo",
+      "category": "Mundo",
+      "published_at": "2026-12-31T13:59:56+00:00"
+    },
     {
       "id": "92982c0eb476bec6",
       "title": "Claude made a biology problem more complicated than it needed to be, critics say",
@@ -498,6 +575,17 @@
       "published_at": "2026-12-30T00:02:26+00:00"
     },
     {
+      "id": "bd9980bea6647d2d",
+      "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
+      "summary": "",
+      "link": "https://huggingface.co/blog/agentic-resource-discovery",
+      "image": null,
+      "source": "Hugging Face",
+      "region": "mundo",
+      "category": "Modelos",
+      "published_at": "2026-12-30T00:00:00+00:00"
+    },
+    {
       "id": "145926371deab5b0",
       "title": "Chefe de IA da Meta diz que tecnologia vai tornar humanos obsoletos",
       "summary": "Durante encontro privado, Alexandr Wang fez declarações provocativas sobre o futuro da economia e o papel das pessoas em uma sociedade dominada pela tecnologia O post Chefe de IA…",
@@ -903,94 +991,6 @@
       "region": "brasil",
       "category": "Brasil",
       "published_at": "2026-12-28T22:09:16+00:00"
-    },
-    {
-      "id": "c8406a2f6b268156",
-      "title": "What Is a Token Factory? How It Works, Costs and Limits",
-      "summary": "A token factory is computing infrastructure that turns power and prompts into AI tokens at volume. The name covers data centers, hosted APIs and software for GPU operators. This…",
-      "link": "https://www.marktechpost.com/2026/12/28/what-is-a-token-factory/",
-      "image": "https://www.marktechpost.com/wp-content/uploads/2026/12/what-is-a-token-factory-01-meaning-150x150.png",
-      "source": "MarkTechPost",
-      "region": "mundo",
-      "category": "Pesquisa",
-      "published_at": "2026-12-28T21:47:17+00:00"
-    },
-    {
-      "id": "018aafb49a16e42e",
-      "title": "Can a word-guessing game keep AI under control?",
-      "summary": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.",
-      "link": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
-      "image": null,
-      "source": "TechCrunch",
-      "region": "mundo",
-      "category": "Produtos",
-      "published_at": "2026-12-28T21:27:00+00:00"
-    },
-    {
-      "id": "50bfb3efa26d49f8",
-      "title": "Megaspeed now faces criminal charges in Singapore",
-      "summary": "Singapore has charged Megaspeed, the company tied to the Nvidia scandal, over the alleged illegal transfer of about $162 million in servers containing Nvidia chips. The case is…",
-      "link": "https://techcrunch.com/2026/12/28/megaspeed-now-faces-criminal-charges-in-singapore/",
-      "image": null,
-      "source": "TechCrunch",
-      "region": "mundo",
-      "category": "Produtos",
-      "published_at": "2026-12-28T21:24:37+00:00"
-    },
-    {
-      "id": "54e26f838491972d",
-      "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
-      "summary": "As OpenAI and Anthropic expand into new markets, a venture capitalist and two tech executives share five lessons for AI startup founders looking to stay competitive and succeed in…",
-      "link": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
-      "image": null,
-      "source": "TechCrunch",
-      "region": "mundo",
-      "category": "Produtos",
-      "published_at": "2026-12-28T20:33:01+00:00"
-    },
-    {
-      "id": "43b793a087f75402",
-      "title": "China avança para criar primeira lei nacional abrangente sobre IA",
-      "summary": "Projeto apresentado ao Legislativo tem 81 artigos, prevê classificação de sistemas por níveis de risco e estabelece responsabilidades para empresas e indivíduos O post China…",
-      "link": "https://olhardigital.com.br/2026/12/28/inteligencia-artificial/china-avanca-para-criar-primeira-lei-nacional-abrangente-sobre-ia/",
-      "image": "https://olhardigital.com.br/wp-content/uploads/2026/12/modelo-de-IA-china-1024x724.jpg",
-      "source": "Olhar Digital",
-      "region": "brasil",
-      "category": "Brasil",
-      "published_at": "2026-12-28T19:59:54+00:00"
-    },
-    {
-      "id": "1365ca75d56cd073",
-      "title": "Garmin Venu X1 é um smartwatch com tela grande, recursos avançados de saúde e design ultrafino",
-      "summary": "Esse relógio inteligente combina uma tela AMOLED ampla, construção extremamente fina, recursos avançados de saúde e ferramentas para quem pratica esportes O post Garmin Venu X1 é…",
-      "link": "https://olhardigital.com.br/2026/12/28/reviews/garmin-venu-x1-e-um-smartwatch-com-tela-grande/",
-      "image": "https://img.odcdn.com.br/wp-content/uploads/2026/12/Produtos-e-Reviews-Relgio-Garmin-Venu-X1-6.jpg",
-      "source": "Olhar Digital",
-      "region": "brasil",
-      "category": "Brasil",
-      "published_at": "2026-12-28T19:35:57+00:00"
-    },
-    {
-      "id": "c66fe7f279f4f932",
-      "title": "Ex-funcionários denunciam pressão para reduzir segurança na OpenAI e Anthropic",
-      "summary": "Declarações apresentadas à Justiça dos EUA apontam pressão para acelerar lançamentos de IA, reduzir avaliações de risco e contornar exigências internas; empresas contestam relatos…",
-      "link": "https://olhardigital.com.br/2026/12/28/inteligencia-artificial/ex-funcionarios-denunciam-pressao-para-reduzir-seguranca-na-openai-e-anthropic/",
-      "image": "https://olhardigital.com.br/wp-content/uploads/2026/12/openai_anthropic_2-1024x682.jpg",
-      "source": "Olhar Digital",
-      "region": "brasil",
-      "category": "Brasil",
-      "published_at": "2026-12-28T19:14:49+00:00"
-    },
-    {
-      "id": "abf52307807800cb",
-      "title": "How Hinge is courting an AI-wary Gen Z",
-      "summary": "Hinge is still growing while the dating app business struggles, and CEO Jackie Jantos says that comes from focusing on what users want, which includes going easy on AI for a wary…",
-      "link": "https://techcrunch.com/2026/12/28/how-hinge-is-courting-an-ai-wary-gen-z/",
-      "image": null,
-      "source": "TechCrunch",
-      "region": "mundo",
-      "category": "Produtos",
-      "published_at": "2026-12-28T19:08:14+00:00"
     }
   ]
 }
