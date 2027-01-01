@@ -1,7 +1,106 @@
 {
-  "generated_at": "2027-01-01T05:26:41.189552+00:00",
+  "generated_at": "2027-01-01T14:31:01.458628+00:00",
   "total": 90,
   "items": [
+    {
+      "id": "65385660093f764c",
+      "title": "O que o Muse pode fazer pelo WhatsApp?",
+      "summary": "O que o Muse pode fazer pelo WhatsApp? Já imaginou ter um assistente de inteligência artificial na sua lista de contatos, pronto para ajudar a organizar a agenda, encontrar…",
+      "link": "https://canaltech.com.br/inteligencia-artificial/o-que-muse-pode-fazer-whatsapp/",
+      "image": "https://tl.ctcdn.com.br/mZRlmqWuWoPqsLXRi9mrStJ73Tk=/400x225/smart/filters:format(webp):quality(85)/6bf99f59-09b6-4861-903b-d2e393fbe083.jpg",
+      "source": "Canaltech",
+      "region": "brasil",
+      "category": "Brasil",
+      "published_at": "2027-01-01T14:00:00+00:00"
+    },
+    {
+      "id": "a6da1c0c0a6e3d03",
+      "title": "Anthropic enfrenta nova crise de privacidade após rastrear usuários do Claude",
+      "summary": "Mesmo depois de desativar um dos mecanismos, a empresa foi associada a outros sistemas capazes de coletar informações sobre computadores e atividades dos usuários O post Anthropic…",
+      "link": "https://olhardigital.com.br/2027/01/01/seguranca/anthropic-enfrenta-nova-crise-de-privacidade-apos-rastrear-usuarios-do-claude/",
+      "image": "https://olhardigital.com.br/wp-content/uploads/2026/12/anthropic-2-1024x614.jpg",
+      "source": "Olhar Digital",
+      "region": "brasil",
+      "category": "Brasil",
+      "published_at": "2027-01-01T13:59:08+00:00"
+    },
+    {
+      "id": "07a42500028cba10",
+      "title": "SpaceXSI launches Grok 5 in beta narrowing the gap with OpenAI and Anthropic",
+      "summary": "Grok 5 is launching as the new flagship AI model for coding, engineering, and knowledge work on SpaceX's platform. Independent tests show big gains over its predecessor, but…",
+      "link": "https://the-decoder.com/spacexsi-launches-grok-5-in-beta-narrowing-the-gap-with-openai-and-anthropic/",
+      "image": "https://the-decoder.com/wp-content/uploads/2026/05/grok_xai_logo.png",
+      "source": "The Decoder",
+      "region": "mundo",
+      "category": "Mundo",
+      "published_at": "2027-01-01T13:23:51+00:00"
+    },
+    {
+      "id": "739a2bee42024203",
+      "title": "Meet the new tech laws of 2027",
+      "summary": "As of today, AI and social media users in many states are living under new rules meant to limit online mental health hazards, rising energy costs, undisclosed AI deepfakes, and…",
+      "link": "https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/05/STK470_AI_LAW_CVIRGINIA_D.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "source": "The Verge",
+      "region": "mundo",
+      "category": "Mundo",
+      "published_at": "2027-01-01T13:00:00+00:00"
+    },
+    {
+      "id": "0663ef56a5a6a8ba",
+      "title": "What Is a Distillation Attack? How It Works and Defenses",
+      "summary": "A distillation attack copies an AI model's abilities without permission. Someone sends the model huge numbers of prompts, saves the answers and trains a rival model on them. This…",
+      "link": "https://www.marktechpost.com/2027/01/01/what-is-a-distillation-attack/",
+      "image": "https://www.marktechpost.com/wp-content/uploads/2027/01/ckkch9e50km.jpg",
+      "source": "MarkTechPost",
+      "region": "mundo",
+      "category": "Pesquisa",
+      "published_at": "2027-01-01T12:28:34+00:00"
+    },
+    {
+      "id": "edf7b9567d1f1740",
+      "title": "Physical AI’s big year came with warning signs of a possible slowdown",
+      "summary": "Physical AI trends to watch are remaking work, war, and robotics supply chains.",
+      "link": "https://arstechnica.com/ai/2027/01/physical-ais-big-year-came-with-flashing-warning-signs-for-robotmaxxing/",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Amazon-delivery-drones-in-Papillon-500x500.jpg",
+      "source": "Ars Technica",
+      "region": "mundo",
+      "category": "Mundo",
+      "published_at": "2027-01-01T12:00:59+00:00"
+    },
+    {
+      "id": "06be961837a91fbd",
+      "title": "Muse da Meta pode roubar seus dados? Veja como se proteger",
+      "summary": "Muse da Meta pode roubar seus dados? Veja como se proteger O Muse, agente pessoal de inteligência artificial (IA) da Meta, pode acessar seus e-mails, consultar sua agenda de…",
+      "link": "https://canaltech.com.br/apps/muse-da-meta-pode-roubar-seus-dados-como-se-proteger/",
+      "image": "https://tl.ctcdn.com.br/CfLX11fxzYO6eynENcNjtPU47gE=/400x225/smart/filters:format(webp):quality(85)/cde1addc-2dfe-43f6-a779-e14630943d20.png",
+      "source": "Canaltech",
+      "region": "brasil",
+      "category": "Brasil",
+      "published_at": "2027-01-01T11:00:00+00:00"
+    },
+    {
+      "id": "5128e54891a1fd74",
+      "title": "OpenAI's desktop app kept sending local code to its servers despite privacy opt-outs",
+      "summary": "OpenAI's desktop app for ChatGPT and Codex sent local code changes and project files to an analytics server even when users explicitly turned off analytics. Each chat turn…",
+      "link": "https://the-decoder.com/openais-desktop-app-kept-sending-local-code-to-its-servers-despite-privacy-opt-outs/",
+      "image": "https://the-decoder.com/wp-content/uploads/2026/12/openai_logo_code.png",
+      "source": "The Decoder",
+      "region": "mundo",
+      "category": "Mundo",
+      "published_at": "2027-01-01T09:01:47+00:00"
+    },
+    {
+      "id": "9bee784568c566bc",
+      "title": "Anthropic discloses a second Claude data leak involving fraud detection vendor Sift",
+      "summary": "The leak, the second Anthropic has disclosed for Claude, dates back to summer 2024 and involved page URLs and the titles of chats, projects, and artifacts. Entire prompts or…",
+      "link": "https://the-decoder.com/anthropic-discloses-a-second-claude-data-leak-involving-fraud-detection-vendor-sift/",
+      "image": "https://the-decoder.com/wp-content/uploads/2026/12/anthropic_logo_wall_pink.png",
+      "source": "The Decoder",
+      "region": "mundo",
+      "category": "Mundo",
+      "published_at": "2027-01-01T08:01:11+00:00"
+    },
     {
       "id": "3f56bb3a04758603",
       "title": "The government squeezes in one more startup stake before 2027",
@@ -892,105 +991,6 @@
       "region": "brasil",
       "category": "Brasil",
       "published_at": "2026-12-29T12:34:00+00:00"
-    },
-    {
-      "id": "5f7be6b405c87c77",
-      "title": "Anthropic removes Claude feature that silently scanned your devices",
-      "summary": "Anthropic has removed an intrusive module from the Claude Desktop app that was used to silently gather information about some users' devices, following backlash that described the…",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/STKB364_CLAUDE_2_C_96d15c-3.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "source": "The Verge",
-      "region": "mundo",
-      "category": "Mundo",
-      "published_at": "2026-12-29T11:11:29+00:00"
-    },
-    {
-      "id": "57147ff016be62ce",
-      "title": "OpenAI prioritizes revenue and efficiency over user growth ahead of its planned IPO",
-      "summary": "OpenAI is telling employees to prioritize revenue over user growth as it targets an IPO in the first half of 2027, according to the Financial Times. President Greg Brockman is…",
-      "link": "https://the-decoder.com/openai-prioritizes-revenue-and-efficiency-over-user-growth-ahead-of-its-planned-ipo/",
-      "image": "https://the-decoder.com/wp-content/uploads/2026/07/openai_logo_large_right.png",
-      "source": "The Decoder",
-      "region": "mundo",
-      "category": "Mundo",
-      "published_at": "2026-12-29T11:00:10+00:00"
-    },
-    {
-      "id": "5a4cf7bf7c587712",
-      "title": "A IA já prevê o clima extremo?",
-      "summary": "A IA já prevê o clima extremo? A inteligência artificial já faz parte do nosso cotidiano. Ela ajuda a redigir textos, organiza rotinas, acelera descobertas na medicina e redefine…",
-      "link": "https://canaltech.com.br/inteligencia-artificial/a-ia-ja-preve-o-clima-extremo/",
-      "image": "https://tl.ctcdn.com.br/DGSKWi0FRsr_3Xw2g6tAFwNZ2WI=/400x225/smart/filters:format(webp):quality(85)/346aaf96-a2db-4402-88c2-5989a7cc8e09.png",
-      "source": "Canaltech",
-      "region": "brasil",
-      "category": "Brasil",
-      "published_at": "2026-12-29T11:00:03+00:00"
-    },
-    {
-      "id": "15666556da833a73",
-      "title": "AI coding agents work better and cheaper when you fire their boss, Microsoft tests suggest",
-      "summary": "Microsoft researchers let AI agents code without a boss. With an approach called SMAT, any agent can recruit a teammate as soon as it spots a gap. Using GPT-6.2 Sol, the flexible…",
-      "link": "https://the-decoder.com/ai-coding-agents-work-better-and-cheaper-when-you-fire-their-boss-microsoft-tests-suggest/",
-      "image": "https://the-decoder.com/wp-content/uploads/2026/12/smat-01-hero.jpg",
-      "source": "The Decoder",
-      "region": "mundo",
-      "category": "Mundo",
-      "published_at": "2026-12-29T10:16:13+00:00"
-    },
-    {
-      "id": "0f41ec751af48f74",
-      "title": "Amazon's Health AI points out potential security flaws in its own code",
-      "summary": "Rein Security says it used plain English to get Amazon's health assistant to describe its code and flag a potential risk to patient data. Amazon says the researchers overstated…",
-      "link": "https://the-decoder.com/amazons-health-ai-points-out-potential-security-flaws-in-its-own-code/",
-      "image": "https://the-decoder.com/wp-content/uploads/2026/07/amazon_logo.png",
-      "source": "The Decoder",
-      "region": "mundo",
-      "category": "Mundo",
-      "published_at": "2026-12-29T10:01:39+00:00"
-    },
-    {
-      "id": "bfa1780dde5e79b4",
-      "title": "OpenAI's Codex Cloud brings live previews of iPhone and iPad apps to your browser",
-      "summary": "You can now develop and test iPhone and iPad apps in your browser with Codex Cloud. Interactive previews work on desktop and iPhone with ChatGPT Plus, Pro, and Business, no Xcode…",
-      "link": "https://the-decoder.com/openais-codex-cloud-brings-live-previews-of-iphone-and-ipad-apps-to-your-browser/",
-      "image": "https://the-decoder.com/wp-content/uploads/2026/12/openai_ios_dev.png",
-      "source": "The Decoder",
-      "region": "mundo",
-      "category": "Mundo",
-      "published_at": "2026-12-29T09:35:14+00:00"
-    },
-    {
-      "id": "7793215b11538b3b",
-      "title": "Google DeepMind Adds Cryptanalysis Safeguards to Gemini Carbon and Neon",
-      "summary": "Google DeepMind is rolling out Gemini cryptanalysis safeguards on Carbon and Neon to stop help with breaking widely used cryptography. Post-quantum migration, security reviews and…",
-      "link": "https://www.marktechpost.com/2026/12/28/google-deepmind-gemini-cryptanalysis-safeguards/",
-      "image": null,
-      "source": "MarkTechPost",
-      "region": "mundo",
-      "category": "Pesquisa",
-      "published_at": "2026-12-29T03:48:13+00:00"
-    },
-    {
-      "id": "3806b5b6e175fe65",
-      "title": "EUA ampliam controle sobre chips e equipamentos enviados à China",
-      "summary": "Projeto aprovado pelo Congresso estadunidense prevê rastreamento de processadores de IA, mais poder de fiscalização para parlamentares e restrições a fornecedores estrangeiros…",
-      "link": "https://olhardigital.com.br/2026/12/28/pro/eua-ampliam-controle-sobre-chips-e-equipamentos-enviados-a-china/",
-      "image": "https://olhardigital.com.br/wp-content/uploads/2026/12/chips-eua-2-1024x682.jpg",
-      "source": "Olhar Digital",
-      "region": "brasil",
-      "category": "Brasil",
-      "published_at": "2026-12-28T23:19:02+00:00"
-    },
-    {
-      "id": "107c36ddee9dc6cb",
-      "title": "AI’s gift to workers in 2027 could be more security holes to patch",
-      "summary": "AI hasn't brought a job apocalypse yet, but it's squeezing junior programmers while creating construction work and, potentially, more demand for people to defend against cyber…",
-      "link": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
-      "image": null,
-      "source": "TechCrunch",
-      "region": "mundo",
-      "category": "Produtos",
-      "published_at": "2026-12-28T22:30:28+00:00"
     }
   ]
 }
