@@ -1,7 +1,128 @@
 {
-  "generated_at": "2027-01-01T14:31:01.458628+00:00",
+  "generated_at": "2027-01-01T23:15:34.153729+00:00",
   "total": 90,
   "items": [
+    {
+      "id": "4ac5cf9b9e87db1c",
+      "title": "Anthropic admite que compartilhou dados de conversas e localização de usuários do Claude",
+      "summary": "Informações incluíam títulos de conversas, projetos e arquivos criados com o chatbot O post Anthropic admite que compartilhou dados de conversas e localização de usuários do…",
+      "link": "https://olhardigital.com.br/2027/01/01/seguranca/anthropic-admite-que-compartilhou-dados-de-conversas-e-localizacao-de-usuarios-do-claude/",
+      "image": "https://olhardigital.com.br/wp-content/uploads/2026/12/anthropic-1-1024x680.jpg",
+      "source": "Olhar Digital",
+      "region": "brasil",
+      "category": "Brasil",
+      "published_at": "2027-01-01T21:31:46+00:00"
+    },
+    {
+      "id": "445648155c750b12",
+      "title": "Alerta do ChatGPT sobre possível ameaça a mulher leva polícia a investigar homem em MT",
+      "summary": "Empresa responsável pelo ChatGPT identificou mensagens potencialmente ameaçadoras escritas por um usuário e comunicou o caso às autoridades O post Alerta do ChatGPT sobre possível…",
+      "link": "https://olhardigital.com.br/2027/01/01/inteligencia-artificial/alerta-do-chatgpt-sobre-possivel-ameaca-a-mulher-leva-policia-a-investigar-homem-em-mt/",
+      "image": "https://olhardigital.com.br/wp-content/uploads/2026/12/openai-5-1024x683.jpg",
+      "source": "Olhar Digital",
+      "region": "brasil",
+      "category": "Brasil",
+      "published_at": "2027-01-01T21:14:01+00:00"
+    },
+    {
+      "id": "866a936d2cbc0478",
+      "title": "Plaud says a hacker may have accessed your private recordings and conversations",
+      "summary": "Has someone ever recorded you with a Plaud AI voice recorder? It's possible that a hacker now has a complete recording, transcription, and / or AI summary of things you said…",
+      "link": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/08/plaud-note-pro.png?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "source": "The Verge",
+      "region": "mundo",
+      "category": "Mundo",
+      "published_at": "2027-01-01T21:08:31+00:00"
+    },
+    {
+      "id": "e958df553692df8b",
+      "title": "Papa Leão XIV pede limites para IA e proibição de armas autônomas",
+      "summary": "Em sua mensagem para o Dia Mundial da Paz, o pontífice pediu a proibição de armas letais autônomas e a criação de regras internacionais obrigatórias e verificáveis para o…",
+      "link": "https://olhardigital.com.br/2027/01/01/inteligencia-artificial/papa-leao-xiv-pede-limites-para-ia-e-proibicao-de-armas-autonomas/",
+      "image": "https://olhardigital.com.br/wp-content/uploads/2026/09/Destaque-Papa-Leao-XIV-28-de-setembro-de-2026-1024x576.jpg",
+      "source": "Olhar Digital",
+      "region": "brasil",
+      "category": "Brasil",
+      "published_at": "2027-01-01T18:58:44+00:00"
+    },
+    {
+      "id": "3509c043a9863cfa",
+      "title": "IA deixou engenharia de software em grande parte inútil, diz desenvolvedor da Microsoft",
+      "summary": "Para Burke Holland, basta pedir um programa à IA; dias antes, o CEO da Microsoft se perguntou se a tecnologia vai mesmo melhorar vidas O post IA deixou engenharia de software em…",
+      "link": "https://olhardigital.com.br/2027/01/01/inteligencia-artificial/ia-deixou-engenharia-de-software-em-grande-parte-inutil-diz-desenvolvedor-da-microsoft/",
+      "image": "https://olhardigital.com.br/wp-content/uploads/2027/01/claude-1024x681.jpg",
+      "source": "Olhar Digital",
+      "region": "brasil",
+      "category": "Brasil",
+      "published_at": "2027-01-01T18:15:13+00:00"
+    },
+    {
+      "id": "8890161965cb3660",
+      "title": "Como fazer uma calculadora de churrasco com o Muse",
+      "summary": "Como fazer uma calculadora de churrasco com o Muse O Canaltech usou o Muse, agente pessoal de inteligência artificial (IA) da Meta, para criar uma calculadora de churrasco que…",
+      "link": "https://canaltech.com.br/apps/como-fazer-uma-calculadora-de-churrasco-com-o-muse/",
+      "image": "https://tl.ctcdn.com.br/TXKUQold_OSLUFLxwlPFIViwOM0=/400x225/smart/filters:format(webp):quality(85)/efef2ef8-a4d7-447a-ba18-159eaff93873.webp",
+      "source": "Canaltech",
+      "region": "brasil",
+      "category": "Brasil",
+      "published_at": "2027-01-01T18:00:05+00:00"
+    },
+    {
+      "id": "fa9108099f687fc3",
+      "title": "Hackers had a busy holiday season as AI made cyberattacks cheaper and easier to automate",
+      "summary": "Dozens of cyberattacks hit businesses and government agencies over the holidays, forcing French authorities to shut down public services and prompting emergency declarations in…",
+      "link": "https://the-decoder.com/hackers-had-a-busy-holiday-season-as-ai-made-cyberattacks-cheaper-and-easier-to-automate/",
+      "image": "https://the-decoder.com/wp-content/uploads/2027/01/cybersecurity_christmas.png",
+      "source": "The Decoder",
+      "region": "mundo",
+      "category": "Mundo",
+      "published_at": "2027-01-01T17:12:50+00:00"
+    },
+    {
+      "id": "84992e71ae9fb144",
+      "title": "Anthropic says it ‘unintentionally’ sent chat and location data to a third party",
+      "summary": "Anthropic said it \"unintentionally\" sent Claude chat titles and location data to the third-party fraud prevention platform, Sift, for more than two years. In an update on Friday…",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/03/STK269_ANTHROPIC_2_A.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "source": "The Verge",
+      "region": "mundo",
+      "category": "Mundo",
+      "published_at": "2027-01-01T16:56:47+00:00"
+    },
+    {
+      "id": "b47ad8e2559505c2",
+      "title": "China propõe lei para controlar riscos extremos da IA",
+      "summary": "Projeto prevê poderes para o governo interromper o funcionamento de ferramentas consideradas perigosas, aplicar multas e até determinar a destruição de sistemas em situações…",
+      "link": "https://olhardigital.com.br/2027/01/01/inteligencia-artificial/china-propoe-lei-para-controlar-riscos-extremos-da-ia/",
+      "image": "https://olhardigital.com.br/wp-content/uploads/2026/12/shutterstock_4229596313-1024x683.jpg",
+      "source": "Olhar Digital",
+      "region": "brasil",
+      "category": "Brasil",
+      "published_at": "2027-01-01T16:23:41+00:00"
+    },
+    {
+      "id": "07a42500028cba10",
+      "title": "SpaceXSI launches Grok 5 in beta narrowing the gap with OpenAI and Anthropic",
+      "summary": "Grok 5 is launching as the new flagship AI model for coding, engineering, and knowledge work on SpaceX's platform. Independent tests show big gains over its predecessor, but…",
+      "link": "https://the-decoder.com/spacexsi-launches-grok-5-in-beta-narrowing-the-gap-with-openai-and-anthropic/",
+      "image": "https://the-decoder.com/wp-content/uploads/2026/05/grok_xai_logo.png",
+      "source": "The Decoder",
+      "region": "mundo",
+      "category": "Mundo",
+      "published_at": "2027-01-01T16:01:51+00:00"
+    },
+    {
+      "id": "2d5957eae7da0cc4",
+      "title": "Four people, a few weeks, and under $8 million in hardware: River-1 marks River AI's first push for more efficient AI training",
+      "summary": "The US startup says its 2.66-trillion-parameter model beat every open model it tested. CEO Igor Babuschkin, who co-founded xAI, sees faster, cheaper training as the key to…",
+      "link": "https://the-decoder.com/four-people-a-few-weeks-and-under-8-million-in-hardware-river-1-marks-river-ais-first-push-for-more-efficient-ai-training/",
+      "image": "https://the-decoder.com/wp-content/uploads/2027/01/river_ai_logo.png",
+      "source": "The Decoder",
+      "region": "mundo",
+      "category": "Mundo",
+      "published_at": "2027-01-01T14:58:32+00:00"
+    },
     {
       "id": "65385660093f764c",
       "title": "O que o Muse pode fazer pelo WhatsApp?",
@@ -25,15 +146,15 @@
       "published_at": "2027-01-01T13:59:08+00:00"
     },
     {
-      "id": "07a42500028cba10",
-      "title": "SpaceXSI launches Grok 5 in beta narrowing the gap with OpenAI and Anthropic",
-      "summary": "Grok 5 is launching as the new flagship AI model for coding, engineering, and knowledge work on SpaceX's platform. Independent tests show big gains over its predecessor, but…",
-      "link": "https://the-decoder.com/spacexsi-launches-grok-5-in-beta-narrowing-the-gap-with-openai-and-anthropic/",
-      "image": "https://the-decoder.com/wp-content/uploads/2026/05/grok_xai_logo.png",
-      "source": "The Decoder",
+      "id": "f4762d78360130d0",
+      "title": "Sabi Unveils Nimbus-1, a Non-Contact EEG Chip With 0.5 pF Input",
+      "summary": "Sabi has detailed Nimbus-1, a non-contact EEG chip that reads brain signals through hair without gel. Its 0.5 pF input capacitance is 40x lower than TI's ADS1299, but the company…",
+      "link": "https://www.marktechpost.com/2027/01/01/sabi-nimbus-1-non-contact-eeg-chip/",
+      "image": null,
+      "source": "MarkTechPost",
       "region": "mundo",
-      "category": "Mundo",
-      "published_at": "2027-01-01T13:23:51+00:00"
+      "category": "Pesquisa",
+      "published_at": "2027-01-01T13:30:39+00:00"
     },
     {
       "id": "739a2bee42024203",
@@ -309,6 +430,17 @@
       "region": "brasil",
       "category": "Brasil",
       "published_at": "2026-12-31T00:44:44+00:00"
+    },
+    {
+      "id": "bd9980bea6647d2d",
+      "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
+      "summary": "",
+      "link": "https://huggingface.co/blog/agentic-resource-discovery",
+      "image": null,
+      "source": "Hugging Face",
+      "region": "mundo",
+      "category": "Modelos",
+      "published_at": "2026-12-31T00:00:00+00:00"
     },
     {
       "id": "a6dac86b8ae07df5",
@@ -685,17 +817,6 @@
       "published_at": "2026-12-30T00:02:26+00:00"
     },
     {
-      "id": "bd9980bea6647d2d",
-      "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
-      "summary": "",
-      "link": "https://huggingface.co/blog/agentic-resource-discovery",
-      "image": null,
-      "source": "Hugging Face",
-      "region": "mundo",
-      "category": "Modelos",
-      "published_at": "2026-12-30T00:00:00+00:00"
-    },
-    {
       "id": "145926371deab5b0",
       "title": "Chefe de IA da Meta diz que tecnologia vai tornar humanos obsoletos",
       "summary": "Durante encontro privado, Alexandr Wang fez declarações provocativas sobre o futuro da economia e o papel das pessoas em uma sociedade dominada pela tecnologia O post Chefe de IA…",
@@ -870,127 +991,6 @@
       "region": "brasil",
       "category": "Brasil",
       "published_at": "2026-12-29T16:48:22+00:00"
-    },
-    {
-      "id": "21022bb6a336fa50",
-      "title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
-      "summary": "Over the last few years, Nvidia has used its ballooning fortunes to invest in more than 100 AI startups. Here are the semiconductor giant's largest investments.",
-      "link": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
-      "image": null,
-      "source": "TechCrunch",
-      "region": "mundo",
-      "category": "Produtos",
-      "published_at": "2026-12-29T16:05:00+00:00"
-    },
-    {
-      "id": "9029bbdd3760f7fe",
-      "title": "AI will get cheaper to use, and pricier to build, in 2027",
-      "summary": "AI investors and founders predict cheaper intelligence, infrastructure consolidation, and pressure on frontier labs’ pricing power in 2027, reshaping how AI companies compete and…",
-      "link": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
-      "image": null,
-      "source": "TechCrunch",
-      "region": "mundo",
-      "category": "Produtos",
-      "published_at": "2026-12-29T15:45:00+00:00"
-    },
-    {
-      "id": "2f1d6ac191ce4247",
-      "title": "ChatGPT permite testar apps para iPhone sem precisar de um Mac",
-      "summary": "Codex Cloud passa a oferecer prévias interativas de aplicativos para iPhone e iPad. ChatGPT permite testar apps para iPhone sem precisar de um Mac",
-      "link": "https://tecnoblog.net/noticias/chatgpt-permite-testar-apps-para-iphone-sem-precisar-de-um-mac/",
-      "image": "https://files.tecnoblog.net/wp-content/uploads/2023/06/chatgpt-3_capa-1060x596.png",
-      "source": "Tecnoblog",
-      "region": "brasil",
-      "category": "Brasil",
-      "published_at": "2026-12-29T15:19:32+00:00"
-    },
-    {
-      "id": "2270658696fa7f50",
-      "title": "60 of our biggest announcements in 2026",
-      "summary": "Large cream 2026 over a dark grid of animated 3D colored blocks displaying Google product, hardware, and AI launch visuals",
-      "link": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/",
-      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/00-hero-2026-static-no-months.max-600x600.format-webp.webp",
-      "source": "Google AI Blog",
-      "region": "mundo",
-      "category": "Modelos",
-      "published_at": "2026-12-29T15:00:00+00:00"
-    },
-    {
-      "id": "3a38614c1e110685",
-      "title": "The latest AI news we announced in December 2026",
-      "summary": "Curved arc highlighting Frontier & creative models above cards for Gemini Titanium, Nano Banana 3, and Lyria 4 on light blue.",
-      "link": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/",
-      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/dec-2026-ai-recap-hero-alt-mode.max-600x600.format-webp.webp",
-      "source": "Google AI Blog",
-      "region": "mundo",
-      "category": "Modelos",
-      "published_at": "2026-12-29T15:00:00+00:00"
-    },
-    {
-      "id": "533608dc86fa9615",
-      "title": "Fone que grava e transcreve conversas com IA é homologado no Brasil",
-      "summary": "Nothing Ear (Note) consegue gravar reuniões mesmo sem o celular por perto. Fone que grava e transcreve conversas com IA é homologado no Brasil",
-      "link": "https://tecnoblog.net/noticias/fone-que-grava-e-transcreve-conversas-com-ia-e-homologado-no-brasil/",
-      "image": "https://files.tecnoblog.net/wp-content/uploads/2026/12/377-introducing-ear-note-1-edited-1060x596.jpeg",
-      "source": "Tecnoblog",
-      "region": "brasil",
-      "category": "Brasil",
-      "published_at": "2026-12-29T14:10:24+00:00"
-    },
-    {
-      "id": "4a1edeff793ec7cb",
-      "title": "Anthropic apologizes for secretly collecting Claude users' device data and says it's deleting it",
-      "summary": "After a backlash over a hidden testing module called \"Umber Finch,\" Anthropic is deleting the data it collected. The company says the code it quietly added to Claude Desktop to…",
-      "link": "https://the-decoder.com/anthropic-apologizes-for-secretly-collecting-claude-users-device-data-and-says-its-deleting-it/",
-      "image": "https://the-decoder.com/wp-content/uploads/2026/12/claude_kraken_2.jpeg",
-      "source": "The Decoder",
-      "region": "mundo",
-      "category": "Mundo",
-      "published_at": "2026-12-29T14:02:07+00:00"
-    },
-    {
-      "id": "410813efb31a7a33",
-      "title": "PlayStation has been training AI on your personal data for months",
-      "summary": "Sony may have been using personal data it automatically collects from PlayStation accounts to train its AI systems for the last few months despite informing users of the change…",
-      "link": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/22509875/acastro_210511_1777_psRestock_0006.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "source": "The Verge",
-      "region": "mundo",
-      "category": "Mundo",
-      "published_at": "2026-12-29T13:57:14+00:00"
-    },
-    {
-      "id": "b693adb911cd1e4f",
-      "title": "Claude’s office suite is a logical step toward workplace slopification",
-      "summary": "Claude's version of Google Docs makes perfect sense. If you spend a lot of time with Claude at work, and I know people who do, then why not have a handy place to build shareable…",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Screenshot-2026-12-22-at-11.13.22-AM.png?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "source": "The Verge",
-      "region": "mundo",
-      "category": "Mundo",
-      "published_at": "2026-12-29T13:00:00+00:00"
-    },
-    {
-      "id": "4ba18e54e15e3f2b",
-      "title": "A guide to Congress’ big plans for Big Tech",
-      "summary": "Democrats talked a big game in the 2026 midterm elections about Big Tech and AI regulation. Come January 3rd, they'll get a chance to put those plans into action. The election was…",
-      "link": "https://www.theverge.com/policy/1062287/democrats-congress-tech-policy-ai-data-centers",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/268915_What_will_Democrats_actually_do_about_AI_CVirginia.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "source": "The Verge",
-      "region": "mundo",
-      "category": "Mundo",
-      "published_at": "2026-12-29T13:00:00+00:00"
-    },
-    {
-      "id": "f66299660adcc0d7",
-      "title": "App do Claude tinha ferramenta oculta que coletava dados do PC dos usuários",
-      "summary": "App do Claude tinha ferramenta oculta que coletava dados do PC dos usuários A Anthropic confirmou que o aplicativo do Claude para computadores contava com uma ferramenta oculta…",
-      "link": "https://canaltech.com.br/inteligencia-artificial/app-do-claude-tinha-ferramenta-oculta-que-coletava-dados-do-pc-dos-usuarios/",
-      "image": "https://tl.ctcdn.com.br/muoZYJ5ToErO4w24zGl-bc0T3hc=/400x225/smart/filters:format(webp):quality(85)/631ba3dc-0bf7-4a0b-84f6-a4508917b45e.png",
-      "source": "Canaltech",
-      "region": "brasil",
-      "category": "Brasil",
-      "published_at": "2026-12-29T12:34:00+00:00"
     }
   ]
 }
